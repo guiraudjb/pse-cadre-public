@@ -1,0 +1,305 @@
+ANALYSE DES ENJEUX, DES DROITS ET DES RECOMMANDATIONS CONCERNANT L'USAGE DES ALGORITHMES ET DE L'IA DANS LES SERVICES PUBLICS.
+
+LEXIQUE COMPLET.
+
+      L'IA désigne l'intelligence artificielle, qui peut être basée sur des algorithmes fermés ou des systèmes apprenants comme le machine learning.
+
+      Le RGPD désigne le règlement général sur la protection des données qui encadre le traitement des données personnelles au niveau de l'Union européenne.
+
+      La Cnil désigne la Commission nationale informatique et libertés, institution compétente pour les obligations et garanties prévues par la loi Informatique et Libertés.
+
+      Le CRPA désigne le code des relations entre le public et l'administration qui codifie les obligations de la loi pour une République numérique de deux mille seize.
+
+      L'AI Act désigne le règlement sur l'IA adopté par l'Union européenne en deux mille vingt-quatre pour encadrer le développement et l'utilisation des systèmes d'IA.
+
+      La Dinum désigne la direction interministérielle du numérique qui a pour mission d'élaborer et de piloter la stratégie numérique de l'État.
+
+      Etalab désigne le département de la Dinum qui coordonne la stratégie de l'État dans le domaine de la donnée et de l'ouverture des données publiques.
+
+      Le biais d'automatisation désigne la tendance de l'humain à faire davantage confiance aux résultats produits par la machine qu'à son propre jugement.
+
+      L'algorithme apprenant désigne un système qui fonctionne via un procédé par lequel les informations pertinentes sont tirées d'un ensemble de données d'entraînement.
+
+      La décision administrative individuelle entièrement automatisée désigne une décision prise par l'administration sur le seul fondement d'un traitement automatisé de données.
+
+COURS DÉTAILLÉ.
+
+I. CONTEXTE ET DÉFINITIONS DE L'ALGORITHMISATION DE L'ADMINISTRATION.
+
+   A. Évolution de l'action publique et enjeux de l'IA.
+
+      L'action publique connaît une transformation profonde avec l'essor de la dématérialisation et le déploiement massif des algorithmes et des systèmes d'IA. Cette algorithmisation vise à automatiser, standardiser ou accélérer certaines procédures administratives.
+
+      Le recours croissant à ces outils s'appuie sur l'essor du big data qui permet de traiter des masses de données générées quotidiennement par les individus. Ces technologies sont désormais intégrées dans de nombreux services publics pour analyser des données ou guider des politiques.
+
+      L'utilisation de ces systèmes présente des avantages comme un processus décisionnel plus efficace et mieux informé par le traitement de multiples données. Cependant, elle impose une vigilance particulière car les usagers n'ont pas le choix de recourir aux services publics.
+
+      Le déploiement de l'IA soulève des risques majeurs pour les droits et libertés, notamment le risque d'automatisation des discriminations. L'institution souligne également l'importance de ne pas laisser l'administration se concentrer uniquement sur la réduction des coûts ou la rentabilité.
+
+      Le cadre juridique évolue avec l'adoption par l'Union européenne du règlement sur l'IA en deux mille vingt-quatre, dont l'application progressive débutera dès deux mille vingt-cinq. En deux mille trente, les règles concernant les systèmes d'IA à haut risque seront pleinement applicables dans des domaines comme l'éducation ou l'emploi.
+
+   B. Définitions de l'algorithme et des systèmes d'IA.
+
+      L'algorithme est défini comme la description d'une suite finie et non ambiguë d'étapes ou d'instructions permettant d'obtenir un résultat à partir d'éléments fournis en entrée. Pour être exécuté par un ordinateur, il doit être transcrit en un programme ou un code source.
+
+      On peut comparer le fonctionnement d'un algorithme à une recette de cuisine où les données d'entrée sont les ingrédients et le résultat est le plat final. Un exemple classique est l'algorithme utilisé par la DGFiP pour le calcul de l'impôt sur le revenu.
+
+      Un système d'IA est un système basé sur une machine conçu pour fonctionner avec différents niveaux d'autonomie et capable de faire preuve d'adaptabilité après son déploiement. Il déduit des résultats comme des prédictions ou des décisions à partir des données reçues.
+
+      Les systèmes d'IA reposent sur la data science, qui est la discipline étudiant les méthodes permettant de transformer les informations en ressources utiles. Ces traitements peuvent reposer ou non sur des données à caractère personnel protégées par la loi Informatique et Libertés.
+
+   C. Distinction entre algorithmes fermés et algorithmes apprenants.
+
+      Les algorithmes dits fermés sont des outils classiques dont l'intégralité des instructions a été pensée et écrite par un être humain dans un code source. Ils utilisent uniquement des données ad hoc préalablement déterminées et fournies volontairement pour un usage précis.
+
+      L'exemple de la procédure Parcoursup illustre ce type d'algorithme où la liste des données personnelles traitées est établie dans un texte réglementaire. Dans ce modèle, le fonctionnement de l'outil est prévisible car les règles sont fixées en amont par les concepteurs.
+
+      Les algorithmes apprenants, ou machine learning, fonctionnent par un procédé où les informations pertinentes sont tirées d'un ensemble de données d'entraînement. L'humain indique seulement le résultat à atteindre et le programme génère lui-même les opérations nécessaires.
+
+      L'apprentissage profond ou deep learning est une évolution de l'apprentissage automatique utilisant des réseaux de neurones artificiels à plusieurs couches. Ces systèmes demandent un nombre très important de données pour construire un modèle et possèdent de très nombreux paramètres.
+
+      Les systèmes apprenants posent un enjeu spécifique d'opacité car ils peuvent élaborer eux-mêmes les règles pour atteindre un résultat. Cette caractéristique fait que même les concepteurs peuvent perdre la capacité de comprendre la logique des résultats produits.
+
+II. LE CADRE JURIDIQUE ET LES USAGES DES OUTILS ALGORITHMIQUES.
+
+   A. Typologie des usages administratifs.
+
+      L'administration utilise les algorithmes pour attribuer des droits ou calculer des montants selon des règles prédéfinies, comme pour les taxes ou les prestations sociales.
+
+      Elle réalise également des appariements entre une offre et une demande, par exemple pour la gestion de la mobilité des agents ou l'accès à l'enseignement supérieur via Parcoursup.
+
+      Les systèmes permettent de prédire une situation ou un risque en analysant des données, comme pour cibler les contrôles de lutte contre la fraude fiscale.
+
+      Certains outils servent à aider les usagers dans leur décision, à l'image de La Bonne Boîte qui aide les demandeurs d'emploi à cibler leurs candidatures.
+
+      L'usage de l'IA générative se développe, avec des systèmes comme Albert pour accélérer les formalités administratives ou Llamendement pour résumer des amendements législatifs.
+
+   B. Cadre réglementaire national et européen.
+
+      Le traitement des données personnelles est encadré par la loi Informatique et Libertés et le RGPD, sous la compétence de la CNIL.
+
+      L'utilisation d'un algorithme pour prendre ou aider à prendre une décision administrative individuelle est régie par la loi pour une République numérique, codifiée dans le CRPA.
+
+      Le règlement sur l'IA adopté par l'Union européenne en deux mille vingt-quatre commencera à s'appliquer de façon progressive dès deux mille vingt-cinq.
+
+      En deux mille trente, toutes les règles relatives aux systèmes d'IA à haut risque listées à l'annexe III seront applicables, notamment dans l'éducation, l'emploi et l'administration de la justice.
+
+      Le Conseil de l'Europe a adopté à l'été deux mille vingt-quatre une convention-cadre sur l'intelligence artificielle et les droits de l'Homme, la démocratie et l'État de droit.
+
+   C. L'ouverture aux décisions entièrement automatisées.
+
+      Depuis la loi de deux mille dix-huit, l'administration peut recourir à des décisions automatisées sous certaines conditions, rompant avec l'interdiction historique de la loi du six janvier mille neuf cent soixante-dix-huit.
+
+      L'article quarante-sept de la loi Informatique et Libertés permet des décisions prises sur le seul fondement d'un traitement automatisé de données à caractère personnel.
+
+      Quatre garanties encadrent ce dispositif, notamment l'information de la personne concernée et la possibilité d'obtenir une intervention humaine en cas de recours.
+
+      Il est strictement interdit de prendre ces décisions entièrement automatisées à partir de données sensibles au sens de la loi Informatique et Libertés.
+
+      Le Conseil constitutionnel a validé ce régime à condition que les algorithmes ne puissent pas réviser eux-mêmes les règles qu'ils appliquent sans contrôle.
+
+III. LES ENJEUX DE LA MAÎTRISE ET DE L'INTERVENTION HUMAINE.
+
+   A. Les niveaux de contrôle système et individuel.
+
+      Le contrôle humain des systèmes automatisés s'exerce principalement à deux niveaux distincts. Le contrôle système concerne le fonctionnement global de l'outil tandis que le contrôle individuel porte sur une décision spécifique.
+
+      Le contrôle système se décline en trois phases qui peuvent se chevaucher. Il comprend la phase de conception, la phase d'exploitation et la phase de tests et d'audits ultérieurs.
+
+      Lors de la phase de conception, l'intervention humaine est dite ab initio pour définir les règles et les critères de l'algorithme. Le service public est responsable de ces règles et doit pouvoir en rendre compte.
+
+      Dans les systèmes d'apprentissage automatique, l'humain intervient pour définir l'objectif, sélectionner les données d'apprentissage et choisir les métriques d'évaluation. Le règlement sur l'IA de l'UE impose d'ailleurs des obligations de contrôle humain pour les systèmes dits à haut risque.
+
+      Le contrôle individuel intervient au moment de la prise de décision. Il permet de distinguer les décisions partiellement automatisées, où l'humain a une influence réelle, des décisions entièrement automatisées.
+
+   B. La substance de l'intervention humaine pour éviter le caractère formel.
+
+      Pour qu'une décision soit qualifiée de partiellement automatisée, l'intervention humaine ne doit pas être un simple geste symbolique comme appuyer sur un bouton de validation. Elle doit être consistante et exercer une influence réelle sur le résultat final.
+
+      L'agent doit disposer de l'autorité reconnue par l'organisation et de la compétence nécessaire pour exercer ce contrôle. Cela implique d'avoir les moyens intellectuels et pratiques pour pouvoir agir sur le résultat.
+
+      Une intervention effective nécessite également une connaissance du fonctionnement de l'algorithme et de ses limitations. L'agent doit pouvoir faire preuve d'esprit critique face à des cas atypiques qui ne correspondraient pas aux données d'apprentissage.
+
+      Le rapport souligne que sans cette substance, l'humain risque de devenir un simple amortisseur moral ou un bouc émissaire pour l'administration. La Défenseure des droits propose d'ailleurs de définir des critères précis pour qualifier l'intervention humaine.
+
+      Une autre piste consiste à utiliser le critère de l'applicabilité directe du résultat. Si le résultat est clair, précis et complet au point de ne laisser aucune marge d'appréciation, il devrait être traité comme une décision entièrement automatisée.
+
+   C. Les risques de biais et de perte d'esprit critique.
+
+      L'utilisation des systèmes algorithmiques expose les usagers à des risques de biais importants. Le biais d'ancrage peut rendre l'agent incapable de se détacher de la première impression fournie par le système.
+
+      Le biais d'automatisation est la tendance de l'humain à accorder plus de confiance aux résultats de la machine qu'à son propre jugement. Un taux d'approbation humaine de cent pour cent est d'ailleurs considéré par le Conseil d'État comme un indice de ce biais.
+
+      Le régime de responsabilité peut également induire un biais. Un agent pourrait être tenté de suivre une recommandation algorithmique car s'écarter du système pourrait être perçu comme plus fautif par sa hiérarchie.
+
+      Les algorithmes apprenants présentent un risque accru de discrimination par la création de corrélations. Ils peuvent utiliser des proxies, qui sont des variables équivalentes, pour substituer un critère de discrimination protégé.
+
+      Le rapport rappelle l'exemple de l'agence AMS en Autriche en deux mille dix-neuf qui attribuait des scores d'employabilité discriminatoires envers les femmes et les personnes handicapées. Ce cas démontre comment les algorithmes peuvent avaliser des inégalités systémiques.
+
+IV. PROBLÉMATIQUES LIÉES AUX DÉCISIONS ET AUX DISCRIMINATIONS.
+
+   A. Le risque d'automatisation des discriminations et l'usage des données sensibles.
+
+      L'utilisation de systèmes algorithmiques ou d'IA présente un risque majeur d'automatisation des discriminations, comme l'illustre le cas de l'agence nationale pour l'emploi AMS en Autriche en deux mille dix-neuf.
+
+      Ce système attribuait un score d'employabilité qui pénalisait les femmes chômeuses, les personnes en situation de handicap et les individus de plus de trente ans.
+
+      Pour limiter ces risques, la loi interdit les décisions entièrement automatisées fondées sur des données sensibles telles que l'origine raciale, les opinions politiques ou les données de santé.
+
+      Toutefois, l'interprétation de ces données sensibles par la CJUE peut être extensive, incluant des approches indirectes ou des données révélant un handicap.
+
+      Un problème subsiste car la définition des données sensibles du RGPD ne recoupe pas exactement les critères de non-discrimination comme le sexe, la situation de famille ou le lieu de résidence.
+
+      Enfin, les algorithmes apprenants peuvent utiliser des proxies, des indicateurs équivalents qui permettent de cibler indirectement des catégories protégées sans intention explicite.
+
+   B. La distinction entre décisions partiellement et entièrement automatisées.
+
+      Le droit distingue les décisions partiellement automatisées, où l'algorithme n'est qu'un élément de la décision, des décisions entièrement automatisées prises sur le seul fondement d'un traitement.
+
+      Pour qu'une décision soit qualifiée de partiellement automatisée, l'intervention humaine doit être consistante et ne pas se limiter à un simple geste symbolique comme appuyer sur un bouton valider.
+
+      L'agent doit disposer de l'autorité et de la compétence nécessaires pour effectuer une action positive et significative, comme un examen individuel ou une vérification d'exactitude.
+
+      La procédure Parcoursup illustre les limites de cette distinction, car la masse de dossiers peut rendre l'intervention des commissions d'examen des vœux quasi impossible en pratique.
+
+      De même, l'algorithme AFFELNET a pu conduire à des décisions entièrement automatisées par erreur, comme dans le cas d'une élève dont le barème affichait une valeur de zéro virgule zéro zéro zéro.
+
+      Le Défenseur des droits propose de remplacer ce critère par celui de l'applicabilité directe, distinguant les algorithmes de prise de décision des algorithmes d'aide à la décision.
+
+   C. L'impact des biais d'ancrage et d'automatisation.
+
+      L'intervention humaine est menacée par le biais d'ancrage, qui est l'incapacité de l'agent à se détacher de la première impression fournie par le système en amont.
+
+      Le biais d'automatisation se définit par la tendance de l'humain à accorder plus de confiance aux résultats de la machine qu'à son propre jugement.
+
+      Le Conseil d'État souligne que le taux d'approbation humaine des résultats de la machine est l'un des principaux indices de ce biais d'automatisation.
+
+      Un régime de responsabilité peut aussi induire des biais, car un agent pourrait juger moins fautif de suivre une recommandation algorithmique que de la contester.
+
+      Ces phénomènes risquent de transformer les agents publics en amortisseurs moraux ou en boucs émissaires pour les organisations cherchant à se dégager de leurs responsabilités.
+
+V. LES PRINCIPES DE TRANSPARENCE ET D'EXPLICABILITÉ.
+
+   A. Les enjeux de la transparence pour la confiance et la responsabilité.
+
+      La transparence de l'action administrative est un pilier qui permet de renforcer la confiance des citoyens dans les institutions publiques.
+
+      Elle participe à la mise en œuvre effective du principe d'égalité et permet de faire échec aux privilèges liés à l'asymétrie des informations.
+
+      La transparence est considérée comme un élément clé de la responsabilité de l'action administrative en permettant de lutter contre les erreurs, les abus et les discriminations.
+
+      Elle est une composante du droit à une bonne administration et permet de favoriser l'impartialité ainsi que l'objectivité du service public.
+
+      L'utilisation de systèmes algorithmiques peut contribuer à renouveler cette impérative transparence en rendant les règles de fonctionnement plus définies.
+
+   B. Les dimensions de l'information : visibilité, compréhension et justification.
+
+      Le processus de transparence peut être distingué en trois phases complémentaires pour rendre l'action publique intelligible.
+
+      L'information a pour objectif de rendre visible et de porter à la connaissance des usagers les éléments du traitement.
+
+      L'explication vise à rendre compréhensible le système en distinguant les explications ponctuelles des explications globales relatives à la logique générale.
+
+      La justification cherche à rendre acceptable la décision en s'appuyant sur des éléments extérieurs comme les textes de loi et les objectifs de l'action publique.
+
+      Ces dimensions s'inscrivent dans un concept de loyauté où l'algorithme doit être transparent, intègre et légal pour satisfaire l'intérêt général.
+
+   C. Le droit à l'information de l'usager et la motivation des décisions.
+
+      Le droit à l'information des usagers découle de l'article quinze de la Déclaration des Droits de l'Homme et du Citoyen qui permet de demander compte à tout agent public.
+
+      L'article quarante-sept de la loi Informatique et Libertés pose l'information des usagers comme une condition de validité des décisions administratives automatisées.
+
+      La transparence est liée à l'obligation de motivation de certaines décisions prévue par l'article L. deux cent onze-cinq du CRPA.
+
+      L'usager a le droit de connaître la nature et le niveau de l'information concernant les traitements algorithmiques qui participent à une décision individuelle.
+
+      Cette transparence est indispensable pour permettre aux citoyens de comprendre les décisions afin de pouvoir les débattre et les contester utilement.
+
+   D. Les obligations de transparence en vigueur et leurs limites.
+
+      Deux cadres se cumulent souvent, à savoir celui des données personnelles, contrôlé en premier lieu par la Cnil, et celui du CRPA, qui s'applique à toute décision administrative individuelle partiellement ou entièrement automatisée, qu'elle repose ou non sur des données personnelles.
+
+      Le CRPA organise un mécanisme à deux étages. La décision doit d'abord porter une mention explicite signalant le recours à un algorithme et la possibilité de demander des informations.
+
+      Sur demande, l'administration communique ensuite sous une forme intelligible le degré et le mode de contribution du traitement, les données traitées et leurs sources, les paramètres et leur pondération appliqués à l'intéressé et les opérations effectuées.
+
+      Les administrations de plus de cinquante ETP doivent publier en ligne les règles définissant leurs principaux traitements algorithmiques fondant des décisions individuelles.
+
+      Le code source est un document administratif communicable, sous réserve des secrets protégés.
+
+      L'absence de mention individuelle entraîne la nullité de la décision entièrement automatisée, alors que le défaut de publication des règles n'est assorti d'aucune sanction.
+
+      Les avis de la Cada ne s'imposent pas à l'administration, ce qui oblige parfois à saisir le tribunal administratif.
+
+VI. RECOMMANDATIONS DE LA DÉFENSEURE DES DROITS.
+
+   A. Amélioration de la qualification de l'intervention humaine.
+
+      La Défenseure des droits préconise d'édicter des critères et des modes opératoires obligatoires pour qualifier plus précisément l'intervention humaine dans les décisions qualifiées de partiellement automatisées.
+
+      Ces critères pourraient porter sur le moment de l'intervention ou sur la forme qu'elle revêt, par exemple si elle vise à valider ou à infirmer le résultat produit.
+
+      Il est suggéré de définir à l'avance des tâches spécifiques pour l'humain et pour l'ordinateur afin de recentrer la responsabilité et de formaliser l'intervention.
+
+      La mission du contrôleur humain doit être définie avec les moyens matériels, humains et temporels alloués pour assurer une effectivité de l'intervention.
+
+      La mise en place de tests d'efficacité de cette intervention humaine permettrait d'en garantir la réalité concrète.
+
+   B. Proposition d'un nouveau critère d'applicabilité directe.
+
+      L'institution propose d'évaluer l'opportunité de remplacer le critère de l'intervention humaine par celui de l'applicabilité directe du résultat de l'algorithme ou du système d'IA.
+
+      Un résultat est dit d'applicabilité directe lorsqu'il se suffit à lui-même pour produire la substance d'une décision administrative individuelle.
+
+      Pour caractériser ce critère, un faisceau d'indices doit être mobilisé afin que le résultat soit clair, précis et complet sans laisser de marge d'appréciation.
+
+      Selon cette méthode, l'usage est classé soit en algorithmes de prise de décision qui fondent entièrement une décision, soit en algorithmes d'aide à la décision qui ne font que l'éclairer.
+
+      En cas d'utilisation d'un système dont le résultat est d'applicabilité directe, le régime prévu pour les décisions entièrement automatisées devrait s'appliquer automatiquement.
+
+   C. Clarification du périmètre des données sensibles et des missions de contrôle.
+
+      La Défenseure des droits recommande que le Comité européen sur la protection des données fixe des lignes claires sur la définition des données sensibles au sens du RGPD et de la loi Informatique et Libertés.
+
+      Cette clarification est nécessaire car l'interprétation actuelle des données concernant la santé ou le handicap peut restreindre les possibilités d'action de l'administration.
+
+      Une réflexion doit être engagée sur la pertinence de l'interdiction de prendre des décisions entièrement automatisées sur ces données au regard des risques de discrimination.
+
+      L'objectif est de lever les incertitudes liées à l'interprétation des textes par les tribunaux et de garantir une protection effective des usagers.
+
+   D. Renforcement de la transparence.
+
+      La Défenseure des droits recommande d'introduire une sanction du défaut de publication des règles et de recenser à l'échelle nationale le respect de cette obligation.
+
+      Elle recommande au Gouvernement de soutenir les administrations, de définir une mention individuelle claire et de préciser quels systèmes sont compatibles avec les obligations de transparence.
+
+      Elle recommande de former les agents à reconnaître les demandes d'informations et de produire des modèles de demande accessibles aux usagers.
+
+      Elle recommande de consacrer un droit à l'explication pour toutes les décisions administratives individuelles partiellement ou entièrement automatisées.
+
+      Elle recommande d'associer les usagers à tous les niveaux, dès le choix de recourir à un algorithme ou à un système d'IA.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre les algorithmes fermés, dont les instructions sont écrites par l'humain, avec les algorithmes apprenants qui génèrent leurs propres règles.
+
+      Une confusion fréquente réside dans la distinction entre décision partiellement automatisée et décision entièrement automatisée, laquelle repose sur la substance réelle de l'intervention humaine.
+
+      L'intervention humaine ne doit pas être un simple geste symbolique comme appuyer sur un bouton valider, mais doit comporter une véritable opération intellectuelle de vérification.
+
+      Il est important de nuancer la notion de données sensibles car certains critères de non-discrimination comme le sexe ou la situation de famille ne sont pas des données sensibles au sens du RGPD.
+
+      Le risque de biais d'automatisation signifie que l'agent humain peut avoir tendance à accorder une confiance excessive aux résultats de la machine au détriment de son propre jugement.
+
+EXEMPLES CITÉS.
+
+      La procédure Affelnet a montré qu'une décision d'affectation peut être prise de façon entièrement automatisée suite à une erreur de donnée comme une valeur de zéro virgule zéro zéro zéro.
+
+      Le cas de l'agence AMS en Autriche en deux mille dix-neuf illustre le risque de discrimination automatisée envers les femmes et les personnes de plus de trente ans.
+
+      L'algorithme maison utilisé par Sciences Po Bordeaux pour Parcoursup montre qu'un choix technique peut traduire un choix politique en favorisant les élèves boursiers.
+
+      Le système Albert est un exemple d'IA générative développée par l'État pour aider les agents de l'administration dans leurs tâches quotidiennes.
+
+      La dématérialisation des services publics met à l'écart dix millions de personnes selon le rapport annuel d'activité deux mille vingt-trois du Défenseur des droits.

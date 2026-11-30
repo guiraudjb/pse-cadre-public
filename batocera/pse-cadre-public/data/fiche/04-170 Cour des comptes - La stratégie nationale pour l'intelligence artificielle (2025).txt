@@ -1,0 +1,271 @@
+ANALYSE DE LA STRATÉGIE NATIONALE POUR L'INTELLIGENCE ARTIFICIELLE PAR LA COUR DES COMPTES.
+
+LEXIQUE COMPLET.
+
+      La SNIA désigne la stratégie nationale pour l'intelligence artificielle qui a connu une première phase entre deux mille dix-huit et deux mille vingt-deux et une deuxième phase de deux mille vingt-trois à deux mille vingt-cinq.
+
+      Le sigle 3IA désigne les instituts interdisciplinaires en IA qui ont été sélectionnés pour constituer des pôles d'excellence en recherche et en formation supérieure.
+
+      Le sigle SGPI désigne le secrétariat général pour l'investissement qui est l'un des acteurs chargés de coordonner les stratégies d'accélération du programme France deux mille trente.
+
+      Le sigle Inria désigne l'institut national de recherche en informatique et en automatique qui a assuré la coordination du volet recherche de la première phase de la SNIA.
+
+      Le sigle PIA désigne les programmes d'investissement d'avenir qui ont servi de levier budgétaire pour financer la première phase de la stratégie.
+
+      Le sigle Dinum désigne la direction interministérielle chargée du numérique et du système d'information de l'État qui a accueilli le coordonnateur national de la stratégie avant que celui-ci ne soit déplacé à la DGE en mars deux mille vingt.
+
+      Le sigle Health Data Hub désigne la plateforme des données de santé qui a été mise en service en avril deux mille vingt pour favoriser la recherche médicale.
+
+      Le sigle CNIL désigne la commission nationale de l'informatique et des libertés qui contrôle la protection des données personnelles et les procédures d'autorisation pour l'exploitation des données de santé.
+
+      Le sigle Bpifrance désigne la banque publique d'investissement qui agit comme opérateur pour la mise en œuvre de certains dispositifs de la stratégie.
+
+      Le sigle ANR désigne l'agence nationale de la recherche qui est chargée de procéder aux appels à projets et de signer les contrats de recherche.
+
+COURS DÉTAILLÉ.
+
+I. PREMIÈRE PHASE DE LA STRATÉGIE deux mille dix-huit à deux mille vingt-deux : LE RENFORCEMENT DE LA RECHERCHE.
+
+   A. Objectifs initiaux et limites de la couverture des enjeux.
+
+      La stratégie nationale pour l'intelligence artificielle a été annoncée en mars deux mille dix-huit par le Président de la République suite au rapport de la mission Cédric Villani.
+
+      Quatre axes essentiels étaient initialement affichés, à savoir la recherche et la formation supérieure, l'ouverture des données, l'accompagnement des secteurs économiques et l'encadrement éthique.
+
+      En réalité, la première phase de la stratégie s'est surtout focalisée sur le renforcement de la recherche en IA entre deux mille dix-huit et deux mille vingt-deux.
+
+      Cette approche a laissé de côté l'essentiel des enjeux identifiés en deux mille dix-huit, comme l'accompagnement des mutations dans les secteurs économiques ou la formation.
+
+      Environ un tiers des recommandations de la mission Villani de mars deux mille dix-huit reste encore à mettre en œuvre en deux mille vingt-cinq.
+
+   B. Investissements budgétaires et complexité de la gouvernance.
+
+      L'État a finalement engagé moins de un virgule trois Md euros pour cette première phase, alors qu'il avait initialement programmé un virgule cinq Md euros de crédits.
+
+      Le suivi budgétaire s'est avéré lacunaire, les administrations ayant éprouvé de grandes difficultés à reconstituer des données cohérentes et fiables.
+
+      Le pilotage de la stratégie a reposé sur un jeu complexe impliquant plus d'une vingtaine d'intervenants, dont le coordonnateur national de la stratégie et l'Inria.
+
+      La coordination a évolué, passant de la direction interministérielle chargée du numérique et du système d'information de l'État vers la direction générale des entreprises en mars deux mille vingt.
+
+      La recherche en IA a constitué le premier poste de dépenses avec près de la moitié des engagements, suivie par la défense et la sécurité qui représentait vingt-sept pour cent.
+
+   C. Succès de la structuration de la recherche et des infrastructures de calcul.
+
+      La phase a permis la création de pôles d'excellence via la labellisation des instituts 3IA, qui regroupent cent cinquante chaires et ont réuni plus de cinq cents chercheurs.
+
+      Le réseau des 3IA a permis de former chaque année plus de treize mille personnes et de conclure plus d'une centaine de partenariats industriels.
+
+      L'ouverture du supercalculateur Jean Zay en deux mille dix-neuf a constitué un succès majeur en offrant une puissance de calcul indispensable à la recherche.
+
+      Ce supercalculateur, exploité par le CNRS, est reconnu comme l'un des plus écoresponsables au monde grâce à son mécanisme de récupération de la chaleur fatale.
+
+      La place de la recherche française a été confortée par une forte implication dans des programmes européens comme Ellis ou le partenariat Adra.
+
+   D. Faiblesse des avancées en défense, transformation publique et économie.
+
+      Les avancées en matière de défense et de sécurité sont restées moins nettes, le volet étant géré de manière autonome par le ministère des armées.
+
+      Le projet ARTEMIS.IA a permis le déploiement d'une première plateforme opérationnelle pour le renseignement à compter de deux mille vingt-trois.
+
+      Concernant la transformation de l'action publique, les projets financés par l'appel à projets transformation publique sont restés des initiatives isolées.
+
+      La plateforme des données de santé, le Health Data Hub, a rencontré des difficultés liées à l'hébergement des données sur un cloud américain.
+
+      Le volet économique a montré des résultats mitigés, notamment avec un taux d'exécution très faible pour le principal projet de diagnostic médical.
+
+      Enfin, le volet de la formation supérieure, initialement prévu, n'a pas été mis en œuvre durant cette première phase.
+
+II. DEUXIÈME PHASE DE LA STRATÉGIE deux mille vingt-trois à deux mille vingt-cinq : L'AMBITION DE DIFFUSION ÉCONOMIQUE.
+
+   A. Évolution des priorités et ajustements budgétaires face à l'IA générative.
+
+      La deuxième phase de la SNIA, annoncée en novembre deux mille vingt et un, visait initialement à conquérir les talents et transformer le potentiel scientifique en succès économiques avec une enveloppe totale de deux virgule un Md euros, dont un virgule cinq Md euros financés par l'État.
+
+      Ce lancement n'a été précédé d'aucune évaluation globale des actions et des résultats de la première phase de la stratégie.
+
+      Le cadre initial a dû être ajusté en raison des contraintes budgétaires et de la révolution de l'IA générative qui n'avait pas été anticipée.
+
+      L'axe directeur s'est finalement recentré sur la diffusion de l'IA dans l'économie avec quatre priorités, incluant le soutien à l'IA générative.
+
+      Le budget programmé pour cette phase s'est finalement élevé à mille cinquante-cinq M euros, soit un niveau inférieur d'un tiers aux un virgule cinq Md euros de financement de l'État annoncés en novembre deux mille vingt et un.
+
+   B. Consommation des crédits et défis de la gouvernance nationale.
+
+      La lenteur du démarrage de la plupart des dispositifs a entraîné un faible niveau de consommation des crédits, qui n'était que de trente-cinq pour cent au trente juin deux mille vingt-cinq.
+
+      La part des financements consacrée à l'accompagnement des entreprises pour l'intégration de solutions d'IA dans leurs modèles d'affaires est restée très faible.
+
+      La gouvernance de la stratégie nationale est demeurée complexe malgré des évolutions prometteuses et des exemples de coordination réussis avec le programme France deux mille trente.
+
+      Le pilotage s'est davantage appuyé sur la consultation d'experts à haut niveau que sur des indicateurs opérationnels pour éviter leur obsolescence rapide.
+
+   C. Consolidation de l'excellence en recherche et formation supérieure.
+
+      La deuxième phase de la SNIA a renforcé la structuration et l'excellence de la recherche et de la formation supérieure en IA.
+
+      Le soutien à la formation supérieure et à la recherche en IA concentre les 2/3 des crédits de cette phase.
+
+      La place de la France progresse de manière significative, passant de la treizième place dans le Global AI Index en septembre deux mille vingt-quatre à la cinquième en septembre deux mille vingt-cinq.
+
+      Dans le domaine spécifique de la recherche et de la formation supérieure en IA, le pays se hisse désormais au troisième rang mondial.
+
+      Plus de quatre mille chercheurs français sont aujourd'hui actifs dans le domaine de l'IA.
+
+   D. Progrès sur l'IA générative, la frugalité et le rayonnement international.
+
+      La mobilisation sur l'IA générative a permis l'émergence d'une dizaine d'acteurs alors qu'un seul existait début deux mille vingt-trois.
+
+      Le nombre de startups françaises en IA a doublé depuis deux mille vingt et un pour atteindre plus de mille entreprises en deux mille vingt-cinq.
+
+      Seize startups françaises sont valorisées à plus d'un milliard de dollars et les startups françaises en IA ont levé près de deux Md euros de fonds en deux mille vingt-quatre.
+
+      Les progrès sur les enjeux de frugalité et de confiance sont jugés réels, tandis que les capacités de calcul ont été étendues.
+
+      Le succès du Sommet pour l'action sur l'IA de Paris en février deux mille vingt-cinq a consacré le rôle moteur de la France sur la scène internationale.
+
+III. LES LACUNES IDENTIFIÉES DANS LA MASSIFICATION DE L'INTELLIGENCE ARTIFICIELLE.
+
+   A. Retard dans l'accompagnement des entreprises et des usages.
+
+      L'enjeu de la massification et de l'accompagnement de la diffusion de l'intelligence artificielle au-delà du cercle des spécialistes n'a pas suffisamment retenu l'attention durant la période deux mille vingt-trois à deux mille vingt-cinq.
+
+      La priorité donnée au soutien à la demande en solutions d'intelligence artificielle pour les entreprises n'a bénéficié que de dispositifs très modestes.
+
+      Cette situation a empêché l'accélération et la massification escomptées de la diffusion de l'intelligence artificielle au sein de l'économie.
+
+      La part des financements consacrée à l'intégration des solutions d'intelligence artificielle dans les modèles d'affaires et les processus opérationnels des entreprises est restée très faible.
+
+   B. Déficit d'adaptation des formations et de l'action publique.
+
+      Le retard pris en matière d'adaptation à l'intelligence artificielle de l'ensemble des formations initiales et continues n'a pas été rattrapé malgré des enjeux considérables.
+
+      Des chantiers incontournables concernant l'école et l'université restent encore à concevoir et à mettre en œuvre.
+
+      La transformation de l'action publique par l'intelligence artificielle n'a pas été une priorité de la deuxième phase de la SNIA et ses résultats sont restés très décevants.
+
+      L'administration se retrouve globalement en retard en dépit de quelques initiatives ponctuelles.
+
+   C. Manque de priorité accordée aux territoires et au grand public.
+
+      Les actions à destination des territoires et d'un public large n'ont pas constitué une priorité de la SNIA jusqu'à présent.
+
+      Ce manque de priorité est jugé problématique alors que les impacts de cette technologie à usage général s'accélèrent, s'intensifient et se généralisent.
+
+IV. PERSPECTIVES ET ENJEUX DE LA TROISIÈME PHASE LANCÉE EN deux mille vingt-cinq.
+
+   A. Les préalables nécessaires au changement d'échelle technologique.
+
+      Une troisième phase de la SNIA a été lancée à partir de février deux mille vingt-cinq.
+
+      Réussir le changement d'échelle imposé par la révolution de l'IA suppose que plusieurs préalables fondamentaux soient remplis.
+
+      La politique publique doit désormais traiter l'IA non plus comme un sujet de spécialistes mais comme une priorité incontournable de l'action publique.
+
+      L'enjeu est de passer d'une technologie de niche à une technologie à usage général qui touche tous les champs du savoir et de l'économie.
+
+   B. Approfondissement des acquis pour une transformation structurelle.
+
+      La France doit chercher à amplifier ses domaines d'excellence pour viser des transformations et des impacts davantage structurels.
+
+      Il est nécessaire d'ancrer l'écosystème de la formation, de la recherche et de l'innovation tout en changeant de paradigme pour renforcer les capacités de calcul.
+
+      L'accent doit être mis sur l'amplification des transferts vers l'industrie afin de renforcer la filière de l'IA de manière durable.
+
+      La politique doit également mettre l'IA au service du bien commun en renforçant la confiance et la sécurité.
+
+      Enfin, il faut répondre aux enjeux de besoins énergétiques, de frugalité et de soutenabilité de l'IA.
+
+   C. Les cinq défis critiques à placer au cœur des politiques publiques.
+
+      Le premier défi consiste à adapter la formation dans tous les secteurs et à anticiper les mutations du marché du travail.
+
+      Le deuxième défi est d'accélérer l'adoption des usages de l'IA par les entreprises pour éviter un retard de diffusion.
+
+      Il faut investir massivement sur la donnée, son accès, sa qualité, sa protection et son stockage souverain.
+
+      Un quatrième défi majeur concerne la construction d'une ambition réaliste en matière de composants et l'intégration des enjeux habilitants.
+
+      Le dernier défi est de faire de l'IA un levier de qualité, d'efficience et d'efficacité pour l'action publique.
+
+V. RECOMMANDATIONS DE LA COUR DES COMPTES POUR L'AVENIR.
+
+   A. Renforcement du pilotage interministériel et de l'efficience.
+
+      La Cour recommande de renforcer, d'ici fin deux mille vingt-cinq, le pilotage interministériel de la politique publique de l'IA par la constitution d'un secrétariat général ad hoc.
+
+      Il s'agit de mieux concilier l'ambition de cette politique avec les enjeux d'efficience et d'efficacité en procédant à une évaluation approfondie des résultats.
+
+      Cette démarche doit rechercher une plus grande complémentarité avec l'échelon européen, les territoires et le secteur privé.
+
+      Les autorités concernées incluent le Premier ministre, le ministère de l'économie, des finances et de la souveraineté industrielle et énergétique, ainsi que l'Inria.
+
+   B. Ancrage de l'excellence et soutien à l'industrie et à la recherche.
+
+      L'objectif est d'ancrer dans la durée l'excellence en matière de formation, de recherche et d'innovation en définissant mieux les besoins.
+
+      Il convient de favoriser les mobilités avec le secteur privé et de renforcer le transfert de la recherche vers le développement industriel.
+
+      La Cour préconise d'amplifier les transferts vers l'industrie et de renforcer la filière de l'IA, notamment en utilisant le levier de la commande publique.
+
+      Il est nécessaire d'accroître les capacités de calcul de façon coordonnée avec l'Union européenne par de nouveaux partenariats public-privé.
+
+      Ces infrastructures doivent garantir un accès ouvert à l'ensemble des utilisateurs tout en assurant le financement et l'exploitation des équipements.
+
+   C. Accélération de l'adoption par les entreprises et gestion des données.
+
+      La stratégie doit accompagner l'accélération et la massification de l'adoption par les entreprises de cas d'usage de l'IA adaptés à leurs besoins.
+
+      Cela passe par une augmentation de la communication, la mise à disposition de cas d'usage résolus et le soutien aux entreprises pionnières.
+
+      Il faut également promouvoir le développement d'une offre logicielle performante associée aux clouds souverains.
+
+      En coordination avec les parties prenantes, l'État doit renforcer l'accès à la donnée tout en garantissant sa qualité et sa protection.
+
+      L'investissement doit porter sur la protection des données sensibles, la propriété intellectuelle et les capacités de stockage souverain.
+
+   D. Transformation de l'action publique et enjeux de souveraineté.
+
+      La Cour préconise d'accélérer la transformation des administrations et des politiques publiques par un recours accru à la commande publique innovante.
+
+      La mise en place de mécanismes incitatifs, de mesures d'accompagnement et de formations spécifiques pour les agents est indispensable.
+
+      Il est crucial de mettre en œuvre les engagements en matière d'IA de confiance, de frugalité et de soutenabilité au niveau international.
+
+      L'ambition sur les composants électroniques doit être réaliste et mieux articulée avec les politiques sur l'électricité et la connectivité.
+
+      Enfin, l'IA doit être utilisée comme un levier de qualité, d'efficience et d'efficacité pour l'action publique.
+
+   E. Emploi, formation et recherche.
+
+      La sixième recommandation demande de mieux anticiper les évolutions du marché de l'emploi et d'adapter à l'IA les méthodes pédagogiques et le contenu de l'ensemble des formations supérieures.
+
+      Elle demande aussi de diffuser l'IA dans tous les secteurs de la recherche, de réorienter l'effort de formation continue et d'accompagner les mutations professionnelles.
+
+      La quatrième recommandation ajoute un suivi renforcé des acquisitions industrielles dans le secteur de l'IA.
+
+      La huitième invite à tenir compte des dernières avancées scientifiques en matière de données, comme l'apprentissage fédéré et l'IA décentralisée.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre les deux premières phases de la stratégie car la première phase deux mille dix-huit à deux mille vingt-deux se concentrait sur la recherche tandis que la deuxième phase deux mille vingt-trois à deux mille vingt-cinq visait la diffusion dans l'économie.
+
+      Une nuance importante réside dans le fait que la deuxième phase a été lancée sans évaluation préalable de la première phase et a vu la part de l'État passer de un virgule cinq Md euros annoncés à un virgule un Md euros programmés, les deux virgule un Md euros annoncés étant une enveloppe totale qui incluait d'autres financeurs.
+
+      Il convient de distinguer les succès de la recherche et de la formation supérieure qui sont réels de ceux de la transformation de l'action publique qui est jugée très décevante.
+
+      Attention à ne pas assimiler l'investissement de l'État à une enveloppe unique puisque le suivi budgétaire a été jugé lacunaire avec des difficultés à reconstituer des données cohérentes.
+
+      La stratégie n'est pas un bloc monolithique mais repose sur un jeu complexe entre plus de vingt acteurs impliqués dans la coordination ou la mise en œuvre.
+
+EXEMPLES CITÉS.
+
+      La France est passée de la treizième place dans le Global AI Index en septembre deux mille vingt-quatre à la cinquième place en septembre deux mille vingt-cinq.
+
+      Le supercalculateur Jean Zay est un exemple d'infrastructure de calcul dont la puissance, de trente-sept pétaflop/s à l'issue de la première phase, a plus que triplé pour atteindre cent vingt-six pétaflop/s.
+
+      Le budget de la première phase de la SNIA s'est élevé à un virgule trois Md euros alors que la deuxième phase a mobilisé un virgule un Md euros.
+
+      Le nombre de startups françaises en IA a doublé depuis deux mille vingt et un pour atteindre plus de mille entreprises actives en deux mille vingt-cinq.
+
+      Le Health Data Hub illustre les enjeux de souveraineté puisque le choix d'un cloud américain a entraîné des polémiques sur la protection des données de santé.

@@ -1,0 +1,225 @@
+CHARTE DE L'INTELLIGENCE ARTIFICIELLE DE LA JURIDICTION ADMINISTRATIVE DE DÉCEMBRE deux mille vingt-cinq.
+
+LEXIQUE COMPLET.
+
+      Le RIA désigne le Règlement européen sur l'intelligence artificielle du treize juin deux mille vingt-quatre.
+
+      Le RGPD désigne le Règlement général sur la protection des données du vingt-sept avril deux mille seize.
+
+      Le SIA désigne un système d'intelligence artificielle.
+
+      L'IA générative désigne une catégorie d'IA capable de créer de nouvelles données ou des contenus comme du texte ou des images en s'appuyant sur le machine learning.
+
+      Le biais d'ancrage désigne la difficulté à se départir d'une première impression ou d'une première proposition lors de l'utilisation d'un SIA.
+
+      Le biais de confirmation désigne la tendance à favoriser des informations qui confirment des croyances ou hypothèses préexistantes.
+
+      Le biais d'apprentissage désigne le risque que les résultats fournis par un SIA reflètent les tendances, préjugés ou partis pris contenus dans les données d'entraînement.
+
+      Le biais discriminatoire désigne le risque que l'IA reproduise des éléments tels que le racisme ou le sexisme issus des données d'entraînement.
+
+      L'hallucination désigne la présentation par un SIA d'informations fictives comme des jurisprudences ou des textes juridiques inventés de toutes pièces.
+
+      Le Conseil d'État est l'organisme qui gère les juridictions administratives et a produit cette charte en décembre deux mille vingt-cinq.
+
+      L'ANSSI désigne l'Agence nationale de sécurité des systèmes d'information.
+
+      La CEPEJ désigne la Commission européenne pour l'efficacité de la justice du Conseil de l'Europe.
+
+COURS DÉTAILLÉ.
+
+I. CADRE GÉNÉRAL ET CHAMP D'APPLICATION.
+
+   A. Objectifs et périmètre d'application.
+
+      La présente charte définit un cadre d'emploi de l'intelligence artificielle conforme à la déontologie des juridictions administratives gérées par le Conseil d'État.
+
+      Elle vise à encadrer l'usage de l'IA pour qu'il soit au bénéfice des usagers et des personnels de la juridiction administrative.
+
+      Le champ d'application s'étend à toutes les personnes participant aux missions de la juridiction administrative, quelles que soient leurs fonctions.
+
+      Cela inclut les membres, magistrats et personnels du Conseil d'État, des cours administratives d'appel, des tribunaux administratifs, de la Cour nationale du droit d'asile et du Tribunal du stationnement payant.
+
+   B. Cadre juridique national et européen.
+
+      Le texte s'inscrit dans le cadre juridique général du Règlement européen sur l'intelligence artificielle (RIA) du treize juin deux mille vingt-quatre.
+
+      Il respecte également le Règlement général sur la protection des données (RGPD) ainsi que la loi du six janvier mille neuf cent soixante-dix-huit dite informatique et libertés.
+
+      Le code des relations entre le public et l'administration est aussi intégré au cadre juridique applicable.
+
+      La charte complète le Code de justice administrative, la charte de déontologie et la charte informatique des juridictions administratives.
+
+      Elle s'inspire notamment de la charte de la Commission européenne pour l'efficacité de la justice (CEPEJ) du Conseil de l'Europe.
+
+   C. Typologie des systèmes d'IA concernés.
+
+      La charte se concentre principalement sur l'IA générative, capable de créer de nouveaux contenus comme du texte ou des images par apprentissage automatique.
+
+      Elle traite essentiellement des SIA externes développés par des tiers et accessibles sur internet, comme les chatbots grand public ou les éditeurs juridiques spécialisés.
+
+      Le document exclut l'usage des SIA à haut risque au sens du RIA pour ne porter que sur les systèmes de risque limité.
+
+      Les projets de SIA internes développés par la juridiction administrative, comme l'anonymisation des décisions, sont abordés de manière plus modeste dans cette version.
+
+      Ces systèmes internes sont destinés à des tâches procédurales étroites qui ne présentent pas de risque élevé pour l'interprétation de la loi.
+
+II. PRINCIPES DE L'UTILISATION DÉONTOLOGIQUE DE L'IA GÉNÉRATIVE.
+
+   A. Exclusivité de la décision et du raisonnement humain.
+
+      L'IA est un outil qui ne doit jamais décider et ne peut porter des appréciations qui doivent rester humaines.
+
+      Aucune décision de justice ne peut être prise de manière automatisée et sans contrôle humain.
+
+      L'IA ne peut pas interpréter une règle de droit, établir des faits, tenir un raisonnement juridique ou proposer une solution à un litige.
+
+      Le règlement européen sur l'intelligence artificielle précise que l'IA peut soutenir le pouvoir de décision mais ne doit pas remplacer l'activité humaine.
+
+      L'article vingt-deux du RGPD interdit les décisions affectant les droits et libertés qui seraient fondées exclusivement sur un traitement automatisé.
+
+      L'article quarante-sept de la loi du six janvier mille neuf cent soixante-dix-huit dispose qu'aucune décision de justice impliquant une appréciation sur le comportement d'une personne ne peut avoir pour fondement un traitement automatisé de données à caractère personnel destiné à évaluer certains aspects de la personnalité de cette personne.
+
+   B. Préservation de l'autonomie face aux biais cognitifs.
+
+      L'utilisation d'un SIA expose au risque de voir le raisonnement fortement influencé par les propositions de la machine.
+
+      Le biais d'ancrage désigne la difficulté à se départir d'une première proposition présentée par l'IA comme prête à l'emploi.
+
+      Le biais de confirmation conduit à favoriser des informations qui confirment des hypothèses préexistantes ou à s'adapter à l'utilisateur.
+
+      Le biais d'apprentissage signifie que les résultats peuvent refléter les tendances majoritaires ou les préjugés contenus dans les données d'entraînement.
+
+      Le biais discriminatoire peut reproduire des éléments de racisme ou de sexisme issus des données d'internet.
+
+      Les personnels doivent rester critiques vis-à-vis de l'IA pour conserver leur impartialité et leur indépendance conformément au code de justice administrative.
+
+   C. Obligation de vérification systématique des contenus.
+
+      Les SIA peuvent induire en erreur en présentant des informations fictives appelées hallucinations comme des jurisprudences ou des textes inventés.
+
+      Les résultats peuvent être inexacts, incomplets, trompeurs ou obsolètes car le système fonctionne par approche statistique et non par compréhension.
+
+      L'exactitude des faits et des références juridiques doit être systématiquement vérifiée avant d'utiliser ou d'invoquer une information.
+
+      Toute information obtenue à partir d'un SIA doit pouvoir être vérifiée par un autre moyen.
+
+      Il faut contrôler que les décisions citées existent réellement et qu'elles jugent bien ce que l'IA a indiqué.
+
+      La vérification doit aussi s'assurer que l'IA n'a pas omis la décision la plus importante ou mal hiérarchisé la jurisprudence.
+
+   D. Responsabilité professionnelle et usage environnemental.
+
+      Les personnels sont libres d'utiliser les outils autorisés par leur employeur mais ils assument le contenu généré par l'IA qu'ils reprennent à leur compte.
+
+      En cas d'erreur ou d'omission, il n'est pas possible de se défausser sur l'IA comme pour une simple recherche internet.
+
+      Un rapporteur qui reproduit un panorama jurisprudentiel obtenu par une IA est seul responsable s'il passe à côté d'une décision topique.
+
+      L'usage de l'IA doit être raisonné car chaque requête formulée a un impact environnemental non négligeable en énergie, eau et CO2.
+
+      Une requête sur un système d'IA grand public consomme dix fois plus d'électricité qu'une recherche sur un moteur de recherche classique selon l'Agence internationale de l'énergie.
+
+      Il convient de privilégier des moyens plus frugaux ou de limiter le nombre et la taille des prompts pour réduire cet impact.
+
+III. SÉCURITÉ ET CONFIDENTIALITÉ DES DONNÉES.
+
+   A. Risques liés aux systèmes d'IA externes.
+
+      Les chatbots accessibles au grand public présentent des risques de sécurité et de déontologie importants.
+
+      Ces systèmes sont majoritairement hébergés par des acteurs privés étrangers et les données transférées sont souvent réutilisées pour l'entraînement du système.
+
+      Donner une information à un chatbot par un prompt ou une pièce jointe équivaut à la publier sur internet.
+
+      Cela crée un enjeu majeur pour la protection des données personnelles et le respect du secret professionnel.
+
+   B. Interdictions relatives au secret professionnel et au droit d'auteur.
+
+      Aucun document couvert par un secret ne doit être versé dans un SIA externe.
+
+      Il est interdit de télécharger des mémoires, des pièces de dossiers contentieux, des notes de rapporteur ou des projets de décisions juridictionnelles.
+
+      L'usage est proscrit pour des documents contenant des données de santé sensibles ou des projets de décret soumis à une section consultative.
+
+      Le versement d'un projet de conclusions de rapporteur public est interdit car cela viole le secret professionnel et les droits d'auteur.
+
+      Toute rediffusion de ces conclusions est subordonnée à l'accord de l'auteur en respect du code de la propriété intellectuelle.
+
+      Il ne faut pas non plus utiliser l'IA pour corriger des fautes dans un projet de conclusions ou pour rédiger un courrier comportant des données personnelles.
+
+   C. Usages autorisés et sécurisés.
+
+      Seules les informations publiques peuvent être fournies à un SIA externe sans risque particulier de sécurité.
+
+      Il est possible de faire résumer ou de traduire un document qui est déjà public.
+
+      L'utilisation d'un chatbot est autorisée pour rechercher une information dans les travaux préparatoires d'une loi.
+
+      Par exemple, on peut lui demander d'identifier l'amendement ayant introduit un dispositif spécifique dans la loi.
+
+      Toute information obtenue par ce biais doit pouvoir être vérifiée par un autre moyen.
+
+IV. DÉVELOPPEMENT ET DÉPLOIEMENT DES SYSTÈMES D'IA INTERNES.
+
+   A. Nature des projets et limitation des risques.
+
+      La juridiction administrative ne prévoit aucun projet de développement de SIA présentant un haut niveau de risque selon le règlement européen sur l'IA, notamment pour l'interprétation des faits ou l'application de la loi.
+
+      Les projets envisagés se concentrent sur des tâches procédurales étroites présentant un risque limité, comme l'automatisation de l'anonymisation des décisions de justice ou l'aide à la recherche juridique.
+
+      Les futurs outils pourront viser la facilitation de tâches préparatoires telles que la préparation des certificats de non-recours, l'audiencement des affaires ou la gestion des stocks de dossiers.
+
+      L'IA est conçue uniquement comme une aide à la réalisation de tâches qui n'ont aucune incidence sur le résultat de la prise de décision et ne se substituent jamais à l'appréciation humaine.
+
+      La juridiction s'astreint à un principe de réversibilité qui garantit la capacité de réaliser les tâches manuellement sans recourir aux systèmes d'IA.
+
+   B. Garanties de transparence et d'explicabilité.
+
+      La juridiction administrative s'engage à rendre public l'usage des SIA qu'elle développe en précisant leurs finalités et les garanties de contrôle humain associées.
+
+      Tout système développé devra permettre aux tiers d'accéder à la documentation, d'auditer le système et d'en comprendre l'explicabilité, sous réserve des documents couverts par un secret.
+
+      Si l'IA est utilisée dans des documents administratifs comme des courriers ou des certificats de non-recours, les usagers devront être informés de son utilisation et de la vérification humaine effectuée.
+
+      Cette obligation d'information est cohérente avec l'article L. trois cent onze-3-1 du code des relations entre le public et l'administration qui impose une mention explicite pour les décisions individuelles fondées sur un traitement algorithmique.
+
+   C. Exigences de performance et de durabilité.
+
+      Le déploiement des outils repose sur une logique d'expérimentation où seuls les systèmes offrant un bénéfice supérieur aux coûts humains, financiers, environnementaux et aux risques de sécurité sont mis à l'échelle.
+
+      La juridiction vise la neutralité environnementale globale en accompagnant tout déploiement d'une évaluation environnementale pour mesurer et réduire l'impact de l'IA.
+
+      Cette démarche de réduction de l'impact pourra s'appuyer sur l'application du référentiel général pour l'IA frugale de l'AFNOR.
+
+   D. Enjeux de souveraineté et d'autonomie stratégique.
+
+      Tout SIA développé par la juridiction administrative doit présenter des garanties strictes de souveraineté, de sécurité et de protection des données.
+
+      Une attention particulière est portée à la localisation des serveurs, au choix du modèle de langage et aux modalités de recours à des solutions du secteur privé.
+
+      Le développement de ces systèmes doit impérativement être conforme aux recommandations de sécurité de l'ANSSI.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre l'IA comme outil d'aide et l'IA comme décideur car la charte interdit formellement que l'IA porte des appréciations humaines ou prenne des décisions de justice automatisées.
+
+      Une confusion possible réside dans la distinction entre les SIA de risque limité et les SIA à haut risque qui sont exclus de la présente charte car ils concernent l'interprétation de la loi.
+
+      Il est crucial de ne pas confondre le biais d'ancrage avec le biais de confirmation qui sont deux mécanismes cognitifs différents pouvant influencer l'autonomie de décision des personnels.
+
+      L'usage de l'IA ne décharge pas l'utilisateur de sa responsabilité puisque toute erreur ou omission dans une production professionnelle est imputée à la personne qui reprend le contenu.
+
+      Il faut nuancer l'usage des SIA externes en rappelant que si l'accès n'est pas interdit, le versement de documents couverts par le secret ou le droit d'auteur est strictement proscrit.
+
+EXEMPLES CITÉS.
+
+      Une requête sur un système d'IA grand public consomme dix fois plus d'électricité qu'une recherche effectuée sur un moteur de recherche internet classique.
+
+      L'utilisation d'un chatbot pour résumer un mémoire ou un dossier de procédure est un exemple d'usage à proscrire car cela expose des données confidentielles ou personnelles.
+
+      Le règlement européen sur l'intelligence artificielle du treize juin deux mille vingt-quatre et le RGPD constituent les cadres juridiques majeurs sur lesquels s'appuie la charte.
+
+      L'article vingt-deux du RGPD interdit les décisions affectant les droits et libertés qui seraient fondées exclusivement sur un traitement automatisé incluant le profilage.
+
+      La charte mentionne que l'anonymisation des décisions de justice ou la communication entre membres du personnel sont des tâches procédurales étroites présentant un risque limité.

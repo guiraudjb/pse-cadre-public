@@ -1,0 +1,275 @@
+RAPPORT SUR L'EMPREINTE ENVIRONNEMENTALE DE L'INTELLIGENCE ARTIFICIELLE ET LES RECOMMANDATIONS DU SÉNAT.
+
+LEXIQUE COMPLET.
+
+      La loi REEN désigne la loi n° 2021-1485 du quinze novembre deux mille vingt et un visant à réduire l'empreinte environnementale du numérique en France.
+
+      L'IA désigne la possibilité pour une machine de reproduire des comportements liés aux humains, tels que le raisonnement, la planification et la créativité.
+
+      L'ADEME désigne l'agence de l'environnement et de la maîtrise de l'énergie.
+
+      L'ARCEP désigne l'autorité de régulation des communications électroniques, des postes et de la distribution de la presse.
+
+      Le PUE désigne le coefficient d'efficacité énergétique qui mesure l'efficacité énergétique d'un centre de données.
+
+      Le GPU désigne le processeur graphique, ou graphic processor unit, utilisé pour l'entraînement et l'inférence des modèles.
+
+      Le WUE désigne le water usage effectiveness qui mesure la quantité d'eau consommée par un centre de données.
+
+      Le ZAN désigne l'objectif du zéro artificialisation nette introduit par la loi Climat et Résilience.
+
+      L'ACV désigne l'analyse de cycle de vie utilisée pour évaluer l'empreinte environnementale.
+
+      Le RGESN désigne le référentiel général de l'écoconception des services numériques élaboré par l'ARCEP et l'ARCOM.
+
+COURS DÉTAILLÉ.
+
+I. CONTEXTE ET CADRE LÉGISLATIF DE L'EMPREINTE NUMÉRIQUE.
+
+   A. La France et la loi Reen comme précurseur.
+
+      La France est le premier pays au monde à avoir légiféré sur l'empreinte environnementale du numérique grâce à la loi n° 2021-1485 du quinze novembre deux mille vingt et un, dite loi Reen.
+
+      Cette législation est issue d'une initiative sénatoriale et s'appuie sur les conclusions d'une mission d'information de deux mille vingt sur l'empreinte environnementale du numérique.
+
+      Le cadre posé par cette loi est transversal et inclut la mesure des impacts, la formation à la sobriété numérique, l'écoconception des services et la réduction de l'empreinte des centres de données.
+
+      La loi vise également à limiter le renouvellement des appareils en luttant contre l'obsolescence logicielle et à promouvoir des infrastructures réseaux moins énergivores.
+
+   B. Le bilan positif de la régulation numérique.
+
+      Près de cinq ans après son adoption, le bilan de la loi Reen apparaît globalement positif car elle a structuré l'action de l'Ademe et de l'Arcep.
+
+      Cette réglementation a permis de libérer de l'information, d'améliorer la connaissance des impacts et de mobiliser la recherche ainsi que les acteurs publics.
+
+      L'enseignement dédié à l'empreinte environnementale du numérique est désormais présent au collège, dans les universités et dans les écoles d'ingénieurs depuis la rentrée deux mille vingt-deux.
+
+      L'Arcep est reconnue par l'UIT et la Banque mondiale comme le premier et unique régulateur sectoriel à publier régulièrement des indicateurs sur les impacts environnementaux du numérique.
+
+   C. L'essor inédit de l'intelligence artificielle générative.
+
+      Le développement de l'IA, et particulièrement de l'IA générative, se fait à un rythme inédit qui impose d'actualiser le cadre de la loi Reen de deux mille vingt et un.
+
+      L'adoption de l'IA générative est extrêmement rapide, comme l'illustre le cas de ChatGPT qui a atteint cent millions d'utilisateurs seulement deux mois après son lancement fin deux mille vingt-deux.
+
+      En deux mille vingt-cinq, l'Arcep dénombrait sept cents millions d'utilisateurs hebdomadaires de l'IA générative, marquant une rupture technologique majeure par rapport aux innovations précédentes.
+
+      En France, le taux d'usage de l'IA dans la population est passé de vingt pour cent en deux mille vingt-trois à quarante-huit pour cent en deux mille vingt-cinq, ce qui représente un usage régulier pour un Français sur deux.
+
+      Ce choc technologique déplace l'essentiel de l'empreinte environnementale des terminaux vers les infrastructures de calcul et les centres de données.
+
+II. L'IMPACT ENVIRONNEMENTAL DE L'IA ET DES CENTRES DE DONNÉES.
+
+   A. Émissions de gaz à effet de serre et consommation électrique.
+
+      Le développement de l'IA générative entraîne un changement d'échelle majeur pour les centres de données, dont la puissance peut atteindre cent MW ou même un GW contre dix MW pour un centre classique.
+
+      La consommation électrique mondiale des centres de données, passée de cent quarante-cinq TWh en deux mille quatorze à six cents TWh en deux mille vingt-quatre, pourrait atteindre entre mille deux cent cinquante et mille cinq cents TWh en deux mille trente selon le Shift Project.
+
+      L'IA pourrait représenter environ cinq cents TWh en deux mille trente, soit jusqu'à la moitié de la consommation des centres de données, avec un taux de croissance annuel moyen de trente pour cent entre deux mille vingt-trois et deux mille trente-cinq.
+
+      Les émissions mondiales de gaz à effet de serre des centres de données pourraient atteindre entre six cent trente et neuf cent cinquante MtCO2eq en deux mille trente, ce qui équivaut jusqu'à deux fois les émissions annuelles de la France.
+
+      En France, la consommation électrique des centres de données est de l'ordre de quatre TWh, mais RTE estime qu'elle pourrait atteindre entre dix-neuf et vingt-huit TWh en deux mille trente-cinq, soit près de quatre pour cent de la consommation nationale.
+
+   B. Dépendance accrue aux minéraux critiques et enjeux de souveraineté.
+
+      L'essor de l'IA générative accroît l'empreinte matière des centres de données en raison du recours massif aux processeurs graphiques, ou GPU, qui sont de grands consommateurs de minéraux critiques.
+
+      La demande en métaux pour le numérique pourrait augmenter de cent soixante-dix-neuf pour cent entre deux mille vingt et deux mille cinquante, alors que l'épuisement théorique de minerais comme le cuivre, le cobalt, le lithium ou le nickel pourrait intervenir entre deux mille trente-cinq et deux mille cinquante.
+
+      L'obsolescence des équipements est accélérée par la nécessité de rester compétitif, puisque la durée d'utilisation moyenne d'un processeur graphique est de seulement trois ans contre cinq à huit ans pour un processeur conventionnel.
+
+      La question de la souveraineté économique est centrale car l'approvisionnement est concentré géographiquement et contrôlé par la Chine, qui détient quatre-vingt-dix-huit pour cent de la production de gallium et soixante pour cent de celle du germanium.
+
+   C. Consommation d'eau et techniques de refroidissement.
+
+      Les prélèvements d'eau liés aux centres de données devraient atteindre neuf mille millions de m3 en deux mille trente, soit l'équivalent d'un tiers des prélèvements annuels d'eau en France.
+
+      L'impact hydrique dépend des techniques de refroidissement, les tours aéroréfrigérantes étant les plus gourmandes car elles fonctionnent par évaporation, avec des pertes pouvant atteindre un à neuf litres par kWh.
+
+      Le free cooling utilise l'air ambiant pour réduire la consommation d'eau, tandis que le direct liquid cooling utilise des liquides en circuit fermé pour une précision accrue sur les composants à haute densité.
+
+      L'immersion est une technologie de rupture où les serveurs sont plongés dans un liquide diélectrique, ce qui permet d'atteindre une consommation d'eau nulle grâce au fonctionnement en circuit fermé.
+
+      En France, l'empreinte hydrique est actuellement moindre grâce à des techniques performantes, avec un WUE de zéro virgule trois L/KWh en moyenne et même zéro virgule zéro deux L/KWh pour certains centres très efficients.
+
+   D. Enjeux fonciers et objectif de zéro artificialisation nette.
+
+      Le développement des centres de données consomme du foncier, un enjeu crucial dans le contexte de l'objectif de zéro artificialisation nette, ou ZAN, introduit par la loi Climat et Résilience.
+
+      La loi prévoit un objectif d'absence d'artificialisation nette des sols d'ici deux mille cinquante, après une réduction de moitié de la consommation d'espaces naturels, agricoles et forestiers sur la période deux mille vingt et un à deux mille trente et un.
+
+      Le baromètre du foncier économique de deux mille vingt-six estime les besoins en foncier des centres de données à cinq pour cent, ce qui reste inférieur aux besoins de l'industrie qui s'élèvent à trente-six pour cent.
+
+      Pour limiter l'impact, les professionnels comme Data4 ou OVHcloud privilégient la réutilisation de friches industrielles, comme les anciens sites d'Alcatel ou de Nokia, plutôt que l'artificialisation de terrains vierges.
+
+III. LE POTENTIEL DE L'IA AU SERVICE DE L'ENVIRONNEMENT.
+
+   A. L'IA comme catalyseur de la transition écologique.
+
+      L'intelligence artificielle est perçue comme un catalyseur essentiel pour l'action climatique et un levier majeur de décarbonation de l'économie.
+
+      Elle permet de comprendre la dynamique des écosystèmes en s'appuyant sur la complexité biologique pour optimiser la gestion des ressources.
+
+      Le potentiel de l'IA pour l'environnement est un sujet de consensus, bien que la quantification précise de son impact reste complexe.
+
+      L'IA peut agir de manière directe par la création de systèmes dédiés à l'utilité écologique ou de manière indirecte en améliorant l'efficacité énergétique.
+
+   B. Exemples d'applications sectorielles (énergie, agriculture, biodiversité).
+
+      Dans le secteur de l'énergie, le dispositif Advizeo utilise l'IA pour automatiser le pilotage des bâtiments et réduire les consommations.
+
+      L'agriculture bénéficie de l'outil Pixagri de TerraNIS qui évalue la biomasse pour aider les exploitants à réduire l'apport d'engrais.
+
+      Pour la gestion de l'eau, la mission quatre-vingt-dix + utilise la détection acoustique pour identifier les fuites dans les réseaux d'eau potable.
+
+      En matière de biodiversité, le projet CarHab vise à cartographier la végétation française pour établir une carte des habitats naturels d'ici deux mille vingt-six.
+
+      La lutte contre les incendies est renforcée par le projet Goliat qui estime le risque de survenue d'incendie par commune en Corse.
+
+      L'urbanisme durable s'appuie sur Urba AI pour intégrer les enjeux écologiques dans les plans locaux d'urbanisme.
+
+   C. Le concept de l'AI for Green.
+
+      Le concept de l'AI for Green désigne l'utilisation de l'intelligence artificielle pour optimiser les opérations et renforcer l'efficacité environnementale.
+
+      Le groupe Veolia intègre l'IA au cœur de son programme stratégique deux mille vingt-quatre à deux mille vingt-sept à travers le programme AI for GreenUp.
+
+      Ce programme vise trois objectifs majeurs que sont la décarbonation, la dépollution et la régénération des ressources.
+
+      Un partenariat stratégique avec Mistral AI a été lancé en février deux mille vingt-cinq pour alimenter des plateformes avec des modèles de langage frugaux.
+
+      L'IA permet notamment de réaliser des économies d'énergie massives, comme l'illustre l'exemple de Veolia qui économise dix fois plus d'énergie qu'elle n'en consomme pour la purification de l'eau.
+
+IV. STRATÉGIES POUR UNE EXCELLENCE ENVIRONNEMENTALE ET UNE ATTRACTIVITÉ FRANÇAISE.
+
+   A. L'attractivité de la France par son mix électrique décarboné.
+
+      L'implantation des centres de données dédiés à l'IA en France constitue un levier majeur pour réduire leur empreinte carbone.
+
+      Le mix électrique français est décarboné à quatre-vingt-quinze pour cent, ce qui présente l'une des plus faibles intensités carbone au monde.
+
+      La France dispose d'une production électrique abondante permettant d'accueillir de nouvelles capacités sans compromettre l'électrification des autres secteurs.
+
+      Ces atouts environnementaux s'accompagnent de facteurs économiques favorables comme une électricité relativement bon marché et une qualité de réseau électrique.
+
+      En deux mille vingt-cinq, la France s'est positionnée comme le premier pays au monde pour les investissements dans les centres de données.
+
+   B. Accélération des raccordements et simplification administrative.
+
+      L'attractivité nationale est actuellement freinée par des délais de raccordement au réseau pouvant atteindre cinq à sept ans.
+
+      La complexité des procédures administratives constitue un autre obstacle majeur au développement des infrastructures de calcul.
+
+      Les rapporteurs proposent de créer un choc d'accélération pour les raccordements en faisant des centres de données dédiés à l'IA des projets prioritaires.
+
+      Il est préconisé d'inscrire le dispositif fast track au cœur de la stratégie de RTE afin d'accélérer réellement les projets.
+
+      La doctrine de RTE devrait être refondée pour passer d'une logique de premier arrivé premier servi à une logique de premier prêt premier servi.
+
+      Un audit de la procédure administrative d'implantation ainsi qu'un parangonnage international sont nécessaires pour éliminer les freins persistants.
+
+   C. Intégration territoriale et valorisation de la chaleur fatale.
+
+      Il est essentiel de renforcer l'acceptabilité territoriale et environnementale des centres de données en favorisant leur intégration dans les territoires.
+
+      Le développement de la récupération et de la valorisation de leur chaleur fatale est une piste privilégiée, notamment via la création d'un fonds de garantie chaleur fatale.
+
+      L'encouragement à la mutualisation des emprises et des infrastructures avec d'autres activités peut se faire par le développement de bâtiments mixtes et multi-niveaux.
+
+      Le choix d'implantation sur d'anciens sites industriels est une stratégie retenue par les professionnels et encouragée par les pouvoirs publics.
+
+      Des entreprises comme Data4 privilégient la reconversion de sites comme celui d'Alcatel ou de Nokia pour limiter l'artificialisation des sols.
+
+      L'objectif est de s'inscrire dans la démarche du zéro artificialisation nette introduit par la loi Climat et Résilience.
+
+V. LE DÉVELOPPEMENT D'UNE INTELLIGENCE ARTIFICIELLE FRUGALE.
+
+   A. Soutien aux petits modèles spécialisés et à l'innovation.
+
+      La France cherche à consolider son leadership sur l'IA frugale en soutenant le développement de modèles adaptés aux besoins et moins gourmands en ressources.
+
+      Cette stratégie repose sur une campagne d'information auprès des acteurs publics et privés ainsi que sur la mise en place de dispositifs financiers adaptés.
+
+      Le soutien public doit également viser les entreprises innovantes qui contribuent directement à l'émergence de solutions d'IA frugale.
+
+      L'objectif est de favoriser des modèles spécialisés qui consomment moins de puissance de calcul que les grands modèles de langage généralistes.
+
+   B. Levier de la commande publique pour l'achat responsable.
+
+      L'activation de la commande publique constitue un levier majeur pour accélérer le développement et l'adoption de solutions d'IA frugale.
+
+      Les rapporteurs préconisent la diffusion et la généralisation de l'usage de la fiche pratique pour l'achat responsable de solutions d'IA élaborée en novembre deux mille vingt-cinq.
+
+      Une proposition est faite d'intégrer directement dans la loi un critère d'empreinte environnementale des services d'IA pour les achats publics.
+
+      Cette mesure permettrait d'orienter les dépenses de l'État vers des technologies respectueuses des limites planétaires.
+
+   C. Vers une politique industrielle européenne et un Airbus de l'IA.
+
+      Les rapporteurs appellent à lancer une politique européenne ambitieuse, incluant un volet industriel, en faveur du développement d'une IA durable.
+
+      Cette ambition pourrait aboutir à la création d'un Airbus de l'IA afin de renforcer la compétitivité et la souveraineté du continent.
+
+      Il est indispensable de porter au niveau européen le référentiel général pour l'IA frugale ainsi que le référentiel général d'écoconception des services numériques (RGESN).
+
+      La mise en œuvre de mesures d'écoconception des services numériques, et particulièrement des services d'IA, doit être instaurée à l'échelle de l'Union européenne.
+
+VI. MESURE, INFORMATION ET SENSIBILISATION DES USAGES.
+
+   A. Standardisation des analyses de cycle de vie et rôle de l'Arcep.
+
+      Les analyses de cycle de vie publiées en deux mille vingt-cinq par Mistral AI et Google sont des initiatives privées bienvenues mais elles restent insuffisantes.
+
+      Le manque de transparence des grandes entreprises et l'absence de méthodologie commune rendent les résultats de ces évaluations impossibles à comparer.
+
+      Les rapporteurs proposent de confier à l'Arcep le soin de définir les données relatives à l'empreinte environnementale des modèles de langage dans le respect du secret des affaires.
+
+      Cette mesure permettrait aux chercheurs et à la société civile de vérifier la robustesse des analyses et de conduire leurs propres études.
+
+      Il est également indispensable de définir un standard européen d'évaluation pour les grands modèles de langage et d'interdire toute allégation environnementale non fondée sur ce standard.
+
+   B. Création d'un écoscore pour les modèles de langage.
+
+      La création d'un écoscore pour les principaux modèles de langage est une recommandation majeure pour permettre aux utilisateurs de comparer les empreintes.
+
+      Cet outil permettrait aux consommateurs de privilégier les modèles les plus sobres lors de leurs utilisations.
+
+      Cette démarche s'inscrit dans une volonté de rendre l'impact environnemental des services d'IA plus lisible et comparable pour tous.
+
+   C. Éducation et campagnes de sensibilisation à la sobriété numérique.
+
+      La réduction de l'empreinte de l'IA nécessite une évolution des usages car une requête à une IA générative consomme environ dix fois plus d'énergie qu'une recherche classique.
+
+      Les rapporteurs appellent au lancement d'une campagne nationale de sensibilisation présentant les effets de l'IA sur l'environnement et les bonnes pratiques pour les réduire.
+
+      Une démarche similaire doit être engagée à l'échelle européenne pour accompagner cette transition vers un usage plus sobre.
+
+      Il est également souhaité de généraliser l'éducation à l'IA en intégrant systématiquement son empreinte environnementale dans les enseignements du numérique.
+
+      Cette éducation doit couvrir tout le parcours scolaire, de l'école à l'enseignement supérieur et dans les écoles d'ingénieurs.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre l'empreinte des terminaux avec celle des centres de données car l'essor de l'IA déplace l'impact environnemental vers les infrastructures de calcul.
+
+      L'évaluation de l'empreinte de l'IA est complexe car il est difficile de distinguer ses effets de ceux du numérique en général et le manque de données constitue une limite structurelle.
+
+      L'impact carbone dépend fortement du mix électrique du pays d'implantation et la consommation d'électricité de la seule IA pourrait atteindre cinq cents TWh en deux mille trente, sur mille deux cent cinquante à mille cinq cents TWh pour l'ensemble des centres de données.
+
+      La consommation d'eau des centres de données est une donnée peu documentée mais elle est nettement moindre en France par rapport à d'autres pays grâce aux techniques de refroidissement utilisées.
+
+      L'IA peut être un catalyseur pour l'action climatique mais son potentiel de compensation de son propre impact environnemental reste encore à concrétiser et demeure incertain.
+
+EXEMPLES CITÉS.
+
+      ChatGPT a atteint cent millions d'utilisateurs en deux mois après son lancement fin deux mille vingt-deux et l'IA générative comptait sept cents millions d'utilisateurs hebdomadaires en deux mille vingt-cinq.
+
+      La loi Reen du quinze novembre deux mille vingt et un a fait de la France un précurseur en légiférant sur l'empreinte environnementale du numérique.
+
+      Le groupe Veolia utilise l'IA pour gérer ses systèmes d'aération de purification de l'eau et a réussi à économiser dix fois plus d'énergie que l'IA n'en a consommé.
+
+      En France, le Water Usage Effectiveness des centres de données est de zéro virgule trois L/KWh alors qu'il est de un virgule huit L/KWh aux États-Unis.
+
+      Le campus de Marcoussis de l'entreprise Data4 comprend vingt-cinq centres de données pour une puissance de deux cent cinquante MW sur cent dix hectares.

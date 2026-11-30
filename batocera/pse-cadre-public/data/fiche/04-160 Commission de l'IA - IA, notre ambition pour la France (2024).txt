@@ -1,0 +1,273 @@
+SYNTHÈSE DU RAPPORT DE LA COMMISSION DE L'INTELLIGENCE ARTIFICIELLE SUR L'AMBITION POUR LA FRANCE.
+
+LEXIQUE COMPLET.
+
+      L'IA désigne l'intelligence artificielle, un ensemble d'outils numériques et de systèmes capables d'établir des prévisions, de formuler des recommandations ou de prendre des décisions.
+
+      L'IA générative désigne une catégorie d'intelligence artificielle qui permet de générer de nouveaux contenus sous la forme de texte, d'image, de son, de vidéo ou de code.
+
+      Le GPU désigne le processeur graphique, un équipement de puissance de calcul indispensable dont une seule entreprise américaine détient quatre-vingts pour cent des parts de marché mondial.
+
+      La CNIL désigne la Commission nationale de l'informatique et des libertés, l'organisme dont le mandat pourrait être modernisé pour inclure un objectif d'innovation.
+
+      Le PIB désigne le produit intérieur brut, dont la hausse pourrait être comprise entre deux cent cinquante et quatre cent vingt Md euros en dix ans grâce à l'IA en France.
+
+      L'apprentissage automatique désigne une approche statistique de l'IA où la machine est entraînée à identifier des relations statistiques entre des données d'entraînement.
+
+      Le token désigne une unité élémentaire de texte utilisée par les modèles de langue pour décomposer une requête avant de générer une réponse.
+
+      L'hallucination désigne une réponse erronée produite par un modèle d'IA générative qui présente des caractéristiques d'humanité tout en étant fausse.
+
+      La Commission de l'intelligence artificielle désigne l'organisme chargé de présenter des propositions opérationnelles au Président de la République pour faire de la France un pays à la pointe de cette révolution.
+
+      Le programme mondial pour l'intelligence artificielle désigne une initiative cofondée par la France en deux mille vingt.
+
+      Le règlement européen relatif à l'IA désigne le cadre législatif qui prévoit la transparence des données d'entraînement des grands modèles.
+
+      Le mécanisme un pour cent IA désigne une proposition de solidarité par laquelle les acteurs investissant dans la puissance de calcul alloueraient un pour cent de leurs ressources aux pays en voie de développement.
+
+COURS DÉTAILLÉ.
+
+I. INTRODUCTION ET CONTEXTE DE LA RÉVOLUTION DE L'IA.
+
+   A. Historique et évolution de l'IA depuis les années mille neuf cent cinquante.
+
+      L'intelligence artificielle n'est pas une nouveauté car elle date des années mille neuf cent cinquante. Le mathématicien Alan Turing s'est intéressé dès mille neuf cent cinquante à la capacité d'une machine à imiter une conversation.
+
+      Le terme d'intelligence artificielle est apparu pour la première fois en mille neuf cent cinquante-six. La recherche a alors développé une approche dite symbolique fondée sur des règles déductives de type si et alors.
+
+      Une approche statistique appelée apprentissage automatique a pris de l'ampleur à compter des années mille neuf cent quatre-vingt-dix. Contrairement à l'approche symbolique, l'humain veille à ce que l'ordinateur apprenne à identifier des relations statistiques entre les données.
+
+      Le succès de l'apprentissage machine repose sur deux ingrédients indispensables que sont les données et une puissance de calcul. Ces éléments ont bénéficié de la numérisation de la société et de l'émergence du cloud.
+
+      L'histoire de l'IA est marquée par des exploits comme la victoire de Deep Blue sur Gary Kasparov en mille neuf cent quatre-vingt-dix-sept ou la défaite de Ke Jie face à AlphaGo en deux mille dix-sept. Ces événements illustrent la progression constante de la technologie.
+
+   B. Le tournant majeur de l'IA générative.
+
+      L'émergence de l'IA générative constitue un tournant majeur de l'histoire de l'innovation. Elle permet de générer de nouveaux contenus sous la forme de texte, d'image, de son, de vidéo ou de code.
+
+      Cette technologie se distingue par une grande simplicité d'utilisation grâce aux interfaces de dialogue. Il est possible d'interagir avec la machine par écrit ou par oral pour commander la génération d'un contenu.
+
+      La génération de contenu est extrêmement rapide, prenant seulement quelques secondes pour des tâches complexes. Le résultat produit est également très réaliste et présente des caractéristiques d'humanité comme la clarté des propos.
+
+      Certains modèles présentent des aptitudes impressionnantes, comme la capacité de réussir des examens du barreau aux États-Unis. Ces performances ouvrent la voie à l'automatisation de nombreuses tâches auparavant difficiles à automatiser.
+
+      L'IA générative pourrait devenir la plateforme numérique dominante, succédant aux ordinateurs personnels et aux smartphones. Ce changement de plateforme redistribue le pouvoir aux entreprises qui contrôlent ces nouveaux outils.
+
+   C. Fonctionnement technique et chaîne de valeur économique.
+
+      Les systèmes d'IA générative s'appuient sur des modèles de fondation entraînés sur d'importants volumes de données. Le modèle analyse des unités élémentaires de texte appelées tokens pour produire une réponse.
+
+      Le fonctionnement repose sur des probabilités associées à chaque token successeur. Il est important de noter que les modèles n'appréhendent pas la signification des mots mais projettent des probabilités statistiques.
+
+      La chaîne de valeur économique commence en amont avec les équipements de puissance de calcul comme les processeurs graphiques. Elle inclut également les plateformes de données et les centres de données.
+
+      Au milieu de la chaîne se trouvent les créateurs des modèles de fondation qui sont entraînés sur de grands corpus. Ces modèles sont ensuite déclinés de manière opérationnelle par des services de déploiement.
+
+      En aval, la chaîne comprend les éditeurs de logiciels et les services d'accompagnement qui aident les organisations. Les utilisateurs finaux sont les entreprises, les administrations, les associations et les individus.
+
+      L'économie se divise ainsi en une économie de l'IA et une économie par l'IA. Le déploiement de ces technologies pourrait potentiellement doubler la croissance économique de la France.
+
+II. ENJEUX SOCIÉTAUX ET PERCEPTION DE L'INTELLIGENCE ARTIFICIELLE.
+
+   A. Dédiabolisation et gestion des risques (imperfections, malveillance, risques systémiques).
+
+      L'intelligence artificielle ne doit pas être vue comme une menace existentielle pour l'humanité, mais comme un outil nécessitant une vigilance constante.
+
+      Les risques d'imperfection se manifestent par des hallucinations où les modèles génèrent des réponses erronées ou des faits totalement fictifs.
+
+      L'utilisation malveillante peut inclure la cybercriminalité, la désinformation ou la production de contenus illicites par des acteurs mal intentionnés.
+
+      Des risques systémiques émergent de la concentration du pouvoir technologique entre les mains d'un petit nombre d'acteurs ou de pays.
+
+      La Commission préconise la création d'une Organisation mondiale de l'IA pour définir des normes contraignantes et assurer l'audit des systèmes.
+
+   B. Impact sur la prospérité et la productivité économique.
+
+      L'IA pourrait doubler la croissance économique de la France grâce à l'automatisation de certaines tâches et à l'augmentation de la productivité.
+
+      En dix ans, la hausse du PIB pourrait se situer entre deux cent cinquante et quatre cent vingt Md euros, ce qui équivaut à la valeur ajoutée de l'industrie entière.
+
+      L'adoption de l'IA générative peut accroître la productivité des employés de service client de vingt-cinq pour cent, dont quatorze pour cent dès le premier mois, selon une étude publiée en deux mille vingt-trois.
+
+      L'IA agit comme un accélérateur d'innovation en facilitant la découverte de nouveaux matériaux ou de nouvelles protéines.
+
+      Cette hausse de la croissance est toutefois considérée comme transitoire car les gains de productivité s'estompent une fois l'IA pleinement adoptée.
+
+   C. Transformation de l'emploi et de la qualité de vie au travail.
+
+      La majorité des métiers vont évoluer avec des tâches en plus et des tâches en moins plutôt que de disparaître totalement.
+
+      Si l'automatisation peut supprimer certains emplois, l'IA devrait globalement être favorable à l'emploi en créant de nouveaux métiers.
+
+      L'IA peut améliorer la qualité de vie au travail en automatisant des tâches ingrates ou fastidieuses pour les salariés.
+
+      Le dialogue social doit devenir la pierre angulaire du recours à l'IA pour accompagner les transitions professionnelles.
+
+      La formation massive et continue est indispensable pour éviter l'obsolescence des compétences et réussir les reconversions.
+
+III. VISION STRATÉGIQUE POUR L'HUMANISME ET LA SOUVERAINETÉ.
+
+   A. Piliers de l'humanisme : formation, dialogue social et service public.
+
+      Le déploiement de l'IA doit viser un objectif d'humanisme en accordant davantage de pouvoir aux citoyens et aux travailleurs. La Commission identifie trois piliers fondamentaux pour y parvenir que sont la formation, le dialogue social et le service public.
+
+      Un plan de sensibilisation et de formation de la nation doit être lancé immédiatement pour permettre une appropriation collective des enjeux. Cela inclut l'animation de débats publics, la structuration de l'enseignement supérieur et la massification de la formation continue pour tous les âges.
+
+      Le renouveau du dialogue social doit constituer la pierre angulaire du recours à l'IA par une démarche partenariale à l'échelle nationale et de l'entreprise. Des investissements sont nécessaires pour analyser les impacts de l'IA sur la quantité et la qualité de l'emploi.
+
+      L'IA doit être mise au profit de la qualité du service public pour personnaliser l'éducation, accorder plus de temps au soin et réduire la bureaucratie. Cette transformation exige une mutation profonde des infrastructures numériques et de la conduite des projets administratifs.
+
+   B. Enjeux de souveraineté : financement, puissance de calcul et accès aux données.
+
+      Pour assurer l'autonomie stratégique, il est nécessaire de réorienter structurellement l'épargne vers l'innovation. La Commission propose la création d'un fonds France & IA de dix Md euros pour financer l'écosystème et la transformation du tissu économique.
+
+      La France doit devenir un pôle majeur de la puissance de calcul par un approvisionnement collectif sécurisé et des appels à projets pour l'implantation de centres de calcul. Un crédit d'impôt IA est recommandé pour soutenir l'entraînement des modèles sur le territoire.
+
+      L'accès à des données de qualité est une condition essentielle qui nécessite de repenser la gouvernance actuelle. Cela implique de moderniser le mandat de la CNIL et de supprimer certaines procédures d'autorisation préalable pour les données de santé.
+
+      En matière culturelle, une infrastructure technique doit être mise en place pour favoriser l'entraînement des modèles dans le respect des droits de propriété intellectuelle. L'objectif est de faciliter l'accès aux données tout en protégeant les droits des créateurs.
+
+   C. Responsabilité et gouvernance mondiale de l'IA.
+
+      La maîtrise de l'IA exige la création d'une gouvernance mondiale pour évaluer et encadrer les systèmes. La Commission préconise la création d'une Organisation mondiale de l'IA composée d'États, de la société civile et des entreprises.
+
+      Un Fonds international pour l'IA au service de l'intérêt général doté d'un budget annuel de cinq cents M euros devrait être créé. Ce fonds financerait des services d'IA libres et gratuits ainsi que des projets de recherche indépendante.
+
+      La France peut promouvoir un mécanisme de solidarité nommé un pour cent IA pour les pays en voie de développement. Ce mécanisme inciterait les acteurs internationaux investissant dans la puissance de calcul à en allouer un pour cent à ces pays.
+
+      Au niveau national, la France doit se positionner comme pionnière de l'évaluation des systèmes d'IA en structurant un réseau de surveillance. Il est crucial de développer des capacités d'audit pour prévenir les risques de concentration technologique.
+
+IV. ANALYSE DU RETARD TECHNOLOGIQUE ET ÉCONOMIQUE EUROPÉEN.
+
+   A. Domination des acteurs américains et concentration du marché.
+
+      L'économie du numérique est deux à trois fois plus faible en Europe qu'aux États-Unis, et l'IA suit actuellement une trajectoire comparable.
+
+      Sur les cent entreprises de technologies à la plus grande capitalisation fin deux mille vingt-trois, seulement dix sont européennes.
+
+      L'Europe ne produit pas d'entreprises de rang deux ou trois comme Adobe, Uber, AirBnB, Shopify ou Stripe, malgré des fondateurs ou des marchés européens.
+
+      Dans le secteur des services numériques, l'activité est deux virgule cinq fois plus élevée aux États-Unis que dans l'Union européenne et le Royaume-Uni réunis.
+
+      Le nombre d'entreprises spécialisées financées entre deux mille treize et deux mille vingt-deux est deux virgule cinq fois plus élevé aux États-Unis qu'en Europe.
+
+      Une seule entreprise américaine détient actuellement quatre-vingts pour cent des parts de marché mondial de conception des processeurs graphiques.
+
+      Trois entreprises américaines se partagent quatre-vingts pour cent de l'augmentation des dépenses françaises en infrastructures et en applications de services de cloud.
+
+   B. Freins à l'innovation en France et en Europe.
+
+      Les investissements dans l'IA aux États-Unis sont aujourd'hui vingt fois supérieurs à ceux investis en France.
+
+      À richesse comparable, la France investit environ trois ou quatre fois moins que les Américains dans ce domaine.
+
+      La faiblesse de l'innovation française s'explique par la méconnaissance des enjeux technologiques et une aversion collective au risque.
+
+      La bureaucratie constitue un frein majeur qui entrave particulièrement la recherche publique.
+
+      Le retard en matière d'intelligence artificielle porte atteinte à la souveraineté et crée un lien de dépendance à sens unique vis-à-vis d'autres pays.
+
+   C. Atouts et opportunités pour une reprise de compétitivité.
+
+      L'Europe dispose d'entreprises positionnées sur l'ensemble de la chaîne de valeur de l'IA, avec des acteurs de tout premier rang.
+
+      La France peut compter sur l'excellence de ses ingénieurs et chercheurs formés aux technologies de l'intelligence artificielle.
+
+      Les innovations technologiques au cœur de l'IA générative sont récentes et la chaîne de valeur économique est loin d'être arrivée à maturité.
+
+      Le marché de l'IA est encore en devenir et la plupart des modèles d'affaires restent à inventer.
+
+      L'État a déjà amorcé un mouvement via les investissements d'avenir et France deux mille trente pour soutenir la recherche et l'innovation privée.
+
+V. PLAN D'ACTION ET RECOMMANDATIONS CLÉS POUR LA FRANCE.
+
+   A. Investissements massifs et création du fonds France et IA.
+
+      La Commission propose de réorienter structurellement l'épargne vers l'innovation pour soutenir l'écosystème.
+
+      Il est recommandé de créer à court terme un fonds France & IA doté de dix Md euros de capital-investissement et de soutien public.
+
+      Ce fonds vise à financer l'émergence de l'écosystème d'IA et à accélérer la transformation du tissu économique français.
+
+      Le plan d'action global représente un investissement public annuel de cinq Md euros pendant cinq ans.
+
+      Cet investissement correspond à zéro virgule trois pour cent des dépenses publiques totales du pays.
+
+   B. Réforme de la gouvernance des données et de la recherche publique.
+
+      La gouvernance des données doit être repensée pour faciliter l'accès aux données à caractère personnel et aux données de santé.
+
+      Il est préconisé de moderniser le mandat de la Cnil, de réviser la composition de son collège et de réduire les délais de réponse.
+
+      La suppression de certaines procédures d'autorisation préalable d'accès aux données de santé est une mesure clé pour l'innovation thérapeutique.
+
+      Le rapport recommande d'instaurer une exception IA dans la recherche publique pour libérer les chercheurs des contraintes administratives.
+
+      Cette mesure inclut le doublement des moyens de la recherche publique spécialisée en IA et la revalorisation des rémunérations.
+
+   C. Développement d'une infrastructure de calcul souveraine et ouverte.
+
+      La France doit devenir un pôle majeur de puissance de calcul pour garantir son autonomie stratégique.
+
+      Le plan prévoit un appel à projets pour l'implantation de centres de calcul sur le territoire européen avec une garantie publique d'utilisation.
+
+      Un crédit d'impôt IA est proposé pour soutenir les projets de recherche et développement dans la location de puissance de calcul.
+
+      L'approvisionnement de l'écosystème français doit être sécurisé par une commande européenne de puissance de calcul privée.
+
+      La politique industrielle doit également être orientée vers l'émergence d'une filière électronique adaptée à l'IA.
+
+VI. LES RECOMMANDATIONS ET LEUR CHIFFRAGE.
+
+   A. Répartition d'ensemble du plan.
+
+      Le plan comprend vingt-cinq recommandations et représente vingt-sept Md euros sur cinq ans, soit un engagement annuel d'environ cinq Md euros.
+
+      Les moyens sont répartis en cinq catégories, à savoir l'appropriation collective, la formation et la recherche, puis le déploiement au service des citoyens, les investissements technologiques et industriels, la diffusion dans l'économie et enfin la gouvernance française, européenne et mondiale.
+
+   B. Les recommandations les plus lourdes financièrement.
+
+      La filière européenne de composants semi-conducteurs adaptés à l'IA est chiffrée à sept mille sept cents M euros sur cinq ans.
+
+      Le renforcement de la capacité technique et de l'infrastructure du numérique public, destiné à transformer les services publics, est chiffré à cinq mille cinq cents M euros.
+
+      L'investissement dans les entreprises du numérique et la transformation des entreprises représente trois mille six cents M euros.
+
+      La circulation des données et le partage de pratiques dans les soins représentent trois mille M euros.
+
+      Le recours aux outils d'IA dans l'économie, en favorisant les solutions européennes, représente deux mille six cents M euros.
+
+      La généralisation de l'IA dans les formations supérieures est chiffrée à mille deux cents M euros, l'exception IA dans la recherche publique à mille vingt-cinq M euros, la puissance de calcul et l'éducation à mille M euros chacune.
+
+   C. Les recommandations à faible coût.
+
+      Le dialogue social, le soutien à l'IA ouverte, la mise en œuvre de la transparence prévue par le règlement européen et le suivi des concentrations de marché sont présentés sans impact financier.
+
+      L'observation des effets de l'IA sur l'emploi et l'écosystème national de gouvernance sont chiffrés à cinq M euros chacun.
+
+      L'initiative diplomatique pour une gouvernance mondiale de l'IA est chiffrée à trois cents M euros et la formation professionnelle continue à deux cents M euros.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre l'IA générative avec une intelligence humaine car les modèles ne comprennent pas la signification des mots mais calculent des probabilités de tokens.
+
+      L'IA ne doit être ni idéalisée comme une solution miracle ni diabolisée comme une menace existentielle immédiate pour l'humanité.
+
+      Il est important de nuancer l'impact sur l'emploi car si l'IA peut supprimer certains postes, elle est globalement estimée comme favorable à l'emploi par la Commission.
+
+      La croissance économique induite par l'IA est présentée comme un effet transitoire lié à l'automatisation qui pourrait devenir permanent si elle accélère l'innovation.
+
+      Il faut distinguer l'économie de l'IA qui concerne les créateurs de modèles de l'économie par l'IA qui concerne l'intégration de l'outil dans des métiers existants.
+
+EXEMPLES CITÉS.
+
+      L'adoption de l'IA générative dans un service client a permis de faire croître la productivité des employés de vingt-cinq pour cent selon une étude de Brynjolfsson, Li et Raymond en deux mille vingt-trois.
+
+      La Commission propose la création d'un fonds France & IA de dix Md euros pour financer l'écosystème et la transformation du tissu économique.
+
+      L'impact de l'IA sur le PIB de la France pourrait représenter une hausse comprise entre deux cent cinquante et quatre cent vingt Md euros au bout de dix ans.
+
+      Une seule entreprise américaine détient actuellement quatre-vingts pour cent des parts de marché mondial de la conception des processeurs graphiques indispensables à l'IA.
+
+      Le plan d'action proposé représente un investissement public annuel de cinq Md euros pendant cinq ans, soit zéro virgule trois pour cent des dépenses publiques totales.

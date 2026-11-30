@@ -1,0 +1,217 @@
+ANALYSE DE L'AVIS DU CESE POUR UNE INTELLIGENCE ARTIFICIELLE AU SERVICE DE L'INTÉRÊT GÉNÉRAL.
+
+LEXIQUE COMPLET.
+
+      Le CESE désigne le Conseil économique, social et environnemental qui a produit l'avis de janvier deux mille vingt-cinq sur l'intelligence artificielle.
+
+      L'IA désigne l'intelligence artificielle, une technologie omniprésente utilisée pour la recommandation de contenus, l'optimisation des déplacements ou la programmation des smartphones.
+
+      L'intérêt général désigne la finalité vers laquelle le CESE souhaite orienter le développement de l'IA afin qu'elle serve les êtres humains et la société.
+
+      L'autonomie stratégique européenne désigne l'impératif de disposer de ressources technologiques propres pour renforcer l'Europe sur les plans économique et commercial.
+
+      L'empreinte environnementale désigne l'impact écologique de la technologie, notamment la consommation d'eau et d'électricité induite par les centres de données.
+
+      L'utilité sociétale désigne la nécessité de déployer l'IA en respectant les limites planétaires, le progrès social, les enjeux économiques et les droits fondamentaux.
+
+      La transparence désigne l'obligation de rendre visibles les processus de l'IA pour contrer les biais liés aux jeux de données ou à la programmation.
+
+      L'explicabilité désigne la capacité à comprendre et à justifier les décisions et les résultats produits par les algorithmes de l'IA.
+
+      Les biais désignent les erreurs ou inégalités, notamment de genre ou ethniques, que l'IA peut reproduire en raison de ses données d'entraînement.
+
+      Le service dématérialisé désigne les services publics numériques auxquels le CESE préconise d'ajouter un accueil humain pour garantir la liberté de choix des citoyens.
+
+COURS DÉTAILLÉ.
+
+I. INTRODUCTION ET CONTEXTE DE L'INTELLIGENCE ARTIFICIELLE.
+
+   A. Omniprésence de l'IA dans la vie quotidienne.
+
+      L'intelligence artificielle est désormais omniprésente dans nos vies quotidiennes.
+
+      Nous y sommes confrontés chaque jour à travers la recommandation de contenus ou l'optimisation de nos déplacements.
+
+      Cette technologie est également intégrée à la programmation de nos smartphones et de nos réseaux sociaux.
+
+   B. Enjeux de la transformation de la société française.
+
+      L'essor de l'IA vient questionner notre façon de faire société et les choix stratégiques que nous devons opérer.
+
+      Le CESE décrypte les enjeux liés à l'impact de l'IA sur les droits fondamentaux, les libertés individuelles et l'empreinte environnementale.
+
+      Le déploiement de cette technologie nécessite une autonomie stratégique européenne pour dicter les politiques économiques.
+
+      Le développement de l'IA doit se faire dans tous les pans de la société, notamment au travail, à l'école, dans les services publics ou chez le médecin.
+
+      Le CESE juge essentiel que le développement technique soit au service des êtres humains et de l'intérêt général.
+
+      Une vigilance collective est appelée pour accompagner ce déploiement de manière responsable, éthique et durable.
+
+II. LES ENJEUX MAJEURS DU DÉPLOIEMENT DE L'IA.
+
+   A. Impacts sur les droits fondamentaux et les libertés.
+
+      Le déploiement de l'IA questionne l'impact de cette technologie sur les droits fondamentaux et les libertés individuelles des citoyens.
+
+      Il est crucial de garantir la transparence et l'explicabilité des décisions et des résultats produits par l'IA pour éviter les biais.
+
+      Ces biais peuvent provenir des jeux de données d'entraînement ou des choix de programmation des algorithmes et aggraver des inégalités de genre ou ethniques.
+
+      L'explicabilité est fondamentale lorsque l'IA est utilisée pour exécuter le droit, comme pour le calcul de l'impôt ou l'attribution d'une allocation.
+
+      Le respect de l'égalité réelle pour toutes et tous doit être une dimension indissociable du déploiement de l'IA au service de l'intérêt général.
+
+      Dans le monde du travail, l'IA doit permettre de maintenir l'autonomie des travailleurs et leur capacité à prendre des décisions éclairées.
+
+   B. Empreinte environnementale et limites planétaires.
+
+      L'IA doit être déployée de manière responsable et durable en respectant la compatibilité avec les limites planétaires.
+
+      Le CESE encourage un usage frugal de l'IA afin de limiter l'empreinte environnementale de cette technologie.
+
+      L'implantation de centres de données nécessite d'informer les publics sur la consommation réelle d'eau ou d'électricité induite par ces installations.
+
+      Il est nécessaire d'anticiper les conflits d'usage qui pourraient émerger à l'échelle locale suite à ces consommations de ressources.
+
+   C. Impératif d'autonomie stratégique européenne.
+
+      Le CESE juge important de disposer de ressources technologiques propres pour répondre aux enjeux démocratiques et géopolitiques.
+
+      Il est nécessaire de créer une Europe forte et stratège sur les plans économique et commercial face à l'essor de l'IA.
+
+      L'impératif d'autonomie stratégique européenne dicte les politiques économiques pour assurer un développement au service des êtres humains.
+
+III. UNE DÉMARCHE INCLUSIVE ET CITOYENNE.
+
+   A. Panorama des impacts sociétaux (travail, école, santé).
+
+      L'intelligence artificielle est désormais omniprésente dans la vie quotidienne à travers la recommandation de contenus, l'optimisation des déplacements ou la programmation des smartphones.
+
+      Le CESE analyse les conséquences de ce développement fulgurant dans de nombreux secteurs clés comme le travail, l'école, les services publics ou encore le milieu médical.
+
+      L'impact de l'IA concerne aussi bien les droits fondamentaux et les libertés individuelles que l'empreinte environnementale de cette technologie.
+
+      Le déploiement de l'IA soulève également des enjeux d'autonomie stratégique européenne qui influencent directement les politiques économiques.
+
+   B. Participation de citoyens tirés au sort aux travaux.
+
+      Pour répondre aux inquiétudes et aux perspectives de l'IA, le CESE a choisi d'associer la voix des premières et premiers concernés à ses réflexions.
+
+      Dix citoyennes et citoyens ont été tirés au sort pour intégrer la commission temporaire aux côtés des conseillères et conseillers du CESE.
+
+      Ces participants sont issus de différentes régions de France et ont pris part aux travaux de la commission pendant plusieurs mois.
+
+IV. PRINCIPE DE L'UTILITÉ SOCIÉTALE ET DE L'HUMAIN AU CENTRE.
+
+   A. Respect des quatre dimensions indissociables.
+
+      Le déploiement de l'IA doit impérativement se faire au service des êtres humains et de l'intérêt général.
+
+      Cette démarche repose sur le respect de quatre dimensions qui sont jugées indissociables pour une utilité sociétale réelle.
+
+      Ces piliers incluent la compatibilité avec les limites planétaires ainsi que la promotion du progrès social.
+
+      Le respect des enjeux économiques et la protection des droits fondamentaux complètent ce cadre de développement.
+
+      Il convient également de garantir les libertés individuelles et l'égalité réelle pour toutes et tous.
+
+   B. Préservation de l'autonomie et de la formation des travailleurs.
+
+      Dans le monde du travail, l'intégration de l'IA doit se faire dans le respect des conditions de travail.
+
+      Il est fondamental de maintenir l'autonomie des travailleurs et leur capacité à prendre des décisions éclairées.
+
+      L'accès à la technologie doit être possible pour les entreprises publiques comme pour les structures privées.
+
+      Le CESE préconise de garantir des formations à l'IA à tous les âges de la vie pour accompagner ce changement.
+
+      Un usage frugal de l'IA doit être encouragé afin de limiter l'empreinte environnementale de ces technologies.
+
+      En cas d'implantation de centres de données, il faut informer sur la consommation réelle d'eau ou d'électricité.
+
+   C. Accompagnement humain dans les services publics.
+
+      Le déploiement de l'IA dans les services publics doit intégrer une dimension humaine systématique.
+
+      Il est nécessaire de proposer un accueil humain en alternative au service dématérialisé.
+
+      Cette mesure vise à garantir l'accès aux services et la liberté de choix de chaque citoyen.
+
+      L'objectif est d'éviter que la technologie ne devienne un obstacle à l'exercice des droits des usagers.
+
+V. RESPONSABILITÉ ENVIRONNEMENTALE ET TRANSPARENCE.
+
+   A. Promotion d'un usage frugal et gestion des ressources.
+
+      Le CESE préconise d'encourager un usage frugal de l'IA afin de limiter l'empreinte environnementale de cette technologie.
+
+      Il est nécessaire de respecter la compatibilité avec les limites planétaires dans le déploiement de ces outils.
+
+      En cas d'implantation d'un centre de données, les publics doivent être informés sur la consommation réelle d'eau ou d'électricité.
+
+      Cette démarche permet d'anticiper les conflits d'usage qui pourraient émerger à l'échelle locale.
+
+   B. Transparence et explicabilité face aux biais algorithmiques.
+
+      L'IA est considérée comme intrinsèquement biaisée en raison des jeux de données d'entraînement ou des choix de programmation.
+
+      Il est donc crucial de garantir la transparence et l'explicabilité des décisions et des résultats produits par l'IA.
+
+      Cette exigence s'applique notamment lorsque les systèmes sont déployés pour exécuter le droit, comme le calcul de l'impôt ou l'attribution d'une allocation.
+
+      La transparence est également indispensable pour les décisions individuelles incontournables, à l'image de la plateforme Parcoursup pour l'accès à l'enseignement supérieur.
+
+   C. Garantie de l'équité et lutte contre les inégalités.
+
+      Le déploiement de l'IA doit respecter les droits fondamentaux, les libertés individuelles et l'égalité réelle pour toutes et tous.
+
+      Une attention particulière doit être portée aux situations où les IA peuvent aggraver ou reproduire des inégalités, notamment de genre ou ethniques.
+
+      Pour garantir l'accès de tous, le CESE demande de proposer systématiquement un accompagnement et un accueil humain en alternative au service dématérialisé dans les services publics.
+
+      L'objectif est de préserver la liberté de choix de chaque citoyen face à l'automatisation.
+
+VI. PRÉSERVATION DE LA LIBERTÉ DE CHOIX ET DE L'ESPRIT CRITIQUE.
+
+   A. Déploiement en pleine conscience.
+
+      Le déploiement de l'intelligence artificielle doit impérativement être réalisé en pleine conscience pour respecter les enjeux démocratiques.
+
+      Cette approche nécessite que les citoyens puissent exercer leur esprit critique face aux différents usages de cette technologie.
+
+      L'objectif est de s'assurer que l'évolution technique reste au service des êtres humains et de l'intérêt général.
+
+   B. Capacité des citoyens à faire des choix éclairés.
+
+      Les citoyennes et les citoyens doivent disposer de la faculté de faire des choix éclairés concernant le déploiement des usages ou des infrastructures d'IA.
+
+      Pour garantir cette autonomie, il est essentiel de proposer systématiquement un accompagnement et un accueil humain en alternative au service dématérialisé dans les services publics.
+
+      Cette mesure vise à garantir l'accès et la liberté de choix de tous les citoyens face à la numérisation.
+
+      Par ailleurs, l'accès à l'IA doit être facilité par des formations adaptées à tous les âges de la vie pour permettre à chacun de l'adopter.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre le développement technique de l'IA avec sa finalité qui doit impérativement être au service des êtres humains et de l'intérêt général.
+
+      L'IA ne doit pas être perçue comme une technologie neutre car elle est intrinsèquement biaisée par ses données d'entraînement ou sa programmation.
+
+      L'utilité sociétale de l'IA doit être évaluée selon quatre dimensions indissociables qui sont les limites planétaires, le progrès social, les enjeux économiques et le respect des droits fondamentaux.
+
+      L'autonomie des travailleurs est une nuance cruciale qui doit être maintenue malgré l'intégration de l'IA dans le monde du travail.
+
+      L'autonomie stratégique européenne est présentée comme un impératif pour dicter les politiques économiques et garantir des ressources technologiques propres.
+
+EXEMPLES CITÉS.
+
+      Le CESE mentionne l'utilisation de l'IA pour la recherche médicale ou pour améliorer l'accessibilité des personnes en situation de handicap.
+
+      L'impact environnemental est illustré par la nécessité d'informer sur la consommation d'eau et d'électricité lors de l'implantation d'un centre de données.
+
+      La transparence est requise pour des décisions individuelles comme le calcul de l'impôt ou l'utilisation de la plateforme Parcoursup.
+
+      L'accompagnement humain doit rester une alternative aux services dématérialisés dans les services publics pour garantir la liberté de choix.
+
+      La commission temporaire a intégré dix citoyennes et citoyens tirés au sort pour participer aux travaux aux côtés des conseillers du CESE.

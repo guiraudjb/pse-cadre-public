@@ -1,0 +1,259 @@
+RAPPORT D'INFORMATION SUR L'IMPACT DE L'INTELLIGENCE ARTIFICIELLE SUR LA CULTURE ET L'ÉDUCATION.
+
+LEXIQUE COMPLET.
+
+      L'IA désigne un système automatisé conçu pour fonctionner à différents niveaux d'autonomie et capable de déduire des sorties comme des prédictions ou du contenu.
+
+      L'IA générative désigne une catégorie d'intelligence artificielle qui a pour caractéristique fondamentale de produire des contenus inédits tels que du texte, des images, des vidéos ou de l'audio.
+
+      Les LLM désignent les grands modèles de langage qui sont entraînés sur d'importants corpus de texte et constituent la composante la plus répandue de l'IA.
+
+      L'Arcom désigne l'Autorité de régulation de la communication audiovisuelle et numérique qui peut être chargée de veiller au respect des obligations par les fournisseurs d'IA.
+
+      Le CNC désigne le Centre national du cinéma et de l'image animée qui a mis en place un observatoire de l'IA pour connaître le déploiement des outils au sein de la filière de l'image.
+
+      Le CNM désigne le Centre national de la musique qui a publié en juin deux mille vingt-cinq une étude sur l'IA dans la filière musicale.
+
+      La Sacem désigne la Société des auteurs, compositeurs et éditeurs de musique qui a pris acte du caractère massif et irréversible du déploiement de l'IA dans la musique enregistrée.
+
+      Le TDM désigne l'exception au droit d'auteur et aux droits voisins qui est considérée comme détournée de son objet initial par le règlement européen.
+
+      L'opt-out désigne un mécanisme jugé ineffectif et source de frustration pour les ayants droit dans le cadre du règlement européen.
+
+      L'Afdas désigne l'opérateur de compétences des secteurs de la culture, des médias et de la communication qui propose des formations spécifiques.
+
+COURS DÉTAILLÉ.
+
+I. INTRODUCTION ET CONTEXTE DE LA RÉVOLUTION DE L'IA.
+
+   A. Émergence et rapidité de diffusion de l'IA générative.
+
+      Le lancement de ChatGPT en novembre deux mille vingt-deux a marqué le début d'un bouleversement technologique majeur. Cette innovation s'apparente à une révolution anthropologique en raison de son appropriation fulgurante par la population mondiale.
+
+      La diffusion de l'intelligence artificielle générative est d'une ampleur sans précédent dans l'histoire des technologies numériques. Selon le Crédoc, le recours à l'IA est passé de vingt pour cent en deux mille vingt-trois à quarante-huit pour cent en deux mille vingt-cinq, soit une progression de vingt-huit points en seulement deux ans.
+
+      Cette accélération est comparable à celle de la connexion internet à domicile ou du smartphone. L'IA générative se distingue par sa capacité fondamentale à produire des contenus inédits tels que des textes, des images, des vidéos ou du code informatique.
+
+      L'essor actuel repose sur l'augmentation des puissances de calcul et la disponibilité de masses considérables de données via internet. Ces éléments permettent l'utilisation des techniques d'apprentissage automatique et d'apprentissage profond.
+
+   B. Définitions et enjeux de souveraineté nationale.
+
+      L'intelligence artificielle est définie par le règlement européen du treize juin deux mille vingt-quatre comme un système automatisé capable de fonctionner avec différents niveaux d'autonomie. Ce système peut générer des prédictions, du contenu ou des décisions influençant les environnements physiques ou virtuels.
+
+      Les grands modèles de langage, ou LLM, constituent la composante la plus répandue de cette technologie. Ils sont entraînés sur d'importants corpus de texte et accessibles via des agents conversationnels utilisant le langage naturel.
+
+      La France et l'Europe font face à un choix décisif dans une compétition mondiale intense entre les puissances américaine et chinoise. L'enjeu est de ne pas être de simples consommateurs, mais de devenir des régulateurs et des producteurs d'IA.
+
+      La question de la souveraineté est centrale pour préserver l'exception culturelle française et l'usage de la langue française. Il s'agit de construire un espace industriel et culturellement indépendant sur la scène mondiale.
+
+   C. Objectifs et méthodologie de la mission d'information.
+
+      La commission des affaires culturelles et de l'éducation a créé cette mission d'information pour examiner la transformation de la culture et de l'éducation par l'IA. Les travaux visent à éclairer la représentation nationale sur ces enjeux de civilisation.
+
+      La mission s'est déroulée entre décembre deux mille vingt-cinq et juin deux mille vingt-six. Elle a conduit soixante-trois auditions, dont la quasi-totalité a été retransmise en direct sur le site de l'Assemblée nationale.
+
+      Plus de deux cents personnes ont été interrogées, incluant des experts, des chercheurs, des philosophes et des acteurs des secteurs concernés. Le travail a été complété par un déplacement dans le Loiret pour rencontrer des équipes pédagogiques et des élèves.
+
+      L'objectif final est de dessiner des perspectives pour renforcer la souveraineté technologique, industrielle et culturelle de la France. Le rapport cherche à sortir de l'alternative entre la technophobie et la technophilie pour proposer un usage lucide et encadré.
+
+II. IMPACT DE L'IA SUR LE SECTEUR CULTUREL ET LA CRÉATION.
+
+   A. Usages de l'IA dans les industries créatives (musique, image, cinéma).
+
+      L'IA est déjà une réalité dans les industries culturelles avec des usages variés comme l'assistance à la création, la correction de texte ou l'identification d'incohérences.
+
+      Dans la musique enregistrée, trente-cinq pour cent des créateurs ont utilisé l'IA et ce chiffre atteint cinquante et un pour cent chez les moins de trente-cinq ans selon une étude de la Sacem et de la Gema de deux mille vingt-quatre.
+
+      Les professionnels utilisent ces outils pour des fonctions techniques comme le mixage, le mastering ou la restauration sonore, mais aussi pour l'aide à la composition.
+
+      Dans le secteur de l'image, quarante pour cent des artistes-auteurs des arts visuels ont déjà utilisé un logiciel d'IA générative dans leur activité professionnelle.
+
+      Le secteur de l'audiovisuel montre une adoption forte avec soixante-cinq virgule trois pour cent des répondants de l'observatoire du CNC ayant déjà utilisé des outils d'IA en deux mille vingt-cinq.
+
+      Les producteurs sont les plus concernés par cette technologie avec un taux de pénétration de soixante-dix-neuf virgule trois pour cent selon les données de l'observatoire du CNC.
+
+   B. Risques de substitution et menaces sur l'emploi.
+
+      L'essor de l'IA générative fait peser une menace de substitution sur certaines professions particulièrement fragiles comme les traducteurs, les doubleurs ou les graphistes.
+
+      Dans les arts visuels, cinquante-neuf pour cent des artistes-auteurs considèrent que l'essor des IA génératives constitue une menace pour leur activité.
+
+      L'IA générative peut produire des quasi-œuvres qui entrent en concurrence directe avec les œuvres humaines ayant servi à l'entraînement des modèles.
+
+      Le secteur de la musique enregistrée craint une rupture où la machine ne se contente plus d'assister mais propose directement des harmonies ou des mélodies.
+
+      Il existe un risque de standardisation et de déshumanisation de la création artistique face à la prolifération de contenus synthétiques.
+
+   C. Opportunités de médiation et de valorisation du patrimoine.
+
+      L'IA permet d'enrichir l'expérience des publics via des parcours personnalisés comme le projet Ask Mona utilisé par le Musée du Louvre ou le Château de Versailles.
+
+      Les systèmes de recommandation algorithmique de plateformes comme Spotify, Deezer ou Qobuz améliorent la diffusion des œuvres en analysant les comportements d'écoute.
+
+      Le projet Gallica Images de la BnF vise à utiliser l'IA pour indexer automatiquement des millions d'images issues de documents numérisés.
+
+      L'IA facilite la gestion des collections et la sauvegarde du patrimoine par l'automatisation du catalogage ou la reconstruction virtuelle de sites endommagés.
+
+      Le projet SocFace mobilise l'IA pour traiter dix-huit millions de pages de recensements historiques afin de produire une base de données de la population française.
+
+      L'outil Arte-Fact utilisé par l'Ocbc permet de lutter contre le trafic illicite en croisant les annonces en ligne avec la base nationale Treima.
+
+III. ENJEUX JURIDIQUES ET PROTECTION DU DROIT D'AUTEUR.
+
+   A. Le problème du pillage des œuvres pour l'entraînement des modèles.
+
+      Les fournisseurs de systèmes et de modèles d'IA ont massivement utilisé les œuvres de l'esprit pour l'entraînement de leurs technologies. Ce processus de moissonnage ou scraping a été effectué dans une très grande majorité de cas sans autorisation ni rémunération pour les ayants droit.
+
+      La qualité des données culturelles est jugée indispensable pour l'entraînement efficace de ces modèles de langage. Il est désormais établi qu'un très grand nombre d'œuvres ont été exploitées par les fournisseurs d'IA à ces fins.
+
+      Les relations entre les ayants droit culturels et les fournisseurs d'IA sont marquées par une forte asymétrie du rapport de force. Cette situation place les créateurs dans une position de vulnérabilité face aux géants du secteur.
+
+   B. Insuffisances du cadre réglementaire européen actuel.
+
+      Le règlement européen sur l'intelligence artificielle du treize juin deux mille vingt-quatre est considéré comme un cadre imprécis et insatisfaisant pour les ayants droit. Les règles actuelles ne permettent pas toujours d'identifier l'utilisation des contenus protégés par les fournisseurs d'IA.
+
+      L'exception TDM est critiquée car elle est perçue comme étant détournée de son objet initial au détriment du droit d'auteur et des droits voisins. Ce mécanisme juridique ne protège pas suffisamment les créateurs face aux usages massifs de leurs œuvres.
+
+      Le mécanisme de l'opt-out s'avère ineffectif et constitue une source de frustration majeure pour les ayants droit. Les règles de transparence prévues par le code de bonnes pratiques ou le modèle de résumé suffisamment détaillé ne sont pas jugées suffisantes.
+
+   C. Propositions pour une transparence et une rémunération équitables.
+
+      L'instauration d'un tiers de confiance est proposée pour aider les ayants droit à être informés de l'utilisation de leurs œuvres. Parallèlement, la mise en place d'une présomption d'utilisation des contenus culturels par les fournisseurs d'IA est envisagée comme un mécanisme juridique opérationnel.
+
+      Une contribution forfaitaire des fournisseurs de systèmes d'IA est suggérée pour garantir une réparation. Cette contribution ne serait pas exclusive de la conclusion d'accords de licence et devrait être affectée aux secteurs culturels et au soutien de la création.
+
+      L'Arcom pourrait être chargée de veiller au respect de ces obligations par les fournisseurs d'IA. Les fournisseurs considérés comme vertueux pourraient bénéficier d'une diminution de leur contribution.
+
+      Le rapport préconise également de refuser la protection par le droit d'auteur pour les contenus entièrement générés par l'IA. Cette distinction entre les contenus synthétiques et les œuvres humaines est jugée essentielle pour l'intérêt du public et des créateurs.
+
+IV. L'INTELLIGENCE ARTIFICIELLE AU SERVICE DE L'ÉDUCATION.
+
+   A. Potentiels de personnalisation et d'inclusion des apprentissages.
+
+      L'intelligence artificielle offre des perspectives de personnalisation des apprentissages et de différenciation pédagogique pour les élèves et les étudiants.
+
+      Elle constitue un levier d'inclusion scolaire en permettant un meilleur suivi des parcours individuels.
+
+      Le déploiement de ces outils est actuellement très progressif et relève souvent de l'initiative des enseignants ou de démarches expérimentales.
+
+      À l'échelle nationale, un cadre doit garantir une utilisation vertueuse sans pour autant brimer les initiatives pédagogiques.
+
+      Le cadre d'usage publié en juin deux mille vingt-cinq fixe des niveaux, avec une sensibilisation sans manipulation au premier degré, un usage en classe limité et accompagné à partir de la quatrième et un usage autonome dans un cadre défini par l'enseignant au lycée.
+
+      Le rapport juge ces seuils peu étayés et propose l'utilisation pédagogique en classe à partir de la sixième.
+
+      Les services d'IA grand public ne peuvent recevoir que des données pouvant être rendues publiques et les élèves ne peuvent être contraints d'y créer un compte personnel.
+
+   B. Bouleversement des fondamentaux du système éducatif.
+
+      L'irruption de l'IA dans les apprentissages invite à repenser les fondements mêmes des systèmes d'éducation et de formation.
+
+      L'usage des écrans et les craintes spécifiques liées à l'IA doivent faire l'objet d'une attention particulière pour éviter des effets néfastes.
+
+      La place de l'enseignant est remise en question, bien que le rapport souligne que le professeur demeure irremplaçable pour éveiller les facultés cognitives.
+
+      L'enseignement doit évoluer pour intégrer la maîtrise des savoirs fondamentaux et le développement de l'esprit critique face aux réponses de la machine.
+
+      La refondation de l'évaluation est nécessaire pour limiter la fraude et mesurer la compréhension effective plutôt que le seul résultat technologique.
+
+      L'externalisation cognitive désigne le fait de confier une tâche mentale à un outil et peut déboucher sur une spoliation cognitive, c'est-à-dire la perte de compétences qui ne sont plus exercées.
+
+      Le risque est jugé plus grave pour les élèves, qui n'ont pas encore acquis ces compétences.
+
+   C. Nécessité d'une politique de formation et d'équipement.
+
+      La réussite de l'IA dépend d'une politique publique proactive de formation pour les équipes pédagogiques, les élèves et les étudiants.
+
+      La formation initiale commence à intégrer ces enjeux, mais la formation continue des enseignants doit être renforcée pour permettre une véritable appropriation.
+
+      Une éducation à la manipulation et à la compréhension de l'IA doit être dispensée dès l'école et poursuivie tout au long de la vie.
+
+      L'équipement numérique est un enjeu déterminant, alors que la politique d'outillage des équipes et des élèves est jugée jusqu'ici insatisfaisante.
+
+      Il est indispensable de clarifier les modalités de financement pour garantir un accès équitable et efficace aux outils d'IA pour tous.
+
+      Les formations à l'IA dispensées sur site ne représentent que neuf pour cent des formations à l'IA des enseignants de l'enseignement scolaire.
+
+      L'obligation de formation continue, prévue par la loi depuis deux mille dix-neuf, demeure peu suivie d'effets.
+
+      Le premier partenariat d'innovation et d'intelligence artificielle, lancé en deux mille dix-huit, avait rendu cinq solutions accessibles à cinquante mille enseignants, mais son financement n'a pas été renouvelé.
+
+      Le service M.I.A Seconde est proposé depuis septembre deux mille vingt-cinq aux classes de seconde pour la remédiation en français et en mathématiques.
+
+V. L'IA ET LES ENJEUX DE L'INFORMATION ET DU JOURNALISME.
+
+   A. Outils de productivité et risques de perte de savoir-faire.
+
+      L'IA est utilisée au sein des rédactions comme un outil au service de la productivité. Son déploiement permet aux journalistes de dégager du temps pour se concentrer sur des tâches à forte valeur ajoutée et de mieux s'adapter aux attentes du public.
+
+      Les investissements dans ces outils d'IA représentent un coût important qui doit être encouragé et soutenu par l'État stratège.
+
+      L'utilisation de l'IA dans le journalisme doit être encadrée pour éviter des dérives. La commission paritaire des publications et agences de presse doit introduire des garde-fous à venir.
+
+      La prolifération de faux sites d'information parasitaires constitue un risque majeur lié à l'usage de ces technologies.
+
+      Certains effets sur l'emploi au sein des rédactions sont déjà observés. Le cas de Prisma Media illustre les possibilités de dérives dans l'utilisation de l'IA.
+
+      L'adoption de chartes déontologiques claires pourrait permettre de limiter ces dérives potentielles.
+
+      Entre janvier et octobre deux mille vingt-cinq, Médiamétrie a suivi deux cent cinquante et un faux sites d'information, qui auraient recueilli quinze virgule sept millions de visiteurs uniques mensuels, dont soixante-dix-sept pour cent arrivés par un service de Google.
+
+      Le Fonds stratégique pour le développement de la presse est passé de seize virgule huit millions d'euros en deux mille vingt-cinq à treize virgule cinq millions en deux mille vingt-six.
+
+      Le groupe Prisma Media a annoncé en mars deux mille vingt-six la suppression de deux cent soixante-dix-neuf postes, soit quarante pour cent des effectifs.
+
+   B. Amplification des risques de désinformation et de guerre informationnelle.
+
+      Les réponses fournies par les systèmes d'IA aux questions des utilisateurs concernant l'actualité sont encore loin d'être toujours fiables.
+
+      L'intelligence artificielle devient un nouvel outil au service de la guerre informationnelle.
+
+   C. Concurrence déloyale envers les médias traditionnels.
+
+      Les systèmes d'IA exercent une concurrence déloyale à l'égard des médias traditionnels.
+
+      Cette situation fait peser un risque d'effondrement du trafic des éditeurs de presse.
+
+VI. LES VINGT-SIX RECOMMANDATIONS.
+
+   A. Culture, création et information.
+
+      Les onze premières recommandations demandent notamment de soutenir les IA françaises, de permettre aux utilisateurs des plateformes de limiter ou de refuser les contenus entièrement générés par IA et de soutenir les outils de détection.
+
+      Elles prévoient l'obligation pour les auteurs de déclarer leurs usages de l'IA, avec perte des droits d'auteur en cas de fausse déclaration, et l'exclusion des contenus entièrement générés par IA des aides à la création.
+
+      Pour la presse, elles prévoient une dotation minimale de dix-sept millions d'euros du fonds stratégique en deux mille vingt-sept, l'inscription dans la loi de mille neuf cent quatre-vingt-six d'une supervision humaine, la négociation de chartes et la mise en avant algorithmique des médias d'information.
+
+   B. Droit d'auteur.
+
+      Les recommandations douze à seize portent sur un registre européen de l'opt-out, un tiers de confiance, la poursuite de l'examen de la proposition de loi instaurant une présomption d'utilisation, l'étude d'une contribution forfaitaire des fournisseurs et l'absence de protection par le droit d'auteur des œuvres entièrement générées par IA.
+
+   C. Éducation.
+
+      Les recommandations dix-sept à vingt-trois portent sur la formation de tous les personnels, dont les AESH, à l'inclusion par l'IA, l'usage en classe dès la sixième, la certification périodique obligatoire des enseignants, la certification des élèves par les parcours Pix, des modules obligatoires pour tous les étudiants et l'étude d'un lien entre compte personnel de formation et module d'IA.
+
+      Les recommandations vingt-quatre à vingt-six demandent de consolider les données de dépenses, de construire un référentiel d'équipement avec un cartable IA d'outils souverains certifiés et de clarifier les compétences de l'État et des collectivités.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre l'IA assistante, qui aide aux tâches techniques comme la retouche ou le tri, avec l'IA générative qui peut simuler une intention créative et produire des contenus inédits.
+
+      L'usage de l'IA dans le spectacle vivant ne menace pas le lien direct entre l'artiste et son public, car l'authenticité de la présence humaine sur scène reste une demande majeure des spectateurs.
+
+      Il existe une nuance importante entre l'IA comme outil de décharge cognitive, où l'utilisateur délègue ses tâches, et l'IA comme partenaire de co-création qui enrichit le processus artistique.
+
+      L'IA ne peut pas se substituer à l'enseignant car elle ne possède aucun processus cognitif et ne peut pas assurer le lien social et institutionnel nécessaire à l'apprentissage.
+
+      La protection des créateurs ne passe pas seulement par des barrières juridiques comme la proposition de loi dite Darcos, mais aussi par le développement d'une puissance industrielle française pour négocier avec les plateformes. Sur ce point, le président de la mission s'est opposé à cette proposition de loi, alors que la recommandation quatorze du rapport demande d'en poursuivre l'examen.
+
+EXEMPLES CITÉS.
+
+      Le projet Gallica Images de la BnF utilise l'IA pour indexer automatiquement des millions d'images issues de documents numérisés afin d'améliorer la découvrabilité des collections.
+
+      L'étude de la Sacem et de la Gema de janvier deux mille vingt-quatre montre que trente-cinq pour cent des créateurs musicaux ont déjà utilisé l'IA dans leur travail, un chiffre qui monte à cinquante et un pour cent pour les moins de trente-cinq ans.
+
+      Le projet SocFace mobilise l'IA pour traiter dix-huit millions de pages de recensements historiques entre mille huit cent trente-six et mille neuf cent trente-six afin de produire une base de données de la population française.
+
+      L'observatoire de l'IA du CNC indique que soixante-cinq virgule trois pour cent des professionnels de l'audiovisuel ont déjà utilisé des outils d'IA, dont cinquante-cinq virgule sept pour cent pour l'intelligence artificielle générative.
+
+      Le dispositif Cryptors in the City utilise l'IA pour proposer une découverte immersive du patrimoine en permettant aux visiteurs d'interagir avec des personnages historiques.

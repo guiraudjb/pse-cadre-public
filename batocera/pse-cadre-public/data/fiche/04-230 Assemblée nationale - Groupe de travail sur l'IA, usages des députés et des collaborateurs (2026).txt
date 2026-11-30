@@ -1,0 +1,311 @@
+SYNTHÈSE DU RAPPORT BONNET ET MASSEGLIA SUR LES USAGES ET BESOINS DE L'INTELLIGENCE ARTIFICIELLE À L'ASSEMBLÉE NATIONALE.
+
+LEXIQUE COMPLET.
+
+      L'IA désigne l'intelligence artificielle, une technologie utilisée par quatre-vingt-cinq virgule quatre pour cent des répondants au questionnaire pour des tâches comme la reformulation ou la synthèse.
+
+      Le Comptoir du numérique désigne l'organisme ayant mené, après cinquante-trois utilisateurs rencontrés entre deux mille vingt-deux et deux mille vingt-cinq, des entretiens qualitatifs avec quatorze députés et treize collaborateurs en deux mille vingt-six.
+
+      L'IAG désigne l'intelligence artificielle générative, capable de produire des contenus comme des textes ou des images.
+
+      La DSI désigne la direction des Systèmes d'information, chargée de la veille technique et de l'analyse des besoins en outils d'IA.
+
+      La DRH désigne la direction des Ressources humaines, qui propose des formations sur l'IA depuis deux mille vingt-trois.
+
+      L'UIP désigne l'Union interparlementaire, qui publie des rapports sur l'adoption de l'IA au sein des parlements mondiaux.
+
+      Le RAG désigne la génération augmentée de récupération, une technique permettant d'ordonnancer et d'indexer des documents pour faciliter les recherches.
+
+      Le LLM désigne un grand modèle de langage, utilisé pour des tâches comme la synthèse en une phrase des amendements.
+
+      La loi SREN désigne le cadre législatif mentionné pour les obligations liées à la certification SecNumCloud.
+
+      L'ANSSI désigne l'Agence nationale de la sécurité des systèmes d'information, dont les exigences sont liées à la sécurisation des données.
+
+      Le sigle CO2eq désigne l'équivalent en dioxyde de carbone, une unité utilisée pour mesurer l'impact environnemental des modèles comme Mistral.
+
+      Le sigle Wh désigne le wattheure, une unité de mesure de la consommation énergétique d'un prompt.
+
+COURS DÉTAILLÉ.
+
+I. ÉTAT DES LIEUX DES USAGES ET ATTENTES DES DÉPUTÉS ET COLLABORATEURS.
+
+   A. Résultats du questionnaire sur la fréquence et la nature des usages.
+
+      Le questionnaire adressé le quatre mars deux mille vingt-six a permis de recueillir cinq cent dix-huit réponses, dont quatre cent vingt-cinq exploitables, sur deux mille six cents personnes interrogées, soit un taux de réponse de vingt pour cent.
+
+      Les résultats montrent que quatre-vingt-cinq virgule quatre pour cent des répondants utilisent les outils d'IA et que quatre-vingt-huit pour cent d'entre eux sont des utilisateurs réguliers.
+
+      Près de cinquante pour cent des répondants utilisent l'IA quotidiennement et trente-huit pour cent l'utilisent chaque semaine.
+
+      Les principaux usages recensés concernent la reformulation de mails ou courriers pour soixante virgule six pour cent des répondants et la synthèse documentaire pour cinquante-trois virgule deux pour cent.
+
+      Les recherches sur Internet sont également fréquentes avec quarante-trois virgule trois pour cent des réponses, suivies par le dialogue virtuel à vingt virgule quatre pour cent.
+
+   B. Outils d'IA les plus utilisés et motivations de choix.
+
+      ChatGPT de l'éditeur OpenAI arrive en tête des outils utilisés avec soixante-trois virgule quatre pour cent des réponses.
+
+      L'agent conversationnel français Le Chat de la société Mistral occupe la seconde place avec dix-huit virgule deux pour cent des réponses.
+
+      Les outils Gemini de Google et Claude d'Anthropic sont respectivement utilisés par quinze virgule deux pour cent et onze virgule huit pour cent des répondants.
+
+      Le choix de l'outil Mistral est le plus souvent motivé par des questions de souveraineté plutôt que par des critères de performance.
+
+      Il est à noter que soixante et un pour cent des répondants utilisent des outils d'IA sans abonnement.
+
+   C. Améliorations attendues et perspectives d'évolution à deux ans.
+
+      Parmi les deux cent quatre répondants ayant précisé leurs attentes, soixante-seize virgule zéro pour cent recherchent un gain de temps et quinze virgule deux pour cent une meilleure efficacité ou performance.
+
+      L'aide à la rédaction et la recherche d'informations figurent également parmi les améliorations attendues par les utilisateurs.
+
+      Concernant l'avenir, trente-huit virgule neuf pour cent des cent soixante-quinze répondants anticipent un usage plus développé ou quotidien des outils d'IA dans deux ans.
+
+      Certains utilisateurs imaginent l'intégration de l'IA aux outils de l'Assemblée ou l'arrivée d'un véritable assistant numérique.
+
+   D. Principaux points de vigilance et risques identifiés.
+
+      La confidentialité et la protection des données constituent la première préoccupation pour quarante-trois virgule six pour cent des répondants.
+
+      La fiabilité des réponses et le risque d'hallucinations sont relevés par trente-six virgule zéro pour cent des personnes interrogées.
+
+      Le risque de dépendance et la perte d'esprit critique sont mentionnés par quatorze virgule zéro pour cent des répondants.
+
+      L'impact écologique, notamment la consommation d'eau et d'énergie des data centers, est soulevé par neuf virgule six pour cent des utilisateurs.
+
+      La souveraineté numérique est également un point de vigilance, bien qu'elle ne soit citée que par quatre virgule huit pour cent des répondants.
+
+II. ENSEIGNEMENTS DES ENTRETIENS QUALITATIFS ET ARBITRAGES STRATÉGIQUES.
+
+   A. Le dilemme entre performance technologique et souveraineté numérique.
+
+      Les entretiens révèlent une tension majeure entre la recherche d'efficacité immédiate et l'exigence de souveraineté. Certains utilisateurs avouent que la notion de confidentialité est parfois mise de côté une fois le processus de travail réellement démarré pour privilégier la performance.
+
+      Une personne entendue estime qu'atteindre quatre-vingts pour cent de souveraineté réglerait déjà l'essentiel des risques. L'idée est de réduire les risques de dépendance en migrant vers des solutions comme Mistral, notamment via une version PRO.
+
+      L'usage d'outils non souverains est perçu comme problématique pour l'exemplarité de l'institution. Des utilisateurs préconisent l'utilisation d'outils français pour éviter la dépendance aux solutions américaines comme OpenAI ou Google.
+
+      Les rapporteurs alertent sur le fait que l'analyse de données internes via des IA grand public est risquée. Ces données, hébergées sur le cloud, peuvent être réutilisées par des acteurs tiers et échappent au contrôle des députés.
+
+   B. Diversité des besoins : de la gestion d'équipe aux travaux législatifs.
+
+      L'IA est sollicitée pour la gestion de la charge de travail et la visualisation de l'avancée des projets d'équipe. Elle permet également de systématiser la production de comptes rendus de réunion.
+
+      Dans la gestion quotidienne, les collaborateurs recherchent une aide pour le tri des mails et la gestion d'agendas complexes. L'objectif est de libérer du temps pour les relations humaines et le développement d'initiatives.
+
+      Les travaux législatifs constituent un pilier central avec des demandes d'aide à la recherche, à la synthèse et à la rédaction. Les utilisateurs souhaitent une plateforme intégrée connectée à des outils comme eLoi, Légifrance ou les agendas des commissions.
+
+      Des besoins spécifiques émergent pour la rédaction d'amendements, incluant la vérification de la cohérence, de la légistique et des risques d'irrecevabilité. Les utilisateurs attendent aussi une aide à la visualisation des modifications proposées.
+
+      La communication du député est également concernée par l'IA, que ce soit pour la préparation de discours ou la création d'images pour les réseaux sociaux. L'outil doit pouvoir s'adapter à la tonalité politique de chaque groupe.
+
+   C. Risques liés à la protection des données et à la confidentialité.
+
+      La protection des données internes est le risque principal identifié, avec une vigilance accrue sur l'usage des messageries gratuites. Le transfert de messages vers des serveurs extérieurs pour analyse est jugé comme un risque grave de sécurité.
+
+      Les solutions standards du marché sont soumises au droit extraterritorial américain, ce qui pose un problème de maîtrise. L'hébergement sur le cloud expose les requêtes et les documents à des acteurs commerciaux étrangers.
+
+      La fiabilité des réponses et le risque d'hallucinations constituent une préoccupation majeure pour trente-six pour cent des répondants. Les utilisateurs doivent maintenir un œil critique pour éviter de valider des informations fausses ou inventées.
+
+      Le risque de perte de maîtrise des processus est également relevé. L'utilisation de l'IA ne doit pas conduire à une perte de connaissance de fond ou à une dépendance technique totale envers un outil tiers.
+
+   D. Enjeux de ressources humaines et de maintien des compétences.
+
+      L'IA est perçue comme un outil de transformation des missions plutôt que comme un moyen de réduire les effectifs. Elle vise à libérer les agents des tâches répétitives pour les porter vers des activités à plus haute valeur ajoutée.
+
+      Un risque de perte de savoir-faire et de capacités d'analyse est redouté par certains intervenants. La crainte d'une forme de fainéantise intellectuelle et rédactionnelle est explicitement mentionnée.
+
+      L'impact sur les profils professionnels pourrait être différencié, avec une possible substitution des profils juniors par des profils plus seniors. Cela impose une montée en compétence plus rapide des nouveaux arrivants.
+
+      Le maintien de la sensibilité politique et de l'affect est essentiel pour le mandat des députés. L'usage excessif de l'IA pourrait, selon certains, enlever le côté humain et politique nécessaire au travail parlementaire.
+
+      Une demande très élevée de formation et de sensibilisation est formulée pour éviter un fossé entre utilisateurs et non-utilisateurs. Les formations doivent couvrir le fonctionnement technique, les biais et les bonnes pratiques de sécurité.
+
+III. BESOINS ET PROJETS D'IA AU SEIN DES SERVICES DE L'ASSEMBLÉE.
+
+   A. Expérimentations en cours : transcription des débats et traitement des amendements.
+
+      Depuis janvier deux mille vingt-quatre, les Secrétaires généraux ont privilégié deux sujets majeurs pour l'expérimentation de l'IA, à savoir la transcription automatique des débats en commission et l'assistance au traitement et au classement des amendements.
+
+      Le groupe de travail IA Comptes rendus teste l'application Vox-IA qui est opérationnelle depuis septembre deux mille vingt-cinq pour les données publiques et depuis novembre deux mille vingt-cinq pour les données internes sur un serveur français sécurisé.
+
+      L'outil Vox-IA permet de gagner du temps grâce à la synchronisation entre le texte et l'audio, offrant un niveau de transcription supérieur à l'outil utilisé jusqu'alors.
+
+      Le groupe de travail IA Amendements travaille sur l'automatisation du classement et la synthèse en une phrase des amendements pour aider les rapporteurs et les administrateurs.
+
+      Une évolution de l'application Eloi a été introduite en début d'année deux mille vingt-cinq pour remplir automatiquement les colonnes Code et Loi et Référence pour les amendements portant article additionnel.
+
+      Un outil de synthèse par LLM est déjà en production et permet de traiter soixante amendements par minute pour alimenter les tableaux synthétiques de travail.
+
+   B. Analyse des besoins métiers et des opportunités d'automatisation.
+
+      Les directions de l'Assemblée ont mis à jour leurs besoins en deux mille vingt-six, exprimant une volonté d'utiliser l'IA pour l'accélération des recherches internes et la synthèse de documents de formats hétérogènes.
+
+      Certaines directions comme les Achats et les finances recherchent une aide à l'édition de documents budgétaires et à l'analyse de documents de marchés publics.
+
+      La direction de la Communication et de la valorisation patrimoniale prévoit de lancer en deux mille vingt-six un projet d'aide à l'indexation des vidéos via la reconnaissance vocale.
+
+      Les besoins incluent également l'utilisation d'un agent conversationnel sur l'intranet pour faciliter l'accès à l'information pour les députés et les collaborateurs.
+
+      L'usage de l'IA est aussi envisagé pour la traduction, la numérisation de textes manuscrits et le renforcement de la cybersécurité par la détection d'anomalies.
+
+      Toutes les directions insistent sur la nécessité d'une relecture humaine systématique et attentive par un personnel qualifié pour éviter les erreurs ou hallucinations.
+
+   C. Résultats des sondages auprès des personnels administratifs.
+
+      Un sondage réalisé en mars deux mille vingt-cinq auprès de quatre cents personnels, représentant trente-deux pour cent de l'ensemble des agents, a recueilli cent soixante-treize réponses avec un taux de retour de près de quarante pour cent.
+
+      Les résultats indiquent que trente-neuf pour cent des répondants utilisent des outils d'IA, tandis que cinquante-trois pour cent déclarent ne pas les utiliser et huit pour cent ne savent pas s'ils en utilisent.
+
+      Parmi les utilisateurs réguliers, la majorité utilise l'IA au moins une fois par semaine, avec douze personnes utilisant ChatGPT quotidiennement.
+
+      Les personnels identifient des apports majeurs dans la recherche, la collecte de données, la synthèse de documents et l'aide à la rédaction de mails ou de rapports.
+
+      Une forte demande émerge pour la mise en place d'un outil français sécurisé capable de traiter des données internes sans passer par le cloud.
+
+      Les risques les plus cités concernent les biais des résultats, la qualité des réponses, la responsabilité en cas d'erreur et les fuites de données protégées.
+
+   D. Cadre réglementaire : charte d'utilisation et programmes de formation.
+
+      Une Charte d'utilisation des systèmes d'intelligence artificielle a été approuvée par la Présidente et le Collège des Questeures le neuf juillet deux mille vingt-cinq et diffusée le quatorze octobre deux mille vingt-cinq.
+
+      Cette charte autorise l'usage de l'IA pour les données publiques mais proscrit strictement son utilisation pour les données internes, sauf via un outil spécifique de la DSI.
+
+      Des sessions de formation et de sensibilisation de 1h30 ont débuté en novembre deux mille vingt-cinq et ont déjà permis de former trente-sept personnels.
+
+      La durée de ces formations passera à 2h30 en deux mille vingt-six afin d'intégrer des temps d'essais encadrés d'outils d'IA.
+
+      La DRH propose également des formations spécialisées dans son catalogue, comme l'IA au service des marchés publics ou des ressources humaines.
+
+      L'objectif est d'accompagner les agents sur les enjeux juridiques, éthiques et les bonnes pratiques de sécurité tout en évitant un sentiment de déclassement.
+
+IV. ANALYSE DES RISQUES ET PRINCIPES DE GOUVERNANCE.
+
+   A. Sécurité des données et enjeux de la souveraineté face au droit extraterritorial.
+
+      La protection des données internes constitue le risque majeur identifié par quarante-trois virgule six pour cent des répondants au questionnaire.
+
+      L'utilisation d'IA grand public pose un problème de sécurité car les données sont hébergées sur le cloud et peuvent être réutilisées par des acteurs extérieurs.
+
+      Les solutions standards du marché appartiennent majoritairement à des sociétés américaines soumises au droit extraterritorial américain.
+
+      Cette situation entraîne un risque de captation et de conservation des données parlementaires par des acteurs étrangers.
+
+      Les utilisateurs expriment une demande forte pour une IA souveraine française ou européenne comme Mistral afin de garantir la confidentialité.
+
+      L'Assemblée nationale doit rechercher des solutions techniques permettant de traiter les données internes sans appel au cloud.
+
+   B. Risques techniques : fiabilité, hallucinations et biais des modèles.
+
+      La fiabilité des réponses et le risque d'hallucinations sont des points de vigilance soulignés par trente-six pour cent des répondants.
+
+      Les utilisateurs doivent maintenir un œil critique et une vérification humaine systématique pour pallier les erreurs ou les inexactitudes des modèles.
+
+      Il existe un risque de biais de confiance où l'usager est enclin à accepter une proposition de la machine car elle est réputée fiable.
+
+      Certains outils spécialisés ont déjà montré des faiblesses avec des erreurs de référence ou des jurisprudences inventées.
+
+      Le manque d'explicabilité des contenus et l'absence de traçabilité des processus constituent également des préoccupations techniques.
+
+   C. Impact environnemental et nécessité d'un usage raisonné.
+
+      L'impact écologique est une préoccupation relevée par près de dix pour cent des répondants au questionnaire.
+
+      L'usage de l'IA est très consommateur de ressources matérielles, électriques et hydrauliques pour le refroidissement des data centers.
+
+      Une étude de Google sur le modèle Gemini indique qu'un prompt consomme en moyenne zéro virgule vingt-quatre wattheure et zéro virgule vingt-six millilitre d'eau.
+
+      L'étude de Mistral sur le modèle Large deux montre que l'entraînement représente quatre-vingt-six pour cent des émissions de gaz à effet de serre.
+
+      Les rapporteurs préconisent un usage raisonné et proportionné afin de respecter les limites planétaires.
+
+      Le meilleur rapport entre la valeur ajoutée et l'impact environnemental doit être le critère de choix des outils.
+
+   D. Accompagnement du changement et lutte contre le déclassement professionnel.
+
+      L'IA est perçue comme un outil de transformation des missions vers des tâches à plus haute valeur ajoutée plutôt que comme un moyen de réduction d'effectifs.
+
+      Il existe un risque de perte de savoir-faire et de capacités d'analyse si une forme de fainéantise intellectuelle s'installe.
+
+      Les collaborateurs craignent un sentiment de devenir le sous-traitant de l'IA ou de subir un déclassement professionnel.
+
+      Une demande élevée de sensibilisation et de formation est nécessaire pour éviter qu'un fossé ne se creuse entre les utilisateurs et les non-utilisateurs.
+
+      Les formations doivent porter sur le fonctionnement technique, les risques de fuites de données et la maîtrise du prompting.
+
+      L'accompagnement des ressources humaines est indispensable pour gérer l'évolution des compétences et la charge de travail.
+
+V. SYNTHÈSE DES RECOMMANDATIONS ET AXES DE PRIORISATION.
+
+   A. Principes directeurs pour le déploiement et la gestion des projets.
+
+      Le déploiement de l'IA doit suivre une approche mesurée basée sur le recensement des besoins et la mise en place de phases pilotes pour évaluer l'impact et l'adéquation des outils.
+
+      Il est impératif d'élaborer des protocoles pour ajuster les fonctions de l'IA selon la sensibilité des tâches et de mettre en place des mécanismes de contrôle pour les décisions basées sur cette technologie.
+
+      Une réévaluation régulière de la mise en œuvre et des solutions est nécessaire pour s'adapter au caractère très évolutif des offres et des usages.
+
+      L'institution doit privilégier le prompting plutôt que le réentraînement coûteux de modèles pour répondre aux attentes précises des utilisateurs.
+
+      L'usage de l'IA doit être réservé aux domaines où elle présente une réelle valeur ajoutée afin de limiter l'impact environnemental et les coûts d'hébergement.
+
+   B. Actions prioritaires à court terme pour les élus et les services.
+
+      Il faut approfondir les travaux sur les besoins des députés et des collaborateurs, notamment pour l'aide à la rédaction et l'analyse des amendements.
+
+      La sécurisation de la gestion des données internes est une priorité pour limiter les mésusages et offrir des alternatives sécurisées aux élus.
+
+      L'Assemblée doit analyser les moyens de se prémunir contre les risques de dépôts massifs d'amendements via l'IA par de nouvelles règles de procédure.
+
+      La diffusion d'un recueil de conseils et la formation systématique des députés et collaborateurs aux usages et aux risques sont indispensables.
+
+      Les efforts de formation et de sensibilisation doivent être poursuivis et accentués pour l'ensemble des personnels des services.
+
+   C. Stratégies de recherche de solutions techniques et sécurisées.
+
+      La recherche doit se concentrer sur l'identification d'outils capables de fonctionner dans un environnement sécurisé et à un coût acceptable.
+
+      L'utilisation d'un RAG couplé à une IAG est envisagée pour permettre l'interrogation en langage naturel et la synthèse de documents internes.
+
+      Une veille technique constante doit être maintenue par la DSI pour suivre l'évolution rapide de ce marché concurrentiel.
+
+      Les solutions proposées par les éditeurs de legaltech doivent être examinées avec prudence concernant la protection des données de procédure non anonymisées.
+
+      L'intégration de fonctionnalités d'IA directement sur les postes de travail, comme celles d'Apple ou via Copilot d'ici fin deux mille vingt-sept, constitue une piste de réflexion.
+
+   D. Arbitrages entre solutions du marché et outils souverains sur mesure.
+
+      Un arbitrage majeur existe entre la performance des produits du marché et la sécurité des outils souverains ou développés en interne.
+
+      Les solutions standards sont souvent la propriété de sociétés américaines soumises au droit extraterritorial, ce qui pose des risques de captation de données.
+
+      Le recours à des outils souverains ou sur site garantit une meilleure protection mais peut aboutir à des systèmes plus rigides et monolithiques.
+
+      L'Assemblée ne peut pas créer son propre modèle d'IA, mais peut privilégier des solutions comme Mistral pour répondre aux enjeux de souveraineté.
+
+      Le choix des fournisseurs doit intégrer le coût environnemental et la transparence sur l'empreinte carbone et la consommation d'eau.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre la performance des outils avec leur souveraineté car les utilisateurs privilégient souvent l'efficacité au détriment de la sécurité des données.
+
+      Une nuance importante réside dans la distinction entre les données publiques et les données internes qui ne peuvent pas être traitées par les mêmes solutions d'IA.
+
+      Il est crucial de ne pas confondre un moteur de recherche classique avec un outil RAG qui exploite les relations de sens entre les mots.
+
+      L'usage de l'IA ne doit pas être perçu comme un remplacement des effectifs mais comme un moyen de libérer du temps pour des tâches à plus haute valeur ajoutée.
+
+      Il faut éviter le biais de confiance qui pousse un utilisateur à accepter une réponse de la machine sans exercer l'œil critique nécessaire.
+
+EXEMPLES CITÉS.
+
+      Le questionnaire du quatre mars deux mille vingt-six a révélé que quatre-vingt-cinq virgule quatre pour cent des répondants utilisent les outils d'IA et que quatre-vingt-huit pour cent d'entre eux sont des utilisateurs réguliers.
+
+      L'outil Vox-IA est opérationnel depuis septembre deux mille vingt-cinq pour le traitement des données publiques et depuis novembre pour les données internes sur un serveur français.
+
+      Le modèle de Mistral est arrivé en seconde place des outils utilisés avec dix-huit virgule deux pour cent des réponses derrière ChatGPT qui détient soixante-trois virgule quatre pour cent de parts.
+
+      Le rapport mentionne que l'entraînement du modèle Large deux de Mistral a émis environ vingt mille tonnes de CO2eq.
+
+      Le projet IA Amendements permet de traiter soixante amendements par minute grâce à une intelligence artificielle générative.

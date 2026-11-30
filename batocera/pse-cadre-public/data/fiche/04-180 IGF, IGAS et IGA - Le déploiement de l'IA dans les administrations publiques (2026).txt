@@ -1,0 +1,247 @@
+ANALYSE DU RAPPORT SUR LE DÉPLOIEMENT DE L'INTELLIGENCE ARTIFICIELLE DANS LES ADMINISTRATIONS PUBLIQUES FRANÇAISES.
+
+LEXIQUE COMPLET.
+
+      L'IA désigne l'intelligence artificielle, un levier de transformation de l'action publique qui peut améliorer l'efficacité des services et la qualité de vie au travail.
+
+      Le shadow IA désigne l'usage spontané et non régulé des outils d'IA qui pourrait concerner jusqu'à quarante pour cent des agents publics selon une étude de septembre deux mille vingt-cinq.
+
+      La DINUM désigne la direction interministérielle du numérique qui a engagé huit virgule sept M euros sur l'IA entre deux mille vingt-trois et deux mille vingt-cinq.
+
+      L'IGF désigne l'inspection générale des finances qui a établi ce rapport en avril deux mille vingt-six.
+
+      L'IGAS désigne l'inspection générale des affaires sociales qui a contribué à l'élaboration de ce rapport.
+
+      L'IGA désigne l'inspection générale de l'administration qui a participé à la rédaction de ce rapport.
+
+      La RPA désigne la robotic process automation ou automatisation robotisée des processus utilisée notamment dans la lutte contre la fraude.
+
+      La méthode MAREVA désigne une méthode d'analyse et de remontée de la valeur qui doit être actualisée pour prendre en compte le cycle de vie et les coûts indirects.
+
+      La GPEC désigne la gestion prévisionnelle des emplois et des compétences qui doit cibler les métiers les plus exposés à l'IA.
+
+      Le RGPD désigne le règlement général sur la protection des données qui impose une gouvernance renforcée des risques dans le cadre européen.
+
+COURS DÉTAILLÉ.
+
+I. ÉTAT DES LIEUX ET CONSTATS DE L'ADOPTION DE L'IA.
+
+   A. Phénomène du shadow IA et risques associés.
+
+      L'adoption de l'IA par les administrations publiques françaises est caractérisée par un usage récent et protéiforme qui s'accompagne d'un phénomène de shadow IA. Ce terme désigne l'usage spontané et non régulé de ces technologies par les agents publics.
+
+      Une étude du Syndicat national des directions générales des collectivités territoriales réalisée en septembre deux mille vingt-cinq révèle que le shadow IA pourrait concerner jusqu'à quarante pour cent des agents publics des collectivités. Cette appétence pour l'IA témoigne d'un besoin d'outils mais souligne un manque d'encadrement officiel.
+
+      Ce mode d'utilisation non contrôlé engendre des risques majeurs pour l'État, notamment en matière de sécurité des données. L'absence de régulation peut également provoquer des inégalités entre les agents, les territoires ou encore les usagers.
+
+      La fiabilité des décisions prises grâce à ces outils non encadrés constitue un autre enjeu de vigilance important. Le rapport souligne que la maîtrise des risques est essentielle pour garantir des usages sûrs et juridiquement robustes.
+
+   B. Hétérogénéité du déploiement entre ministères et collectivités.
+
+      Le déploiement de l'IA au sein de l'État présente une forte hétérogénéité ministérielle. La DINUM recense plus de cent quarante produits d'IA, mais le nombre de projets varie considérablement d'un ministère à l'autre, allant de zéro à soixante-quatorze projets.
+
+      Dans les collectivités territoriales, l'adoption de l'IA est globalement corrélée à la taille de la structure. Si quatre-vingt-dix pour cent des métropoles sont engagées dans cette voie, soixante-treize pour cent des communes de moins de trois mille cinq cents habitants ne possèdent aucun projet d'IA.
+
+      La sphère sanitaire et sociale montre également une appropriation différenciée des technologies. Les arbitrages s'opèrent notamment entre l'IA générative et les technologies antérieures comme le data mining ou la RPA pour la lutte contre la fraude.
+
+      La gouvernance actuelle ne favorise pas les mutualisations car chaque administration innove sous la contrainte de ses propres ressources. Ce manque de coordination empêche une véritable mise en commun des budgets et des compétences humaines.
+
+   C. Comparaison avec le modèle de déploiement des entreprises.
+
+      Dans le secteur privé, l'IA se déploie prioritairement sur les fonctions supports et la relation client avec un objectif de croissance. Elle est utilisée comme un levier stratégique faisant l'objet d'un portage de haut niveau.
+
+      Contrairement aux administrations, les entreprises intègrent l'IA dans une logique pluriannuelle acceptant des gains différés. Leur pilotage combine les dimensions d'organisation, de gouvernance, de dialogue social et de pilotage économique.
+
+      Dans les administrations publiques, l'IA reste majoritairement pilotée par les directions numériques. Elle manque de portage systématique au niveau des directions générales qui permettrait d'intégrer les infrastructures, les données et les processus métier.
+
+      Le déploiement dans le public ne s'inscrit pas encore systématiquement dans un projet de service public stratégique. L'enjeu est de passer d'une simple adoption technique à une véritable capacité d'amélioration durable des politiques publiques.
+
+II. TYPOLOGIE DES USAGES ET EXPOSITION DES MÉTIERS.
+
+   A. Classification des solutions : généralistes, supports et métiers.
+
+      Les administrations publiques françaises utilisent des solutions généralistes comme la synthèse ou la traduction, mais celles-ci sont encore développées séparément par les ministères via des outils tels que GenIAl, MIrAI ou PIAG.
+
+      Il existe également des solutions portant sur les fonctions supports, notamment pour les achats, les affaires juridiques ou les ressources humaines, bien que ces dernières soient encore peu mutualisées.
+
+      Les solutions métiers spécialisées, qui concernent la lutte contre la fraude ou les offres d'emploi, sont considérées comme les plus prometteuses si elles sont co-construites avec les agents.
+
+   B. Évaluation de l'exposition des agents selon la méthodologie OIT.
+
+      Selon la méthodologie de l'organisation internationale du travail, un agent public sur cinq est en théorie sensiblement exposé à l'IA.
+
+      Un agent sur sept est significativement exposé, particulièrement dans les fonctions administratives et de support.
+
+      Un agent public sur quatre est faiblement exposé, ce qui concerne notamment les travailleurs sociaux et les infirmiers.
+
+      Enfin, un agent sur deux est très peu exposé dans le cadre de ses missions au contact direct des publics, comme les enseignants ou les forces de l'ordre.
+
+      Cette exposition par modèle de tâches ne détermine pas les gains de productivité car l'IA peut simplement réduire le temps consacré aux tâches peu créatrices de valeur.
+
+   C. Impacts sur la qualité du service et la relation usager.
+
+      L'IA améliore la qualité et l'efficacité de la relation avec les usagers en permettant des réponses plus rapides et plus personnalisées.
+
+      L'utilisation de solutions d'IA documentaires par les agents pour Services publics + a permis de réduire les délais de réponse de dix-neuf à trois jours en moyenne tout en augmentant la satisfaction.
+
+      Les agents d'IA conversationnels des services municipaux réduisent significativement les pertes d'appels, comme l'illustre l'exemple de Plaisir dans les Yvelines où le taux est passé de cinquante-cinq pour cent à huit pour cent.
+
+III. ENJEUX ÉCONOMIQUES, FINANCIERS ET TECHNIQUES.
+
+   A. Évaluation des gains de productivité et de qualité.
+
+      Les retours d'expérience confirment déjà des gains de temps, de qualité et de réduction des erreurs, notamment pour la gestion documentaire et le codage informatique. Ces bénéfices se concrétisent toutefois après une phase nécessaire d'apprentissage et d'ajustements techniques.
+
+      Dans les fonctions supports, l'IA permet d'optimiser les ressources et de diminuer certaines dépenses comme la maintenance ou les prestations externes. La direction des achats de l'État anticipe par exemple plus de soixante pour cent de gains de temps pour les acheteurs lors du sourcing des fournisseurs.
+
+      La direction des affaires juridiques des ministères économiques et financiers a réussi à diviser par deux le temps consacré à la recherche documentaire. Ces gains de productivité s'accompagnent d'une amélioration de la relation avec les usagers grâce à des réponses plus rapides et personnalisées.
+
+      L'utilisation d'IA documentaires par les agents de Services publics + a réduit les délais de réponse moyens de dix-neuf à trois jours tout en augmentant la satisfaction. Les chatbots municipaux réduisent aussi les pertes d'appels, comme à Plaisir où elles sont passées de cinquante-cinq pour cent à huit pour cent.
+
+      L'IA agit également comme un facteur d'attractivité et permet de réduire le taux de rotation, comme cela a été observé dans un centre de gestion administrative en Haute-Savoie. L'exposition des métiers varie, un agent public sur cinq est sensiblement exposé selon la méthodologie de l'OIT.
+
+   B. Contraintes de financement et limites des méthodes actuelles.
+
+      La concrétisation des gains nécessite des investissements et des coûts de fonctionnement souvent supérieurs aux prévisions initiales. La maîtrise des coûts doit passer par la frugalité des modèles et la sobriété des usages pour préserver l'environnement.
+
+      Les financements français sont caractérisés par un faible niveau et une fragmentation due à un pilotage et une gouvernance insuffisamment structurés. Entre deux mille vingt-trois et deux mille vingt-cinq, la DINUM a engagé huit virgule sept M euros, les ministères vingt-six virgule deux M euros et France Travail dix-huit virgule sept M euros.
+
+      La méthode d'évaluation MAREVA deux doit être actualisée car elle ne prend pas en compte le cycle de vie ni l'évolutivité des solutions. Elle omet également l'intégration des coûts indirects dans l'analyse de la valeur des projets.
+
+      Il est nécessaire d'intégrer la mesure des impacts et des coûts des solutions d'IA dès leur phase de conception. En cas d'arbitrage favorable, l'évaluation doit aussi porter sur la maturité de l'organisation concernée.
+
+   C. Défis de l'infrastructure, de la souveraineté et de la donnée.
+
+      Le passage à l'échelle exige la mutualisation des infrastructures et des communs comme les processeurs graphiques et l'hébergement. Cette démarche est essentielle pour favoriser les déploiements tout en évitant les redondances budgétaires.
+
+      Les choix architecturaux sont déterminants pour la performance, la sécurité et la souveraineté tout en limitant l'empreinte environnementale. L'utilisation d'un mix énergétique décarboné est préconisée pour répondre à ces enjeux.
+
+      La gouvernance de la donnée publique doit être pilotée au niveau interministériel pour favoriser un partage renforcé. L'IA ne peut être efficace que si elle s'appuie sur des données de qualité, interopérables et sécurisées.
+
+      Le cadre européen, incluant le règlement sur l'IA et le RGPD, impose une gouvernance renforcée des risques. Cela garantit la transparence, l'explicabilité, la protection des données sensibles et la supervision humaine.
+
+      La commande publique doit intégrer de nouvelles exigences contractuelles comme l'auditabilité, la réversibilité et la traçabilité. Ces clauses visent à limiter la dépendance technologique et à garantir l'autonomie de l'acheteur.
+
+IV. GOUVERNANCE, RISQUES ET CADRE RÉGLEMENTAIRE.
+
+   A. Nécessité d'un pilotage stratégique et de la mutualisation.
+
+      Le rapport souligne que l'IA est actuellement pilotée majoritairement par les directions numériques sans portage systématique au niveau des directions générales. Cette absence de coordination empêche l'intégration des dimensions d'infrastructures, de données, de processus métier et de risques dans un projet de service public stratégique.
+
+      La gouvernance nationale actuelle ne favorise pas les mutualisations et chaque administration innove sous la contrainte de ses propres ressources budgétaires et humaines. Il est donc nécessaire d'élaborer une cartographie des projets d'IA à l'échelle de chaque administration pour identifier les offres disponibles et éviter les redondances.
+
+      La mutualisation des infrastructures et des communs comme les processeurs graphiques ou l'hébergement est jugée essentielle pour favoriser les déploiements. La DINUM et la DSS doivent établir et financer une trajectoire pluriannuelle pour cette mutualisation progressive.
+
+      Une gouvernance de la donnée publique orientée vers un partage renforcé doit être pilotée au niveau interministériel. Cela implique de caractériser les données et les usages sensibles pour garantir que l'IA s'appuie sur des données de qualité, interopérables et sécurisées.
+
+   B. Gestion des risques juridiques et éthiques.
+
+      Le déploiement de l'IA doit respecter le cadre européen incluant le règlement européen sur l'IA et le règlement général sur la protection des données. Ces cadres imposent une gouvernance renforcée pour garantir des usages sûrs, équitables et juridiquement robustes.
+
+      La gestion des risques doit couvrir l'ensemble du cycle de vie des solutions pour assurer la transparence, l'explicabilité et la protection des données personnelles et sensibles. Une supervision humaine et des audits réguliers sont indispensables pour éviter les biais possibles.
+
+      Le phénomène du shadow IA, qui pourrait concerner jusqu'à quarante pour cent des agents publics, crée des risques majeurs pour la sécurité des données et la fiabilité des décisions. Pour y remédier, il est proposé de mettre à disposition de tous les agents des solutions d'IA généralistes sécurisées.
+
+      La performance durable des solutions nécessite une supervision continue pour intégrer les impacts opérationnels et l'évolution des usages. Les échecs observés à l'étranger illustrent le coût élevé d'une maîtrise insuffisante des risques, notamment en termes de contentieux et de perte de confiance.
+
+   C. Exigences de la commande publique et de la souveraineté.
+
+      La commande publique doit intégrer de nouvelles exigences contractuelles telles que la documentation, l'auditabilité, la réversibilité et la traçabilité. Ces mesures sont nécessaires pour limiter la dépendance technologique des administrations.
+
+      La DINUM et la DAE doivent mettre à disposition des clauses contractuelles types pour organiser les responsabilités des fournisseurs. L'objectif est de garantir la réversibilité et l'autonomie de l'acheteur concernant la propriété des données et les compétences.
+
+      Le choix des architectures techniques est déterminant pour la performance, la souveraineté et la sécurité des systèmes. Ces choix doivent s'appuyer sur un mix énergétique décarboné afin de limiter l'empreinte environnementale des infrastructures.
+
+      L'utilisation d'environnements souverains est impérative pour les usages de données sensibles. La maîtrise de la souveraineté technologique est un enjeu majeur pour protéger l'action publique face aux solutions non régulées.
+
+V. ACCOMPAGNEMENT HUMAIN ET TRANSFORMATION ORGANISATIONNELLE.
+
+   A. Co-construction des usages et dialogue social technologique.
+
+      Le passage à l'échelle de l'IA doit impérativement partir du travail réel des agents pour éviter de créer un cimetière des preuves de concept.
+
+      Les usages de l'IA doivent être co-construits avec les agents et les usagers afin de garantir leur efficacité et leur acceptabilité.
+
+      Le dialogue social technologique est identifié comme un levier majeur pour favoriser l'appropriation des outils et l'amélioration continue des processus augmentés.
+
+      Il est recommandé à toutes les administrations publiques de renforcer ce dialogue social technologique lors de l'élaboration des stratégies et des solutions d'IA.
+
+      Les porteurs de projets ont également la responsabilité d'associer les usagers à l'évaluation des gains permis par le déploiement de ces solutions.
+
+   B. Gestion prévisionnelle des emplois et des compétences.
+
+      Les transformations induites par l'IA dans les administrations publiques sont avant tout d'ordre organisationnel et humain.
+
+      La DGAFP doit définir et mettre en œuvre une stratégie de gestion prévisionnelle des emplois et des compétences intégrant les enjeux de l'IA.
+
+      Cette stratégie doit cibler en priorité les compétences nécessaires ainsi que les métiers les plus exposés à ces technologies.
+
+      L'exposition des métiers est évaluée selon la méthodologie de l'OIT, indiquant qu'un agent public sur cinq est sensiblement exposé à l'IA.
+
+   C. Stratégies de formation pour les agents et les managers.
+
+      La DGAFP et les écoles du service public doivent définir une stratégie de formation initiale et continue structurée pour les agents publics.
+
+      Un premier niveau de formation doit constituer un socle commun pour tous les utilisateurs sur les opportunités et les risques de l'IA.
+
+      Un deuxième niveau de formation spécifique doit être proposé aux managers publics pour les accompagner dans la conduite de projets d'IA.
+
+      Enfin, des formations techniques spécialisées doivent être mises en place pour permettre aux agents de gagner en autonomie stratégique et en efficacité opérationnelle.
+
+VI. SYNTHÈSE DES RECOMMANDATIONS ET PROPOSITIONS.
+
+   A. Mesures pour la mise à disposition d'outils sécurisés.
+
+      Pour contrer le shadow IA qui concerne jusqu'à quarante pour cent des agents publics, il est impératif de mettre à disposition de l'ensemble des agents des solutions d'IA généralistes sécurisées.
+
+      Le cadre d'usage de ces outils doit être précisément défini par les administrations concernées pour garantir la sécurité des données.
+
+      Chaque administration doit élaborer et tenir à jour une cartographie de ses projets d'IA afin d'identifier les services disponibles et d'éviter les redondances.
+
+      Les solutions d'IA métier doivent impérativement s'inscrire dans une trajectoire d'intégration cohérente avec les systèmes d'information existants.
+
+   B. Actions de mutualisation et de gouvernance des données.
+
+      La DINUM et la DSS doivent établir et financer une trajectoire pluriannuelle pour la mutualisation des infrastructures et des communs comme les processeurs graphiques ou l'hébergement.
+
+      La DINUM doit mettre en œuvre une gouvernance de la donnée publique orientée vers un partage renforcé et pilotée au niveau interministériel.
+
+      Cette gouvernance doit notamment caractériser les données et les usages sensibles pour garantir la souveraineté et la sécurité.
+
+      La DINUM et la DAE doivent fournir des clauses contractuelles types pour organiser les responsabilités des fournisseurs et garantir la réversibilité ainsi que la propriété des données.
+
+   C. Leviers de pilotage de la valeur et de la formation.
+
+      La DINUM doit adapter la méthode MAREVA pour évaluer les solutions d'IA en se fondant sur la valeur des projets et leurs coûts complets.
+
+      Les porteurs de projets doivent intégrer la mesure des impacts et des coûts des solutions d'IA dès leur conception.
+
+      La DGAFP doit définir une stratégie de GPEC intégrant les enjeux de l'IA en ciblant prioritairement les métiers les plus exposés.
+
+      La DGAFP et les écoles du service public doivent déployer une stratégie de formation comprenant un socle commun, des formations pour les managers et des formations techniques spécialisées.
+
+      Le dialogue social technologique doit être renforcé dans toutes les administrations publiques pour accompagner l'élaboration des stratégies d'IA.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre l'adoption de l'IA avec une transformation automatique de l'action publique. L'IA est un levier majeur mais elle n'est ni automatique ni exclusive.
+
+      L'usage de l'IA par les agents ne doit pas être confondu avec une pratique totalement régulée. Le shadow IA désigne un usage spontané et non régulé qui pourrait concerner jusqu'à quarante pour cent des agents publics.
+
+      L'exposition des métiers à l'IA ne doit pas être interprétée comme un gain de productivité immédiat. Cette exposition est évaluée par un modèle de tâches mais elle ne préjuge pas des gains effectifs.
+
+      La gouvernance actuelle de l'IA dans les administrations se distingue de celle des entreprises. Dans le secteur public, l'IA est majoritairement pilotée par les directions numériques sans portage systématique par les directions générales.
+
+      Il est important de nuancer les gains de l'IA selon la nature des fonctions. Les gains de temps et de qualité ne se concrétisent qu'après une phase d'apprentissage et d'ajustements techniques.
+
+EXEMPLES CITÉS.
+
+      Le rapport mentionne que quatre-vingt-dix pour cent des métropoles sont engagées dans des projets d'IA alors que soixante-treize pour cent des communes de moins de trois mille cinq cents habitants n'ont aucun projet.
+
+      La direction des achats de l'État anticipe plus de soixante pour cent de gains de temps pour les acheteurs publics lors du sourcing des fournisseurs.
+
+      L'utilisation de solutions d'IA documentaires par les agents pour Services publics + a permis de réduire les délais de réponse de dix-neuf à trois jours en moyenne.
+
+      Dans la commune de Plaisir en Yvelines, l'usage des agents d'IA conversationnels a permis de réduire les pertes d'appels de cinquante-cinq pour cent à huit pour cent.
+
+      Entre deux mille vingt-trois et deux mille vingt-cinq, la DINUM a engagé huit virgule sept M euros sur l'IA, tandis que les ministères ont investi vingt-six virgule deux M euros et France Travail dix-huit virgule sept M euros.

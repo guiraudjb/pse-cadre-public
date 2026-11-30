@@ -1,0 +1,233 @@
+ANALYSE DU RAPPORT DE LA COUR DES COMPTES SUR LE FONCTIONNEMENT DE LA CNIL ENTRE deux mille dix-sept ET deux mille vingt-cinq.
+
+LEXIQUE COMPLET.
+
+      La CNIL désigne la Commission nationale de l'informatique et des libertés, une autorité administrative indépendante créée par la loi du six janvier mille neuf cent soixante-dix-huit.
+
+      Le RGPD désigne le règlement général sur la protection des données, entré en vigueur en mai deux mille dix-huit.
+
+      Le DPD désigne le délégué à la protection des données, un acteur chargé de mettre en œuvre la conformité au règlement européen au sein de l'organisme qui l'a désigné.
+
+      L'AAI désigne une autorité administrative indépendante, dont la CNIL est la première en France.
+
+      L'AIPD désigne l'analyse d'impact relative à la protection des données, réalisée par le responsable de traitement lorsque son traitement présente un risque élevé.
+
+      Le SGG désigne le secrétariat général du gouvernement, qui sert d'intermédiaire avec la CNIL pour les saisines des ministères.
+
+      L'EDI désigne l'exercice du droit d'accès indirect, une procédure pour les fichiers publics comme la sûreté de l'État ou la sécurité publique.
+
+      La DGFIP désigne la direction générale des finances publiques, avec laquelle la CNIL doit échanger pour le recouvrement des plus petites amendes.
+
+      La HATVP désigne la Haute autorité pour la transparence de la vie publique, à laquelle sont adressées les déclarations d'intérêt et de situation patrimoniale.
+
+      Le SREN désigne la loi visant à sécuriser et réguler l'espace numérique de deux mille vingt-quatre, qui a attribué de nouvelles missions à la CNIL.
+
+COURS DÉTAILLÉ.
+
+I. ÉVOLUTION DES MISSIONS DE CONSEIL ET D'ACCOMPAGNEMENT.
+
+   A. Changement de paradigme vers la responsabilisation des acteurs.
+
+      L'entrée en vigueur du RGPD en mai deux mille dix-huit a transformé les missions de la CNIL en passant d'une logique administrative de déclaration et d'autorisation a priori à une logique d'accompagnement et de responsabilisation des acteurs.
+
+      Ce changement de paradigme marque le passage d'un système centré sur des procédures de déclaration ou d'autorisation vers un cadre de conformité où le responsable de traitement doit s'assurer du respect de la réglementation.
+
+      Le cadre juridique impose désormais la réalisation d'une analyse d'impact relative à la protection des données, appelée AIPD, lorsque le traitement présente un risque élevé pour les droits et les libertés.
+
+      La CNIL adapte ses modes d'intervention pour favoriser la pédagogie et la structuration d'une filière professionnelle autour de la gestion des données sensibles.
+
+   B. Procédures d'avis préalable pour le secteur public.
+
+      Les procédures d'avis préalable concernent quasi exclusivement le secteur public et constituent la majorité des formalités préalables de la CNIL.
+
+      La CNIL doit être saisie pour avis avant la mise en œuvre de certains traitements, notamment ceux relevant de l'article huit de la loi informatique et libertés.
+
+      La procédure est jugée utile par les administrations mais elle est parfois critiquée pour sa lourdeur, avec des délais de réponse qui ne sont pas toujours respectés.
+
+      Entre deux mille vingt-deux et deux mille vingt-quatre, trente-sept pour cent des saisines ont été déclarées urgentes par le secrétariat général du gouvernement.
+
+      La CNIL a modernisé ses méthodes de rédaction par le legal design, rendant ses avis plus courts, passant d'une moyenne de deux mille huit cents mots en deux mille dix-neuf à deux mille cent mots en deux mille vingt-quatre.
+
+   C. Régimes d'autorisation pour la recherche médicale.
+
+      Le législateur français a maintenu des régimes d'autorisation pour les données médicales, une exception notable par rapport au RGPD qui ne les prévoit plus.
+
+      Ce régime concerne la création d'entrepôts de données de santé et la recherche médicale en raison de la richesse et de la sensibilité de la base de données de la sécurité sociale.
+
+      La CNIL reçoit environ cinq cents demandes d'autorisation par an, mais moins de cinq pour cent d'entre elles font l'objet d'un avis formel du collège en séance plénière.
+
+      Le délai entre la demande d'autorisation et la mise à disposition effective des données peut dépasser deux ans, ce qui est jugé excessivement long.
+
+      En deux mille vingt-quatre, la CNIL a rendu son autorisation en soixante-trois jours en moyenne, bien que quinze pour cent des cas d'autorisations simples dépassent les quatre mois.
+
+   D. Appui et animation du réseau des délégués à la protection des données.
+
+      Le délégué à la protection des données, ou DPD, est un acteur clé chargé d'informer, de conseiller et de contrôler la conformité au sein des organismes.
+
+      Le nombre de DPD déclarés à la CNIL est en forte augmentation, passant de vingt et un mille en deux mille dix-neuf à trente-six mille sept cent soixante-dix-sept en deux mille vingt-quatre.
+
+      Dans le secteur public, la protection des données est bien organisée au sein des ministères, avec un coût annuel de près de douze M euros pour l'ensemble des missions liées au RGPD.
+
+      La CNIL manque toutefois de visibilité sur l'écosystème de formation et ne dispose pas d'une cartographie exhaustive des traitements de données de l'État.
+
+      L'enquête de la DGEFP montre que cinquante et un pour cent des DPD sont des généralistes non issus des domaines informatiques ou juridiques, ce qui souligne un besoin de formation.
+
+II. FONCTION DE CONTRÔLE, DE SANCTION ET DE RÉGULATION.
+
+   A. Traitement des plaintes et exercice des droits.
+
+      Le nombre de plaintes adressées à la CNIL a connu une hausse de cent treize pour cent entre deux mille dix-sept et deux mille vingt-quatre. Les plaintes recevables ont également progressé de soixante-dix-sept pour cent sur cette même période.
+
+      La CNIL a renforcé de soixante-dix pour cent entre deux mille dix-sept et deux mille vingt-cinq le nombre d'agents chargés des plaintes pour faire face à ces flux. Malgré cela, la productivité par agent a baissé de trente et un pour cent pour atteindre quatre cent soixante-quinze dossiers traités par an et par agent en deux mille vingt-quatre.
+
+      Un prestataire assure la pré-instruction de certaines plaintes simples pour un coût de cent soixante-huit mille cinq cent soixante-quatre euros par an. Ce prestataire traite entre vingt-six virgule cinq pour cent et trente-cinq pour cent des plaintes closes selon les années.
+
+      L'exercice du droit d'accès indirect concerne les fichiers publics sensibles comme le FICOBA. Le transfert des demandes du FICOBA à la DGFiP dès le premier janvier deux mille vingt-cinq devrait décharger la CNIL.
+
+      Le délai moyen de réponse définitive aux plaintes se stabilise à un peu plus de six mois en deux mille vingt-quatre. La première réponse a toutefois été nettement améliorée, passant de cent quarante-deux jours entre deux mille dix-sept et deux mille vingt et un à soixante-neuf jours en deux mille vingt-quatre.
+
+   B. Activité de contrôle et politique répressive.
+
+      La CNIL dispose de moyens humains et juridiques adéquats pour mener ses contrôles sur place ou en ligne. Certains secteurs ou territoires comme l'outre-mer restent cependant moins investis.
+
+      L'autorité ne peut pas encore contrôler les organismes certificateurs des compétences des DPD faute de décret d'application. La Cour recommande de compléter le décret du vingt-neuf mai deux mille dix-neuf pour permettre ce contrôle.
+
+      La politique répressive de la CNIL s'est renforcée et le taux de confirmation des sanctions devant le Conseil d'État est satisfaisant. Des faiblesses subsistent toutefois dans le recouvrement des plus petites amendes.
+
+      La CNIL doit améliorer le recouvrement des sanctions contre les personnes physiques en renforçant les échanges avec la DGFIP. Cette action est une recommandation de la Cour des comptes.
+
+   C. Coopération européenne et inter-régulation.
+
+      La CNIL consacre des ressources significatives à la coopération européenne et développe une stratégie d'influence. Son action s'inscrit désormais dans un cadre européen intégré.
+
+      L'autorité intervient de plus en plus en complémentarité avec d'autres AAI sur des domaines de compétences partagées. Cela est dû au développement constant des usages numériques.
+
+      La CNIL évolue vers un modèle de régulation en interaction étroite avec d'autres autorités. Elle doit notamment s'adapter au règlement sur l'intelligence artificielle qui la positionne comme autorité de surveillance des marchés.
+
+III. GARANTIES D'INDÉPENDANCE ET DE DÉONTOLOGIE.
+
+   A. Fonctionnement et format du collège des commissaires.
+
+      La CNIL est dirigée par un collège composé de dix-sept commissaires non permanents.
+
+      Les indemnités versées à ces membres sont cohérentes avec la moyenne observée dans d'autres autorités administratives indépendantes comparables.
+
+      L'attribution de nouvelles missions prévues par la loi visant à sécuriser et réguler l'espace numérique de deux mille vingt-quatre pourrait amener la CNIL à repenser le format de son collège.
+
+      L'exercice de la fonction de commissaire à plein temps pourrait être envisagé pour certains d'entre eux à l'avenir.
+
+   B. Dispositif de contrôle déontologique et suivi des déports.
+
+      La CNIL a renforcé son dispositif de contrôle déontologique depuis deux mille vingt en se dotant d'une charte et d'un référent déontologue.
+
+      Les déclarations d'intérêt et de situation patrimoniale sont correctement remplies et adressées à la Haute autorité pour la transparence de la vie publique par les commissaires et certains agents administratifs encadrants.
+
+      Les déports préventifs sont effectifs mais ils ne font pas l'objet d'un suivi centralisé.
+
+      Cette absence de centralisation ne permet pas une prévention optimale du risque déontologique et pénal.
+
+   C. Sécurité et habilitation des agents de contrôle.
+
+      Une enquête administrative de sécurité approfondie est prévue pour les agents chargés des contrôles des ministères régaliens qui manipulent des fichiers sensibles.
+
+      Pour le reste des agents, l'enquête de sécurité se limite actuellement à la simple consultation du casier judiciaire.
+
+      La Cour des comptes estime que cette situation n'est pas satisfaisante pour l'institution.
+
+      Il est jugé indispensable de diligenter une enquête approfondie lors du recrutement de tous les agents chargés des contrôles, de la même nature que celle prévue pour les agents des ministères régaliens.
+
+IV. GESTION DES RESSOURCES ET SOUTENABILITÉ BUDGÉTAIRE.
+
+   A. Évolution du budget et gestion des moyens.
+
+      Le budget de la CNIL a connu une hausse significative de soixante-douze pour cent entre deux mille dix-sept et deux mille vingt-quatre.
+
+      Ce budget atteint aujourd'hui vingt-huit M euros et il est rattaché au programme trois cent huit Protection des droits et des libertés.
+
+      Plus de quatre-vingts pour cent de ces crédits sont consacrés au financement de la masse salariale.
+
+      L'exécution budgétaire est jugée correcte puisqu'elle s'élève à plus de quatre-vingt-quinze pour cent chaque année malgré la hausse constante des effectifs.
+
+      La gestion des moyens est de plus en plus intégrée aux services du Premier ministre.
+
+   B. Politique de gestion des ressources humaines et masse salariale.
+
+      La masse salariale a connu une forte croissance, passant de treize virgule cinq M euros à vingt-trois virgule huit M euros.
+
+      La CNIL a adopté un nouveau règlement de gestion en deux mille dix-neuf qui prévoit des dispositions très favorables pour les agents.
+
+      L'autorité a fait le choix d'un recours systématique au recrutement de contractuels à durée indéterminée pour attirer des profils rares.
+
+      La Cour des comptes considère que ce caractère de systématicité est disproportionné et recommande d'y mettre fin.
+
+      La soutenabilité budgétaire de ce modèle est remise en question par l'accroissement des missions et le contexte contraint des finances publiques.
+
+      L'adoption du règlement sur l'intelligence artificielle va accentuer la nécessité de nouveaux recrutements.
+
+   C. Optimisation des dépenses de fonctionnement.
+
+      La CNIL a réussi à réaliser des économies sur ses dépenses de fonctionnement en recourant à la mutualisation auprès des services du Premier ministre.
+
+      Le déménagement sur le site de Ségur Fontenoy en deux mille dix-sept a notamment permis de réaliser des économies importantes.
+
+      La Cour des comptes relève toutefois le maintien d'un atelier de reprographie dont l'activité est faible.
+
+      La question de la mutualisation de ce service interne doit être discutée pour optimiser les coûts.
+
+      Enfin, la maîtrise des frais de déplacement pourrait être améliorée par une gestion plus rigoureuse.
+
+V. SYNTHÈSE DES RECOMMANDATIONS DE LA COUR DES COMPTES.
+
+   A. Amélioration des procédures et de la connaissance de l'écosystème.
+
+      La Cour recommande de mettre en place d'ici fin deux mille vingt-six une procédure formalisée permettant aux délégués à la protection des données des ministères et de la sécurité sociale d'obtenir une position écrite sur des questions de principe pour l'application du RGPD.
+
+      Il est préconisé de cartographier d'ici fin deux mille vingt-sept les principaux traitements de données de l'État ainsi que les organismes de formation pour mieux connaître l'écosystème et fiabiliser la base de données des délégués.
+
+      Le ministre de la justice est invité à compléter d'ici fin deux mille vingt-six le décret du vingt-neuf mai deux mille dix-neuf afin de permettre à la CNIL de contrôler l'activité des organismes certificateurs.
+
+      L'autorité doit également améliorer dès deux mille vingt-six le recouvrement des sanctions prononcées contre les personnes physiques en renforçant la collecte et l'échange d'informations sur les redevables.
+
+   B. Optimisation du traitement des plaintes et des sanctions.
+
+      La CNIL est invitée à adopter de nouveaux indicateurs d'activité relatifs aux plaintes d'ici fin deux mille vingt-six et à se doter de procédures internes pour traiter en priorité les plaintes les plus importantes.
+
+      L'objectif est de réduire les délais de traitement des plaintes qui ont connu une augmentation importante avec un stock de plaintes en cours ayant progressé de quarante-trois pour cent entre deux mille dix-sept et deux mille vingt-quatre.
+
+      La Cour suggère également de conclure une convention d'ici fin deux mille vingt-six pour transférer les activités de reprographie aux services du Premier ministre.
+
+      Enfin, il est demandé de maîtriser dès deux mille vingt-six les dépenses liées au prestataire de voyages des services du Premier ministre par un contrôle et un dialogue plus poussés sur les prix.
+
+   C. Réformes de la gestion des agents et des ressources humaines.
+
+      La CNIL doit mettre fin dès deux mille vingt-six à la signature systématique de contrats à durée indéterminée pour les contractuels et privilégier la position normale d'activité pour le recrutement des fonctionnaires.
+
+      Il est recommandé de modifier d'ici fin deux mille vingt-sept le décret du vingt-neuf mai deux mille dix-neuf pour prévoir une enquête administrative de sécurité conforme au L. cent quatorze-1 du code de la sécurité intérieure pour l'ensemble des agents chargés de contrôles.
+
+      L'autorité doit mettre en cohérence dès deux mille vingt-six la rémunération des agents contractuels avec les règles applicables aux agents contractuels de l'État via l'adoption de lignes directrices de gestion.
+
+      La mise en place d'un registre des déports centralisé listant ex ante les déports est attendue d'ici fin deux mille vingt-six pour améliorer le suivi du respect des obligations des agents et des commissaires.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre le rôle de la CNIL qui est une autorité de contrôle avec celui des organismes certificateurs qui, eux, certifient les compétences des DPD. La CNIL n'a pas encore pu exercer sa mission de contrôle sur ces organismes faute d'un décret d'application.
+
+      Une nuance importante concerne le calcul des délais de réponse de la CNIL pour les avis sur les fichiers de l'État. La commission utilise des jours ouvrés alors que les règles imposent de compter en jours calendaires, ce qui fausse l'analyse du respect des délais légaux.
+
+      Il est crucial de distinguer la procédure d'avis préalable, qui concerne presque exclusivement le secteur public, du régime d'autorisation qui reste spécifique à la recherche médicale. Le RGPD a supprimé la logique de déclaration pour passer à une logique de responsabilisation des acteurs.
+
+      La gestion des ressources humaines de la CNIL présente des particularités par rapport au reste de l'État. L'usage systématique de contractuels en CDI est un choix de la commission pour attirer des profils rares, mais la Cour des comptes juge ce caractère disproportionné.
+
+      L'indépendance de la CNIL est garantie par son statut d'AAI, mais la Cour souligne que les enquêtes de sécurité pour les agents chargés de contrôles sont insuffisantes. Pour la plupart des agents, la procédure se limite à une simple consultation du casier judiciaire.
+
+EXEMPLES CITÉS.
+
+      Le budget de la CNIL a connu une hausse de soixante-douze pour cent entre deux mille dix-sept et deux mille vingt-quatre pour atteindre vingt-huit M euros . La masse salariale a elle aussi fortement progressé, passant de treize virgule cinq M euros à vingt-trois virgule huit M euros sur la période.
+
+      Le nombre de plaintes adressées à la CNIL a augmenté de cent treize pour cent entre deux mille dix-sept et deux mille vingt-quatre. En deux mille vingt-quatre, le nombre de plaintes reçues s'élevait à dix-sept mille sept cent soixante-douze, contre huit mille trois cent soixante en deux mille dix-sept.
+
+      Le réseau des délégués à la protection des données est en pleine expansion avec trente-six mille sept cent soixante-dix-sept DPD déclarés en deux mille vingt-quatre, contre seulement vingt et un mille en deux mille dix-neuf.
+
+      Concernant l'accompagnement individuel, le délai d'instruction s'est nettement amélioré, passant de deux cent neuf jours en deux mille vingt et un à soixante-sept jours en deux mille vingt-quatre.
+
+      Pour les demandes d'avis sur les projets de loi ou de décret, la CNIL doit normalement se prononcer dans un délai de deux mois. Entre deux mille vingt-trois et deux mille vingt-quatre, le délai moyen est passé de cent quatorze à soixante-quinze jours, exprimés en jours ouvrés.

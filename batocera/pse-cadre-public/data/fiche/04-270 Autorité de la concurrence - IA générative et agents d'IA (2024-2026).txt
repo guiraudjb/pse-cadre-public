@@ -1,0 +1,263 @@
+ANALYSE DE L'ÉVOLUTION ET DES ENJEUX CONCURRENTIELS DU SECTEUR DE L'IA GÉNÉRATIVE ET DES AGENTS D'IA.
+
+LEXIQUE COMPLET.
+
+      L'IA désigne tout outil utilisé par une machine afin de reproduire des comportements liés aux humains, tels que le raisonnement, la planification et la créativité.
+
+      L'entraînement désigne le processus d'apprentissage initial d'un modèle, souvent appelé modèle de fondation, au cours duquel ses paramètres appelés poids sont déterminés.
+
+      L'inférence correspond à l'utilisation du modèle, une fois entraîné, pour créer du contenu.
+
+      Le sigle LLM désigne les grands modèles de langage, en anglais Large Language Model.
+
+      Le sigle GPU désigne les processeurs graphiques, en anglais Graphics Processing Unit, qui sont des composants indispensables à l'entraînement des modèles.
+
+      Le sigle MaaS désigne les services permettant l'accès aux modèles d'IA générative dans le cloud, en anglais Model as a Service.
+
+      Le sigle DMA désigne le règlement européen sur les marchés numériques, en anglais Digital Markets Act.
+
+      Le sigle DSA désigne le règlement européen sur les services numériques, en anglais Digital Services Act.
+
+      L'IA agentique désigne les capacités des agents d'IA à raisonner, planifier et orchestrer plusieurs tâches en coordonnant d'autres agents en une relative autonomie.
+
+      Le commerce agentique désigne l'application des technologies agentiques au secteur du commerce en ligne permettant l'automatisation partielle ou complète du parcours d'achat.
+
+      L'Autorité de la concurrence est l'organisme qui a publié l'avis 24-A-05 le vingt-huit juin deux mille vingt-quatre et l'avis 26-A-05 le dix-sept juillet deux mille vingt-six.
+
+COURS DÉTAILLÉ.
+
+I. LE SECTEUR DE L'IA GÉNÉRATIVE ET SES FONDAMENTAUX.
+
+   A. Définitions et phases de modélisation (entraînement et inférence).
+
+      L'IA est définie par le Parlement européen comme tout outil utilisé par une machine afin de reproduire des comportements liés aux humains, tels que le raisonnement, la planification et la créativité. On parle d'IA générative pour désigner des modèles capables de créer de nouveaux contenus comme du texte, des images, du son ou des vidéos.
+
+      L'entraînement désigne le processus d'apprentissage initial d'un modèle de fondation, comme les grands modèles de langage ou LLM, pour déterminer ses paramètres appelés poids. Ce processus nécessite une grande puissance de calcul et un volume important de données, généralement publiques.
+
+      La phase de spécialisation, ou réglage fin, peut compléter l'entraînement pour adapter le modèle à une tâche particulière ou à des données spécialisées comme le domaine juridique ou de santé. Cette étape utilise généralement un ensemble plus petit de données propriétaires et peut faire appel à l'expertise humaine.
+
+      L'inférence correspond à l'utilisation du modèle une fois entraîné pour créer du contenu via une application ou une interface de programmation. Contrairement à de nombreux services numériques, le coût marginal de l'IA générative n'est pas négligeable à cause du coût de ce calcul.
+
+      L'inférence peut être complétée par l'apport de nouvelles données pour ancrer le modèle, ou grounding, dans l'actualité la plus récente.
+
+   B. Acteurs de la chaîne de valeur de l'amont à l'aval.
+
+      La chaîne de valeur s'étend de la conception et l'entraînement des modèles en amont jusqu'à leur usage par les utilisateurs finaux en aval. Les grands acteurs du numérique comme Alphabet et Microsoft sont intégrés verticalement et de manière conglomérale sur toute la chaîne.
+
+      À l'amont, les fournisseurs de composants informatiques comme Nvidia, AMD ou Intel développent des processeurs graphiques ou GPU indispensables. Les fournisseurs de services cloud, incluant les hyperscalers comme AWS, Google Cloud Platform et Microsoft Azure, fournissent les capacités de stockage et de calcul nécessaires.
+
+      Les développeurs de modèles, tels qu'Anthropic, HuggingFace, Mistral AI ou OpenAI, constituent un maillon central. Ces acteurs nouent souvent des partenariats avec des géants du numérique, comme OpenAI avec Microsoft ou Anthropic avec Amazon et Google.
+
+      À l'aval, de nombreux acteurs commercialisent des services fondés sur l'IA générative pour le grand public ou les entreprises. Certains intègrent directement l'IA dans leurs services existants, à l'image de la société Zoom.
+
+   C. Cadre réglementaire et priorités des autorités publiques.
+
+      En France, le Gouvernement a lancé en deux mille dix-huit une stratégie nationale pour l'IA afin de développer des capacités de recherche compétitives. En mars deux mille vingt-quatre, la Commission de l'IA a présenté vingt-cinq recommandations, préconisant notamment de faire de la France un pôle majeur de la puissance de calcul.
+
+      Au niveau européen, le règlement sur l'IA, ou AI Act, sera applicable pour l'essentiel à partir de deux mille vingt-six et impose des obligations de transparence aux fournisseurs de grands modèles. Le règlement sur les marchés numériques, le DMA, et le règlement sur les données, le Data Act, impactent également le secteur.
+
+      À l'échelle mondiale, des initiatives comme la déclaration commune de Bletchley au Royaume-Uni en novembre deux mille vingt-trois marquent une attention accrue sur la sécurité. Le sommet suivant, annoncé dans l'avis de deux mille vingt-quatre, s'est tenu en France les dix et onze février deux mille vingt-cinq.
+
+II. BARRIÈRES À L'ENTRÉE ET AVANTAGES DES GRANDS ACTEURS.
+
+   A. Besoins critiques en puissance de calcul, données et talents.
+
+      L'accès à une puissance de calcul suffisante est indispensable pour développer un modèle de fondation en déterminant plusieurs milliards de paramètres. Les processeurs graphiques de Nvidia ou les accélérateurs comme les TPU de Google sont essentiels pour l'entraînement et l'inférence.
+
+      Le secteur se caractérise par des difficultés d'approvisionnement depuis deux mille vingt-trois dues à une explosion de la demande. Le coût de ces composants est très élevé et nécessite des investissements massifs.
+
+      L'entraînement des grands modèles nécessite de grands volumes de données issues de sources publiques comme les archives Web de Common Crawl. Les acteurs craignent que les données publiquement accessibles ne suffisent plus à l'avenir face au poids des données propriétaires.
+
+      L'accès aux données soulève des incertitudes juridiques comme l'illustre la plainte du New York Times contre OpenAI et Microsoft. Le nettoyage et le traitement de ces données constituent un facteur de différenciation majeur.
+
+      Le développement de l'IA exige des compétences techniques très poussées en machine learning et une expérience empirique. Les grands acteurs attirent les talents grâce à des salaires attractifs et des perspectives de travail globales.
+
+   B. Rôle pivot du cloud et des supercalculateurs publics.
+
+      Le cloud est un passage obligé pour accéder à la puissance de calcul nécessaire à l'entraînement des modèles. Il permet d'éviter des investissements initiaux massifs dans l'infrastructure informatique.
+
+      Les hyperscalers comme Amazon Web Services, Google Cloud Platform et Microsoft Azure jouent un rôle important. D'autres fournisseurs comme 3DS Outscale, IBM ou OVHcloud sont également présents.
+
+      Les ressources de calcul peuvent être fournies par des supercalculateurs publics tels que le supercalculateur Jean Zay en France. L'initiative EuroHPC prévoit l'installation d'un nouveau supercalculateur en France en deux mille vingt-cinq.
+
+      L'accès aux supercalculateurs publics est gratuit pour la recherche en contrepartie d'une contribution à la science ouverte. Cela aide à réduire les barrières à l'entrée pour certains acteurs comme l'équipe de l'école CentraleSupélec avec le modèle CroissantLLM.
+
+   C. Avantages liés à l'intégration verticale et conglomérale.
+
+      Les grands acteurs du numérique comme Alphabet et Microsoft sont intégrés verticalement et de manière conglomérale sur toute la chaîne de valeur. Cela leur garantit un accès privilégié aux intrants nécessaires pour le développement des modèles.
+
+      Ces entreprises bénéficient d'un accès facilité à la puissance de calcul en négociant des accords avec des fournisseurs comme Nvidia. Elles développent aussi leurs propres accélérateurs comme les TPU de Google ou Trainium d'AWS.
+
+      L'accès à un large volume de données est un avantage majeur, comme l'illustre l'engagement de Google à payer soixante millions de dollars par an pour les données de Reddit. Les données issues de services comme YouTube constituent également une source majeure pour Alphabet.
+
+      L'intégration verticale permet de réaliser des économies d'échelle et de gamme pour amortir les coûts fixes de l'entraînement. Les produits d'IA générative peuvent servir à une grande variété d'applications une fois le modèle de fondation développé.
+
+      Les effets de réseaux de nature cumulative permettent d'affiner les modèles grâce aux données de retour des utilisateurs. Les entreprises intègrent déjà l'IA dans leurs écosystèmes, comme Microsoft avec Copilot pour sa suite Office trois cent soixante-cinq.
+
+III. RISQUES CONCURRENTIELS ET PRATIQUES ABUSIVES IDENTIFIÉES.
+
+   A. Risques sur les composants, le cloud et l'accès aux données.
+
+      Le secteur des composants informatiques présente des risques de fixations de prix, de restrictions d'approvisionnement ou de comportements discriminatoires. Une dépendance marquée envers le logiciel de programmation CUDA de Nvidia, seul environnement parfaitement compatible avec les GPU, est également exprimée.
+
+      Les grands fournisseurs de services cloud pourraient mettre en œuvre des pratiques de verrouillage financier et technique pour attirer les start-ups. L'Autorité a identifié des offres de crédits cloud particulièrement élevées ainsi que des pratiques de verrouillage technique déjà observées dans le secteur du cloud.
+
+      L'accès aux données constitue un enjeu majeur avec des risques de refus d'accès ou d'accès discriminatoire de la part d'acteurs disposant d'un index web. Des accords d'exclusivité sur les données de créateurs de contenu ou des rémunérations massives pour des tiers pourraient constituer des ententes ou des abus.
+
+      Les grandes entreprises utilisent des stratégies pour limiter l'accès des tiers aux données de leurs utilisateurs en invoquant la protection des données personnelles ou la sécurité. Par ailleurs, l'utilisation de contenus sans autorisation pour l'entraînement de modèles comme Gemini a été établie par l'Autorité.
+
+   B. Enjeux liés au marché du travail et aux prises de participation.
+
+      Le recrutement d'équipes entières par les géants du numérique, comme l'exemple de Microsoft avec les soixante-dix employés d'Inflection, peut être analysé comme une tentative d'exclusion de concurrents. Une vigilance particulière est recommandée concernant les accords de non-débauchage ou no-poach qui constituent des pratiques anticoncurrentielles.
+
+      Les prises de participation minoritaires et les partenariats entre grands acteurs et jeunes entreprises innovantes présentent des risques de renforcement de la puissance de marché. Ces accords peuvent affaiblir l'intensité concurrentielle ou entraîner des effets verticaux entre les entités.
+
+      Ces opérations peuvent être soumises à l'autorisation préalable du contrôle des concentrations si elles confèrent un contrôle de fait. Elles peuvent aussi être examinées ex post sous l'angle du droit des ententes ou de l'abus de position dominante.
+
+      L'Autorité constate un manque de transparence sur ces accords, ce qui complique la détermination de leur impact sur la concurrence. Des investigations sont d'ailleurs en cours concernant Alphabet, Amazon, Anthropic, Microsoft et OpenAI.
+
+   C. Risques de verrouillage et d'autopréférence des écosystèmes.
+
+      L'intégration verticale des géants du numérique leur permet de lier la vente de leurs produits ou services à leurs propres solutions d'IA. Cette pratique peut s'étendre à l'intégration d'outils d'IA générative dans des supports comme les smartphones.
+
+      Les acteurs verticalement intégrés peuvent pratiquer l'autopréférence, ce qui nuit à la capacité des développeurs de modèles non intégrés à les concurrencer. Ils pourraient également imposer des refus ou des limites d'accès aux puces ou aux données nécessaires pour entraîner des modèles concurrents.
+
+      Les accords d'exclusivité entre les fournisseurs de cloud et les développeurs de modèles pourraient viser à rendre ces derniers dépendants pour l'accès aux services et la distribution. Cela peut avoir un impact négatif sur l'innovation et la concurrence entre les fournisseurs.
+
+      Le processus de plateformisation des agents d'IA soulève des risques de désintermédiation en remplaçant certains acteurs économiques. Cela pourrait déstabiliser le modèle économique de sites dont la rémunération repose sur la publicité ou les abonnements.
+
+      La maîtrise des conditions de visibilité au sein des réponses des agents d'IA peut accorder un pouvoir accru sur l'allocation de la demande. Les critères de sélection, de classement ou de recommandation des services pourraient être non objectifs ou discriminatoires.
+
+IV. L'ÉMERGENCE DES AGENTS D'IA ET DE L'IA AGENTIQUE.
+
+   A. Évolution des assistants vers l'autonomie et le raisonnement.
+
+      Initialement conçus comme de simples agents conversationnels, les outils d'IA générative se sont progressivement transformés en agents d'IA. Ces derniers ne se limitent plus à des tâches isolées mais sont capables de raisonner, de planifier et d'orchestrer plusieurs tâches en coordonnant d'autres agents d'IA dans une relative autonomie.
+
+      Le terme d'IA agentique est employé pour caractériser ces nouvelles capacités de fonctionnement autonome. Selon la Commission européenne, les agents d'IA sont des applications logicielles conçues pour percevoir et interagir avec un environnement virtuel sans être directement contrôlés par un humain.
+
+      L'évolution technologique a permis l'introduction de modèles de raisonnement capables de consacrer plus de temps à un processus d'analyse avant de produire une réponse. Ces modèles sont particulièrement performants pour résoudre des problèmes complexes en science, en programmation ou en mathématiques.
+
+      L'intégration de capacités multimodales permet désormais aux utilisateurs de tenir des conversations basées sur du contenu audio ou des images. Des outils comme Deep Research dans Gemini, lancé par Google, permettent également d'explorer des sujets complexes en établissant un plan de recherche en plusieurs étapes.
+
+   B. Le concept de commerce agentique et de commerce conversationnel.
+
+      Le commerce agentique désigne l'application des technologies agentiques au secteur du commerce en ligne. Cette évolution permet l'automatisation partielle ou complète du parcours d'achat pour les utilisateurs.
+
+      Bien que ces services ne soient pas encore disponibles sur le marché français au moment de l'avis, le commerce conversationnel est déjà une réalité. Il se manifeste par la possibilité d'obtenir des recommandations de produits directement au sein des agents d'IA.
+
+      L'Autorité a mené une expérience spécifique pour illustrer le fonctionnement du commerce conversationnel et le référencement des sources. Cette analyse permet de comprendre comment les agents d'IA interagissent avec les services tiers.
+
+      À l'horizon deux mille trente, le trafic redirigé vers les sites internet marchands depuis les agents d'IA pourrait atteindre près de vingt-cinq pour cent. Ce chiffre contraste avec le niveau actuel qui est minime, représentant moins de cinq pour cent en France.
+
+   C. Modèles économiques et modes de monétisation.
+
+      Les principaux agents d'IA sont proposés aux utilisateurs individuels selon un modèle freemium. Ce système offre un service avec des fonctionnalités de base accessible gratuitement, puis propose plusieurs niveaux d'abonnements payants.
+
+      Les abonnements payants permettent d'accéder à des modèles plus puissants, d'augmenter les limites d'utilisation et de bénéficier de fonctionnalités supplémentaires. Des offres spécifiques existent également pour les clients professionnels avec des espaces de travail partagés.
+
+      L'accès aux agents d'IA via une interface de programmation pour les développeurs, appelée API, est facturé à l'usage. Dans ce cadre, les prix dépendent généralement du nombre de jetons, ou tokens, consommés lors des requêtes.
+
+      Le passage à l'échelle est marqué par des coûts d'inférence importants qui augmentent proportionnellement à l'usage de l'agent. Les tâches agentiques, nécessitant des traitements par étapes, augmentent significativement le coût total de la requête pour l'utilisateur.
+
+V. DÉFIS ET RISQUES LIÉS À LA PLATEFORMISATION DES AGENTS.
+
+   A. Risques de désintermédiation de l'économie numérique.
+
+      Le processus de plateformisation des agents d'IA soulève des risques concurrentiels susceptibles de remettre en cause la diversité de l'offre.
+
+      Une grande partie des requêtes des utilisateurs pourrait être satisfaite par la réponse unique fournie par l'agent d'IA.
+
+      Ce phénomène est de nature à déstabiliser le modèle économique de nombreux sites internet ou services numériques dont la rémunération repose sur la publicité ou les abonnements.
+
+      Le trafic directement redirigé vers les sites internet marchands depuis les agents d'IA est actuellement minime avec moins de cinq pour cent en France.
+
+      Toutefois ce canal d'accès aux consommateurs pourrait constituer un enjeu majeur à l'horizon deux mille trente avec près de vingt-cinq pour cent du trafic.
+
+   B. Enjeux de visibilité et de contrôle de l'allocation de la demande.
+
+      Les agents d'IA agissent comme des intermédiaires de plus en plus importants pour accéder aux services numériques.
+
+      Des risques de discrimination ou d'autopréférence peuvent émerger concernant l'accès aux services numériques et les conditions qui leur sont imposées.
+
+      Le jeu concurrentiel pourrait être perturbé par l'influence de la publicité ou de partenariats sur la réponse fournie aux utilisateurs.
+
+      La maîtrise des conditions de visibilité au sein des réponses des agents d'IA peut octroyer aux éditeurs un pouvoir accru sur l'allocation de la demande.
+
+      Ce risque concerne notamment la clarté et l'objectivité des critères de visibilité ainsi que le nombre limité de sources présentées.
+
+      Ces pratiques pourraient être accentuées lorsque les agents sont intégrés au sein de services existants proposés par des entreprises verticalement intégrées.
+
+   C. Automatisation des tâches et risques de fragmentation de l'internet.
+
+      La mise en œuvre de standards communs pour l'automatisation des tâches peut soulever des risques de centralisation de la gouvernance.
+
+      Le contrôle ou l'influence excessive par un acteur unique sur ces standards pourrait créer des freins à l'interopérabilité.
+
+      Une telle situation est susceptible de générer un risque de fragmentation de l'internet.
+
+      L'IA agentique peut conduire à des bouleversements rapides de l'économie numérique grâce aux capacités des entreprises déjà établies.
+
+      Le traitement de volumes de données massifs pour proposer des services personnalisés rend la migration vers un autre agent difficile et coûteuse.
+
+      Ces pratiques de collecte et de conservation d'historique sont susceptibles de créer un effet de verrouillage pour les utilisateurs.
+
+VI. RECOMMANDATIONS POUR UNE DYNAMIQUE CONCURRENTIELLE SAINE.
+
+   A. Mobilisation du cadre réglementaire et des autorités.
+
+      L'Autorité recommande une mise en œuvre pleine et effective du cadre réglementaire actuel. Elle préconise d'utiliser en priorité des instruments de droit souple comme des lignes directrices ou des mécanismes de concertation inspirés des procédures de spécification du DMA.
+
+      La Commission européenne devrait porter une attention particulière au développement des services de type Model as a Service. Elle est encouragée à évaluer la désignation de ces fournisseurs comme contrôleurs d'accès dans le cadre du règlement sur les marchés numériques.
+
+      L'action de la DGCCRF doit être renforcée pour surveiller l'utilisation des avoirs d'informatique en nuage. Cette vigilance s'inscrit notamment dans le cadre de la loi n° 2024-449 du vingt et un mai deux mille vingt-quatre visant à sécuriser et à réguler l'espace numérique.
+
+      Le futur Bureau européen de l'IA et l'autorité nationale française doivent veiller à ce que le règlement sur l'IA ne freine pas les opérateurs de taille modeste. Ils doivent également empêcher les plus grands acteurs de détourner le texte à leur avantage.
+
+      Les autorités de concurrence sont invitées à surveiller les plateformes de distribution des agents d'IA. La Commission pourrait envisager de désigner certaines places de marché comme des services de plateforme essentiels pour garantir un accès équitable.
+
+   B. Promotion de l'interopérabilité, de la portabilité et des standards ouverts.
+
+      Les acteurs du secteur sont invités à instaurer des conditions techniques et contractuelles favorisant l'interopérabilité. Cela passe par la mise à disposition d'une documentation complète, accessible et actualisée pour les éditeurs d'agents d'IA tiers.
+
+      Il est essentiel de garantir aux utilisateurs la possibilité de migrer d'un agent d'IA vers un autre. Cette transition doit se faire sans perte significative de fonctionnalités grâce à une portabilité effective des données entre les différents agents.
+
+      La mise en place de standards techniques ouverts est une priorité pour éviter le contrôle par un acteur unique. L'Autorité souligne que ces standards doivent être élaborés selon des modalités transparentes, ouvertes et collaboratives.
+
+      Le développement du commerce agentique doit s'appuyer sur des standards qui garantissent un haut niveau d'ouverture. L'adoption de solutions à code source ouvert est recommandée pour concilier cette ouverture avec les exigences de sécurité.
+
+   C. Transparence des partenariats et éducation des utilisateurs.
+
+      Une vigilance particulière doit être accordée aux prises de participation minoritaires des géants du numérique. L'Autorité appelle à une transparence accrue sur ces accords en s'appuyant sur l'article quatorze du DMA.
+
+      L'animation concurrentielle repose sur la capacité des utilisateurs à effectuer des choix éclairés. Cela nécessite de renforcer les actions de pédagogie auprès du public, et plus particulièrement auprès de la jeunesse.
+
+      Les régulateurs comme la DGCCRF doivent s'impliquer de manière proactive pour protéger les consommateurs. Ils doivent assurer l'application des cadres relatifs au droit de la consommation et au règlement sur les services numériques.
+
+      Les services publics compétents, tels que le PEReN, doivent mener des analyses techniques approfondies. L'utilisation d'expérimentations est préconisée pour évaluer l'impact réel de ces innovations technologiques sur les politiques publiques.
+
+      Une coordination renforcée entre l'ensemble des autorités publiques est nécessaire pour garantir une dynamique saine. Cette coopération permet de répondre efficacement aux enjeux de l'IA générative et des agents d'IA.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre l'entraînement, qui est la phase d'apprentissage initial d'un modèle de fondation, avec l'inférence qui correspond à l'utilisation du modèle pour créer du contenu.
+
+      L'IA générative se distingue de l'IA agentique car les agents sont capables de raisonner, de planifier et d'orchestrer plusieurs tâches de manière autonome.
+
+      Il est important de nuancer la notion d'open source car elle varie entre le simple partage des poids du modèle et une ouverture totale incluant le code et les données.
+
+      L'accès aux modèles via des API peut entraîner une dépendance plus forte envers les fournisseurs que l'utilisation de modèles open-weight.
+
+      La distinction entre l'amont de la chaîne de valeur, qui concerne la conception et l'entraînement, et l'aval, qui concerne le déploiement des agents, est essentielle pour comprendre les risques concurrentiels.
+
+EXEMPLES CITÉS.
+
+      Les investissements dans le secteur de l'IA générative ont été multipliés par six entre deux mille vingt-deux et deux mille vingt-trois pour atteindre plus de vingt milliards d'euros.
+
+      Google s'est engagé à payer soixante millions de dollars par an pour accéder aux données de Reddit.
+
+      Les acteurs OpenAI, Google et Anthropic représentaient à eux trois plus de quatre-vingt-quatre pour cent du secteur mondial des agents d'IA au mois de mai deux mille vingt-six.
+
+      Le trafic redirigé vers les sites marchands depuis les agents d'IA est actuellement inférieur à cinq pour cent en France mais pourrait atteindre vingt-cinq pour cent à l'horizon deux mille trente.
+
+      L'équipe de l'école CentraleSupélec a utilisé le supercalculateur français Jean Zay pour entraîner le modèle CroissantLLM.

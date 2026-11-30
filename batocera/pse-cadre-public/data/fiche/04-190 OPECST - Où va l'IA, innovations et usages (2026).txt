@@ -1,0 +1,295 @@
+SYNTHÈSE DES ENJEUX, INNOVATIONS ET PERSPECTIVES DE L'INTELLIGENCE ARTIFICIELLE.
+
+LEXIQUE COMPLET.
+
+      L'OPECST désigne l'Office parlementaire d'évaluation des choix scientifiques et technologiques.
+
+      Les LLM désignent les grands modèles de langage qui ont permis la révolution de l'intelligence artificielle générative.
+
+      Les Gafam désignent les grandes entreprises américaines regroupées sous cet acronyme, à savoir Google, Apple, Facebook, Amazon et Microsoft.
+
+      Le benchmark ARC-AGI désigne des tests de performance qui visent à mesurer la capacité des IA à résoudre des problèmes inédits sans entraînement préalable.
+
+      L'IA agentique désigne une intelligence artificielle capable de répondre à un problème en planifiant des stratégies et en interagissant avec des agents.
+
+      L'IA frugale désigne une alternative aux gros modèles qui consiste à construire des modèles plus petits et spécialisés pour réduire la consommation énergétique.
+
+      L'IA symbolique désigne une approche ancienne de l'intelligence artificielle qui repose sur la mise en œuvre de règles logiques.
+
+      L'IA connexionniste désigne une approche fondée sur des méthodes statistiques qui est à l'origine des LLM.
+
+      Le DSA désigne le Digital Services Act, un cadre réglementaire de l'Union européenne.
+
+      L'AI Act désigne le règlement européen sur l'intelligence artificielle.
+
+      Le dispositif France deux mille trente soutient les projets de recherche et développement dans des domaines stratégiques.
+
+      L'AI Factory France a été lancé en deux mille vingt-cinq dans le cadre du programme européen EuroHPC pour assurer la cohérence du secteur.
+
+COURS DÉTAILLÉ.
+
+I. FONDEMENTS TECHNOLOGIQUES ET ÉVOLUTIONS RÉCENTES.
+
+   A. L'architecture Transformer et l'essor des LLM.
+
+      Depuis deux mille dix-sept, la révolution technologique de l'architecture Transformer a permis l'application des LLM et a fait sortir l'IA du cadre restreint de la recherche informatique ou de la science-fiction.
+
+      Cette innovation a ouvert l'utilisation de l'intelligence artificielle au grand public via des agents conversationnels ou des chatbots.
+
+      Le délai entre la mise au point d'une innovation et sa généralisation est remarquablement court, faisant de l'IA un exemple de diffusion quasiment en temps réel.
+
+      Les performances des outils fondés sur l'intelligence artificielle ont augmenté exponentiellement depuis deux mille vingt-quatre, comme le démontrent les résultats des benchmarks ARC-AGI.
+
+      Ces progrès reposent sur l'accroissement de la quantité de données d'entraînement et sur la mise au point de nouvelles méthodes de fonctionnement.
+
+      La taille des modèles se mesure en nombre de paramètres ou poids, et les modèles actuels comprennent souvent plusieurs centaines de milliards de paramètres.
+
+   B. Les modèles de raisonnement et les chaînes de pensée.
+
+      Les modèles de raisonnement ont fait leur apparition en deux mille vingt-quatre avec le modèle o1 créé par OpenAI, puis avec Gemini créé par Google.
+
+      Ces modèles utilisent les chaînes de pensée, ou Chains of Thought, pour déployer une réponse cachée à l'utilisateur via une suite de réflexions écrites.
+
+      Le terme de raisonnement ne décrit pas un processus mathématique logique mais correspond à des étapes intermédiaires vers l'obtention de la réponse.
+
+      L'utilisation de ces pensées latentes améliore significativement la capacité des modèles à se corriger et à fournir une réponse valide.
+
+      Les tests ARC-AGI ont montré que les scores se sont améliorés de plusieurs ordres de grandeur avec l'arrivée de o1 et de son successeur o3.
+
+   C. L'émergence de l'IA agentique et de la multimodalité.
+
+      L'IA agentique est capable de répondre à un problème en planifiant des stratégies et en interagissant avec des agents pour réaliser des tâches complexes.
+
+      Cette technologie rend l'IA semi-autonome en lui permettant de décomposer un objectif en tâches plus simples et de trouver les outils pour les résoudre.
+
+      Au-delà du texte, la génération de sons, de musiques et de vidéos marque le développement de modèles multimodaux.
+
+      Ces progrès spectaculaires dans d'autres modalités d'interaction pourraient bientôt révolutionner le secteur de la robotique.
+
+II. DYNAMIQUES ÉCONOMIQUES ET ENJEUX DE PUISSANCE.
+
+   A. La domination des Gafam et la nature oligopolistique du secteur.
+
+      Le secteur de l'intelligence artificielle, et plus particulièrement celui des LLM, présente une nature oligopolistique marquée par la domination des Gafam qui regroupent Google, Apple, Facebook, Amazon et Microsoft.
+
+      Ces géants américains se sont positionnés sur cette technologie en procédant généralement par l'acquisition ou la participation au capital de start-up spécialisées.
+
+      À titre d'exemple, Microsoft détient vingt-sept pour cent des parts d'OpenAI, le créateur de ChatGPT, dont la valorisation avoisine les cinq cents milliards de dollars.
+
+      Cette concentration des solutions techniques chez un petit nombre d'acteurs mondiaux engendre une forte dépendance des usagers et limite les possibilités de personnalisation des outils.
+
+   B. La course au gigantisme et aux capacités de calcul.
+
+      Les investissements financiers massifs se matérialisent par l'achat de capacités de calcul et de traitement de données toujours plus importantes pour entraîner des modèles de plus en plus vastes.
+
+      La taille d'un modèle se mesure par son nombre de paramètres ou poids, et la course à la performance s'appuie sur une hausse constante de ce nombre qui atteint souvent plusieurs centaines de milliards.
+
+      Nvidia illustre l'importance de cette infrastructure en fournissant les processeurs graphiques nécessaires aux centres de données, devenant la première entreprise à atteindre une valorisation de cinq mille milliards de dollars.
+
+      Dans ce paradigme, il existe une corrélation apparente entre la taille du modèle, l'ampleur des investissements financiers et les résultats obtenus lors des évaluations.
+
+   C. La position de la France et de l'Europe face à la Chine et aux États-Unis.
+
+      Face aux montants colossaux mobilisés par les acteurs américains, peu de pays peuvent suivre la course au gigantisme, la Chine étant la seule à se positionner comme un concurrent sérieux.
+
+      La France dispose néanmoins d'un écosystème dynamique et performant, ce qui rend réelle la possibilité de développer des modèles d'IA européens durablement compétitifs.
+
+      Le développement d'une IA frugale constitue un levier stratégique pour la souveraineté numérique, car elle permet aux pays n'ayant pas les moyens des États-Unis de s'insérer dans le secteur.
+
+      La France et l'Europe cherchent à défendre un numérique soutenable en misant sur la transparence de l'impact climatique et la spécialisation des modèles pour réduire la consommation énergétique.
+
+III. L'ALTERNATIVE DE L'IA FRUGALE ET LES DÉFIS ENVIRONNEMENTAUX.
+
+   A. Définition et avantages de la frugalité technologique.
+
+      La frugalité consiste à travailler plus finement sur la technologie pour construire des modèles plus petits sans perte de performance, souvent en privilégiant la spécialisation au détriment du caractère généraliste.
+
+      Bien que ces modèles comptent toujours des milliards de paramètres, ils demandent moins de données et une puissance de calcul significativement moindre que les grands modèles d'OpenAI ou de Google.
+
+      Cette approche constitue un excellent stimulant pour les scientifiques et les ingénieurs qui doivent trouver des solutions alternatives plus subtiles pour arriver aux mêmes résultats que la course au gigantisme.
+
+      La frugalité est également une nécessité pratique pour l'IA embarquée, comme pour les drones ou les smartphones, où la mémoire et les processeurs sont contraints par les capacités matérielles du vecteur.
+
+      Dans ces cas d'usage spécifiques, un modèle plus léger peut atteindre les performances des modèles généralistes tout en respectant les limites de son support matériel.
+
+   B. L'impact énergétique et la nécessité de la transparence climatique.
+
+      Le secteur du numérique est intensif en énergie et les investissements massifs nécessaires pour les centres de données influencent directement les politiques énergétiques et les trajectoires climatiques.
+
+      Les grandes entreprises de l'IA, notamment aux États-Unis, semblent indifférentes à leur empreinte climatique et poursuivent l'inflation de leurs modèles.
+
+      Il est nécessaire d'évaluer les conséquences environnementales du numérique sur les émissions de gaz à effet de serre et de faire connaître ces informations aux usagers.
+
+      L'estimation précise du bilan environnemental est complexe car les chaînes de valeur sont mondiales et les processus de conception des modèles américains restent peu accessibles.
+
+      Des travaux de quantification des impacts sont menés en France avec la participation de l'INRIA, l'Inrae et l'Ademe.
+
+   C. L'IA comme levier de souveraineté et de développement durable.
+
+      Le développement d'une IA frugale permet aux pays n'ayant pas les moyens financiers colossaux des États-Unis de se positionner dans ce secteur.
+
+      La France dispose d'un écosystème dynamique et performant qui permet de développer des modèles européens durablement compétitifs.
+
+      La frugalité est un argument de souveraineté numérique car elle s'accompagne d'une volonté de transparence sur l'impact climatique des outils produits.
+
+      L'IA peut aussi contribuer à la lutte contre le réchauffement climatique en optimisant la production ou la consommation d'énergie grâce à la collecte de données.
+
+      Il faut toutefois s'assurer que les gains induits par ces applications compensent effectivement leur propre coût énergétique.
+
+IV. RECHERCHES DE RUPTURE ET HYBRIDATION DES APPROCHES.
+
+   A. Les modèles de monde pour la compréhension de l'environnement.
+
+      Les modèles de monde constituent une piste de recherche visant à s'affranchir des limites actuelles des algorithmes d'IA. Ils sont développés en France sous l'impulsion de Yann Le Cun, qui en est un promoteur ambitieux.
+
+      Ces modèles visent à permettre aux systèmes de comprendre leur environnement en se construisant une vision du monde. Cela leur permettrait de saisir les événements qui se produisent autour d'eux grâce à des connaissances physiques effectives.
+
+      Cette technologie est étroitement liée au secteur de la robotique, dont l'avenir semble très prometteur. L'intégration de ces modèles pourrait révolutionner ce domaine en offrant une compréhension plus profonde du monde réel.
+
+   B. La réconciliation entre IA symbolique et connexionniste.
+
+      L'histoire de l'IA a longtemps opposé l'IA symbolique, basée sur des règles logiques, à l'IA connexionniste, fondée sur des méthodes statistiques. L'IA connexionniste est celle qui est à l'origine des LLM et des progrès massifs depuis deux mille dix-sept.
+
+      La recherche actuelle tente d'hybrider ces deux approches pour profiter du meilleur des deux mondes. Bien que les échecs passés incitent à la prudence, cet axe de recherche est sérieusement étudié en France.
+
+      L'hybridation pourrait permettre de combiner la puissance de traitement des modèles statistiques avec la rigueur de la logique. Cela représente un défi scientifique majeur pour les chercheurs et les ingénieurs.
+
+   C. Vers une IA de confiance et vérifiable.
+
+      L'approche conceptuelle de l'hybridation entre logique et stochastique pourrait remettre du contrôle humain sur une intelligence artificielle dont le fonctionnement est mal compris. Réussir ce défi permettrait d'aboutir à une IA de confiance.
+
+      Une telle technologie serait suffisamment vérifiable pour être utilisée avec le même niveau de validité que les algorithmes symboliques actuels. Cela garantirait une plus grande fiabilité des résultats produits.
+
+      On peut imaginer un outil utilisant un LLM pour traduire un problème en langage naturel vers un langage formel. Le système utiliserait ensuite des règles logiques et des modèles physiques pour apporter une réponse précise.
+
+      Un exemple concret d'application hybride serait l'écriture de code informatique. Des algorithmes pourraient démontrer l'absence d'erreurs dans le code généré par un LLM ou lui demander de le corriger.
+
+V. DIFFUSION ET INTÉGRATION DE L'IA DANS LE MONDE PROFESSIONNEL.
+
+   A. État des lieux de l'adoption par les entreprises et les PME.
+
+      La situation de l'adoption de l'IA au sein des entreprises est actuellement contrastée.
+
+      Selon le baromètre France Num réalisé en deux mille vingt-cinq par la DGE, vingt-six pour cent des TPE-PME utilisent l'IA.
+
+      Ce chiffre représente une augmentation de treize points par rapport à l'année précédente, bien que l'usage reste minoritaire.
+
+      La taille de la structure est un facteur déterminant puisque les grandes entreprises sont plus avancées dans l'adoption de ces outils.
+
+      Les grandes entreprises conservent un avantage car elles disposent d'équipes capables de se réorienter facilement vers ces nouvelles technologies.
+
+   B. Gains de productivité et transformation des tâches intellectuelles.
+
+      Les entreprises adoptent l'IA principalement pour optimiser les coûts par l'automatisation ou pour créer de nouveaux produits.
+
+      Cette révolution est unique car, pour la première fois, ce sont les tâches intellectuelles qui deviennent automatisables.
+
+      À titre d'exemple, l'assistance juridique via la rédaction de clauses contractuelles peut générer un gain de productivité allant jusqu'à vingt pour cent.
+
+      L'IA transforme également les processus industriels par l'inspection des infrastructures ou la fiabilisation des chaînes de production.
+
+      Dans le domaine de la recherche, elle permet la découverte de nouveaux matériaux ou le développement de médicaments.
+
+      Les économistes Philippe Aghion et Simon Bunel estiment que l'IA pourrait apporter zéro virgule sept point de croissance chaque année pendant dix ans.
+
+   C. Freins à l'adoption : manque d'acculturation et résistance des équipes.
+
+      Le manque d'information et d'accompagnement freine l'intégration de l'IA, particulièrement au sein des PME et ETI.
+
+      Une étude réalisée en décembre deux mille vingt-cinq par Ipsos montre que seuls vingt et un pour cent des salariés ont suivi une formation à l'IA.
+
+      La crainte du remplacement par un algorithme provoque souvent un rejet de la technologie par les personnels.
+
+      Les chercheurs du MIT estiment que quatre-vingt-dix pour cent des projets d'IA échouent, probablement à cause d'une méthode d'intégration mal conçue.
+
+      L'utilisation non contrôlée d'outils grand public par les salariés, appelée shadow AI, crée des risques juridiques et des fuites de données.
+
+VI. RISQUES SOCIÉTAUX ET CADRE RÉGLEMENTAIRE.
+
+   A. Dangers de la désinformation et des cyberattaques.
+
+      L'adoption rapide de l'IA par la société augmente les risques liés aux contenus générés artificiellement qui inondent internet.
+
+      Cette prolifération de contenus favorise la mésinformation ainsi que la diffusion de fake news et de la désinformation.
+
+      Les LLM facilitent également les cyberattaques en augmentant leur portée tant sur le plan qualitatif que quantitatif.
+
+      Face à ces menaces, le développement d'une forme de littératie en IA fait consensus pour protéger les utilisateurs.
+
+   B. Le risque du shadow AI et de la dépendance technologique.
+
+      L'usage caché de l'IA ou shadow AI désigne l'adoption non contrôlée d'outils grand public par les salariés pour des tâches professionnelles.
+
+      Cette pratique expose les entreprises à des risques juridiques importants et à des fuites de données, particulièrement dans les secteurs de l'informatique et de la santé.
+
+      L'intégration de l'IA crée une forte dépendance envers un nombre restreint d'acteurs étrangers, ce qui pose des problèmes de sécurité et de souveraineté.
+
+      La domination des Gafam limite les choix des entreprises et les rend vulnérables, comme l'illustre la disparition du logiciel Sora créé par OpenAI.
+
+   C. Rôle de la réglementation européenne et responsabilité morale.
+
+      L'Union européenne dispose d'un cadre réglementaire avancé reposant sur le Digital Services Act (DSA) et le règlement européen sur l'intelligence artificielle (AI Act).
+
+      L'application rigoureuse de ces règles et la sanction des entreprises non conformes sont nécessaires pour protéger la société.
+
+      Les entreprises d'IA portent une responsabilité morale quant aux dangers que leurs outils font peser sur la société.
+
+      Les institutions ont également une responsabilité morale envers la population pour garantir un environnement numérique sûr.
+
+VII. RECOMMANDATIONS STRATÉGIQUES DE L'OFFICE.
+
+   A. Soutien à la recherche et à l'écosystème souverain.
+
+      L'Office préconise de renforcer le soutien à l'écosystème de recherche public-privé en IA en garantissant la disponibilité des données et des capacités de calcul.
+
+      Il est nécessaire de favoriser la diversité des recherches fondamentales pour susciter des innovations de rupture et garantir l'émergence d'une IA de confiance.
+
+      La mise en relation directe entre les entreprises utilisatrices et les start-up innovantes doit être encouragée pour faciliter le passage vers des applications concrètes.
+
+      Le développement d'une production souveraine est essentiel pour assurer la diffusion de l'IA au sein de l'économie et réduire la dépendance aux acteurs étrangers.
+
+      L'objectif est de soutenir la filière par des mécanismes comme France deux mille trente ou l'AI Factory France lancé en deux mille vingt-cinq dans le cadre du programme européen EuroHPC.
+
+   B. Accompagnement de la formation et de la diffusion.
+
+      L'accompagnement de la diffusion de l'IA dans les entreprises et la société doit passer par une professionnalisation de la formation initiale et continue.
+
+      Les entreprises doivent être mobilisées pour lutter contre l'usage caché de l'IA, aussi appelé shadow AI, qui expose les salariés à des risques juridiques.
+
+      Il convient d'encourager l'adoption volontaire et organisée d'outils de confiance pour éviter que les employés n'utilisent des solutions grand public non contrôlées.
+
+      La formation est un enjeu majeur puisque selon une étude d'Ipsos de décembre deux mille vingt-cinq, seuls vingt et un pour cent des salariés ont suivi une formation à ce sujet.
+
+   C. Encouragement de la frugalité et du respect réglementaire.
+
+      Le développement d'IA frugales et efficaces doit être encouragé dans le cadre des efforts visant à mettre au point une IA souveraine.
+
+      Les études sur l'impact climatique de l'IA et du numérique doivent être approfondies pour favoriser les usages bénéfiques à la transition énergétique.
+
+      Il est impératif d'assurer un strict respect de la réglementation française et européenne, notamment le DSA et l'AI Act, pour protéger les citoyens.
+
+      L'application rigoureuse des règles et la sanction des entreprises non conformes sont nécessaires pour faire face aux nouvelles menaces amplifiées par l'IA.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre le terme raisonnement avec une logique mathématique rigoureuse. Il s'agit en réalité d'une suite de réflexions écrites par un LLM pour aboutir à une réponse.
+
+      La frugalité ne doit pas être vue comme une voie par défaut mais comme une alternative aux modèles géants. Ces modèles plus petits restent gourmands en données et en puissance de calcul.
+
+      L'IA connexionniste et l'IA symbolique sont deux approches historiquement opposées. La recherche actuelle tente de les hybrider pour créer une IA de confiance plus vérifiable.
+
+      Le concept de shadow AI désigne l'utilisation non contrôlée d'outils grand public par les salariés. Cela crée des risques juridiques et des fuites de données pour les entreprises.
+
+      La souveraineté numérique ne se limite pas à l'accès à des logiciels en source ouverte. Elle concerne toute la chaîne de valeur, des semi-conducteurs aux données d'entraînement.
+
+EXEMPLES CITÉS.
+
+      Microsoft détient vingt-sept pour cent des parts d'OpenAI, une entreprise valorisée à environ cinq cents milliards de dollars. Nvidia a été la première entreprise à atteindre une valorisation de cinq mille milliards de dollars.
+
+      Le baromètre France Num de deux mille vingt-cinq estime que vingt-six pour cent des TPE-PME utilisent l'IA. Cela représente une augmentation de treize points par rapport à l'année précédente.
+
+      Les modèles de raisonnement comme o1 d'OpenAI ou Gemini de Google utilisent les chaînes de pensée. Ces méthodes ont permis d'améliorer les scores sur le benchmark ARC-AGI de plusieurs ordres de grandeur.
+
+      L'assistance juridique par l'IA peut générer des gains de productivité allant jusqu'à vingt pour cent. Dans le domaine économique, certains experts estiment la croissance annuelle à zéro virgule sept point pendant dix ans.
+
+      Seulement vingt et un pour cent des salariés ont suivi une formation sur l'IA selon une étude d'Ipsos de décembre deux mille vingt-cinq. Le cadre réglementaire européen repose sur le DSA et l'AI Act.

@@ -190,5 +190,115 @@
    "taille": 1905597,
    "url": "https://www.ccomptes.fr/sites/default/files/2026-10/20261022-Outils-bureautiques-et-collaboratifs-des-minist%C3%A8res_0.pdf"
   }
+ ],
+ "04-160 Commission de l'IA - IA, notre ambition pour la France (2024)": [
+  {
+   "fichier": "source/commission-ia-2024.pdf",
+   "titre": "Commission de l'IA - IA, notre ambition pour la France (2024)",
+   "pages": 130,
+   "taille": 5355418
+  }
+ ],
+ "04-170 Cour des comptes - La stratégie nationale pour l'intelligence artificielle (2025)": [
+  {
+   "fichier": "source/ccomptes-strategie-ia.pdf",
+   "titre": "Cour des comptes - La stratégie nationale pour l'intelligence artificielle (2025)",
+   "pages": 102,
+   "taille": 2252579
+  }
+ ],
+ "04-180 IGF, IGAS et IGA - Le déploiement de l'IA dans les administrations publiques (2026)": [
+  {
+   "fichier": "source/igf-igas-iga-synthese.pdf",
+   "titre": "IGF, IGAS et IGA - Le déploiement de l'IA dans les administrations publiques (2026)",
+   "pages": 6,
+   "taille": 1103450
+  }
+ ],
+ "04-190 OPECST - Où va l'IA, innovations et usages (2026)": [
+  {
+   "fichier": "source/senat-r25-591-syn.pdf",
+   "titre": "OPECST - Où va l'IA, innovations et usages (2026)",
+   "pages": 6,
+   "taille": 349861
+  }
+ ],
+ "04-200 Sénat - L'entreprise 5.0, impact de l'IA sur les entreprises (2026)": [
+  {
+   "fichier": "source/senat-r25-572.pdf",
+   "titre": "Sénat - L'entreprise 5.0, impact de l'IA sur les entreprises (2026)",
+   "pages": 217,
+   "taille": 2891255
+  }
+ ],
+ "04-210 Sénat - L'empreinte environnementale de l'intelligence artificielle (2026)": [
+  {
+   "fichier": "source/senat-r25-949.pdf",
+   "titre": "Sénat - L'empreinte environnementale de l'intelligence artificielle (2026)",
+   "pages": 160,
+   "taille": 2376186
+  }
+ ],
+ "04-220 Assemblée nationale - L'IA, l'éducation et la culture (2026)": [
+  {
+   "fichier": "source/an-2993.pdf",
+   "titre": "Assemblée nationale - L'IA, l'éducation et la culture (2026)",
+   "pages": 191,
+   "taille": 3052067
+  }
+ ],
+ "04-230 Assemblée nationale - Groupe de travail sur l'IA, usages des députés et des collaborateurs (2026)": [
+  {
+   "fichier": "source/gtia-bonnet-masseglia.pdf",
+   "titre": "Assemblée nationale - Groupe de travail sur l'IA, usages des députés et des collaborateurs (2026)",
+   "pages": 59,
+   "taille": 2653446
+  }
+ ],
+ "04-240 Conseil d'État - Charte d'utilisation de l'IA dans la juridiction administrative (2025)": [
+  {
+   "fichier": "source/ce-charte-ia-2025.pdf",
+   "titre": "Conseil d'État - Charte d'utilisation de l'IA dans la juridiction administrative (2025)",
+   "pages": 13,
+   "taille": 768216
+  }
+ ],
+ "04-250 Défenseur des droits - Algorithmes, systèmes d'IA et services publics (2024)": [
+  {
+   "fichier": "source/vp-296845.pdf",
+   "titre": "Défenseur des droits - Algorithmes, systèmes d'IA et services publics (2024)",
+   "pages": 49,
+   "taille": 1260394
+  }
+ ],
+ "04-260 Cour des comptes - La CNIL, une montée en puissance inachevée (2026)": [
+  {
+   "fichier": "source/vp-303555.pdf",
+   "titre": "Cour des comptes - La CNIL, une montée en puissance inachevée (2026)",
+   "pages": 107,
+   "taille": 2521364
+  }
+ ],
+ "04-270 Autorité de la concurrence - IA générative et agents d'IA (2024-2026)": [
+  {
+   "fichier": "source/adlc-24a05.pdf",
+   "titre": "Autorité de la concurrence - Avis 24-A-05, IA générative (juin 2024)",
+   "pages": 104,
+   "taille": 2061430
+  },
+  {
+   "fichier": "source/adlc-26a05.pdf",
+   "titre": "Autorité de la concurrence - Avis 26-A-05, agents d'IA (juillet 2026)",
+   "pages": 104,
+   "taille": 1741855
+  }
+ ],
+ "04-280 CESE - Une intelligence artificielle au service de l'intérêt général (2025)": [
+  {
+   "fichier": "source/cese-fi02-ia.pdf",
+   "titre": "CESE - Une intelligence artificielle au service de l'intérêt général (2025)",
+   "pages": 2,
+   "taille": 80741
+  }
  ]
 }
