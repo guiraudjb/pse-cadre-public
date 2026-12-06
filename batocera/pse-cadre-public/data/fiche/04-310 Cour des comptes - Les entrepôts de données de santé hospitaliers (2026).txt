@@ -1,0 +1,249 @@
+ANALYSE DU RAPPORT DE LA COUR DES COMPTES SUR LES ENTREPÔTS DE DONNÉES DE SANTÉ HOSPITALIERS.
+
+LEXIQUE COMPLET.
+
+      L'EDSH désigne un dispositif de collecte à grande échelle des informations produites par les systèmes d'information hospitaliers pour permettre leur exploitation.
+
+      Le SNDS désigne le système national des données de santé qui est géré historiquement par la caisse nationale de l'assurance maladie.
+
+      L'EEDS désigne l'espace européen des données de santé dont le règlement a été adopté en mars deux mille vingt-cinq.
+
+      La CNIL désigne la commission nationale de l'informatique et des libertés qui encadre le développement des EDSH par un régime d'autorisation spécifique.
+
+      La PDS désigne la plateforme des données de santé qui devait centraliser un socle commun à tous les porteurs d'EDS.
+
+      Le GCS désigne un groupement de coopération sanitaire qui permet de mettre en réseau plusieurs établissements de santé.
+
+      L'ONDAM désigne l'objectif national des dépenses de l'assurance maladie qui a permis de financer trente-cinq M euros de projets dans le cadre de France deux mille trente.
+
+      Le SIH désigne le système d'information hospitalier dont le manque d'interopérabilité est un obstacle à la constitution des EDSH.
+
+      L'ANS désigne l'agence du numérique en santé qui doit poursuivre les efforts de standardisation engagés pour le dossier patient.
+
+      La qualification SecNumCloud désigne une exigence de sécurité renforcée pour certains types de données sensibles lors du recours à l'hébergement en nuage.
+
+COURS DÉTAILLÉ.
+
+I. CONTEXTE ET CADRE INSTITUTIONNEL DE L'ENQUÊTE.
+
+   A. Définition et enjeux des entrepôts de données de santé hospitaliers (EDSH).
+
+      Les EDSH sont des dispositifs de collecte à grande échelle des informations produites par les systèmes d'information hospitaliers (SIH). Ils visent à regrouper sur une longue durée des données de santé variées comme les données administratives, de soins, les comptes-rendus médicaux ou l'imagerie.
+
+      Ces infrastructures permettent l'usage secondaire des données de santé pour la recherche, l'étude et le pilotage de l'activité hospitalière. Elles se distinguent des registres ou des cohortes car elles ne sont pas rattachées à une finalité de recherche unique lors de leur constitution.
+
+      Les données de santé constituent un patrimoine précieux pour la recherche médicale et l'amélioration des soins. Elles offrent également un potentiel de croissance économique qui n'est pas toujours documenté.
+
+      Le déploiement des EDSH est devenu un enjeu majeur avec la multiplication des projets depuis la crise sanitaire. Toutefois, leur constitution nécessite des opérations techniques et organisationnelles génératrices de coûts pour les établissements de santé.
+
+   B. Cadre juridique et rôle de la CNIL.
+
+      Le cadre juridique des EDSH s'inscrit désormais dans celui de l'espace européen des données de santé (EEDS), régi par un règlement adopté en mars deux mille vingt-cinq. Ce cadre vise à harmoniser le partage et la réutilisation des données au sein de l'Union européenne.
+
+      La CNIL appréhende les EDSH comme des traitements de données sensibles soumis à un régime d'encadrement spécifique. Elle a publié un référentiel dédié le sept octobre deux mille vingt et un pour encadrer le développement de ces entrepôts.
+
+      Le dispositif de la CNIL impose un formalisme juridique a priori mais repose ensuite largement sur la responsabilisation des gestionnaires. L'encadrement actuel est évolutif et peut parfois être difficile à saisir pour les acteurs.
+
+      L'EEDS prévoit également des mécanismes de gouvernance et d'accès, notamment pour les usages secondaires dans des environnements sécurisés. Des amendes administratives pouvant atteindre dix M euros ou deux pour cent du chiffre d'affaires annuel mondial sont prévues en cas de violation.
+
+   C. Méthodologie de l'enquête et entités contrôlées.
+
+      Cette enquête est issue d'une formation inter-juridictions (FIJ) commune à la sixième chambre de la Cour des comptes et à trois chambres régionales des comptes. Elle a été menée sur le fondement des articles L. cent onze-3 et L. cent quarante et un-13 du code des juridictions financières.
+
+      L'instruction s'est déroulée entre janvier et juin deux mille vingt-six et s'est appuyée sur plus d'une trentaine d'entretiens et des questionnaires. Les autorités sollicitées incluent la DGOS, la DNS, l'ANS, la CNIL et l'INSERM, entre autres.
+
+      Le contrôle a porté spécifiquement sur trois entités au périmètre de leurs EDSH. Il s'agit de l'Assistance publique – Hôpitaux de Paris (AP-HP), du groupement de coopération sanitaire des Hôpitaux Universitaires du Grand Ouest (GCS HUGO) et du groupement de coopération sanitaire de Nouvelle-Aquitaine (GCS NOVA).
+
+      Le rapport d'observations définitives a été délibéré par la Cour des comptes le deux octobre deux mille vingt-six. Il respecte les principes d'indépendance, de contradiction et de collégialité qui gouvernent l'activité des juridictions financières.
+
+II. UN DÉPLOIEMENT MARQUÉ PAR UN MANQUE DE COHÉRENCE STRATÉGIQUE.
+
+   A. Accompagnement financier via le plan France deux mille trente.
+
+      L'État a principalement soutenu la constitution des EDSH par un accompagnement financier via des appels à projets dans le cadre du plan France deux mille trente. L'enveloppe pluriannuelle pour cet accompagnement a été portée de cinquante M euros à soixante-quinze M euros en mars deux mille vingt-trois, en mobilisant quarante M euros de la mission budgétaire étatique Investir pour la France de deux mille trente et trente-cinq M euros de l'ONDAM.
+
+      Le financement combiné des projets couvre généralement cinquante pour cent du coût, obligeant les porteurs d'EDSH à assumer l'autre moitié sur leurs fonds propres. Pour les trois entités contrôlées par la Cour, le financement combiné atteint vingt-deux virgule un M euros, avec dix virgule sept M euros pour le projet ACCES de l'AP-HP, six virgule sept M euros pour le projet ODH deux virgule zéro du GCS HUGO et quatre virgule sept M euros pour le projet EDSNOVA. En réalité, l'autofinancement aurait couvert deux tiers du budget des EDSH en deux mille vingt-quatre selon la conférence des directeurs généraux de CHU.
+
+      L'appel à projets a permis de financer seize lauréats regroupant cinquante-quatre partenaires, dont une grande majorité d'établissements publics. Le secteur privé ne capte qu'un cinquième des financements combinés totaux, avec seulement six virgule zéro M euros pour l'entrepôt ONCODS d'UNICANCER, trois virgule neuf M euros pour le projet EDGAR deux mille trente de l'Hôpital Foch et trois virgule neuf M euros pour l'entrepôt du groupe ELSAN.
+
+      Le montant médian de la subvention France deux mille trente s'élève à zéro virgule cinq M euros, ce qui révèle un saupoudrage des crédits. Au trente et un août deux mille vingt-six, seuls six projets sur les seize lauréats présentent un état d'avancement supérieur à cinquante pour cent et aucun projet n'est encore achevé.
+
+   B. Absence de stratégie nationale et de pilotage coordonné.
+
+      L'État s'est contenté d'un soutien financier sans définir de stratégie ni mettre en place de pilotage national adapté. Les projets d'EDSH se sont multipliés depuis la crise sanitaire sans véritable cohérence territoriale, se constituant souvent autour des CHU sur une base régionale.
+
+      La deuxième feuille de route du numérique en santé pour deux mille vingt-trois à deux mille vingt-sept a fixé un objectif quantitatif de financer cinquante entrepôts de données hospitaliers fédérés ou connectés avant deux mille vingt-sept. Toutefois, cet indicateur ne fixait aucune cible en termes de pertinence, de performance ou d'adéquation avec la mise en œuvre du règlement européen sur l'EEDS.
+
+      Le pilotage national est resté éclaté entre plusieurs acteurs, sans doctrine établie au niveau national sur les choix techniques ou les plateformes mutualisées. Bien que l'objectif soit considéré comme réalisé selon l'état d'avancement de décembre deux mille vingt-cinq, la Cour souligne l'absence d'évaluation globale sur le fonctionnement effectif des EDSH financés.
+
+      La plateforme de données de santé, la PDS, n'est pas parvenue à fédérer les acteurs de l'écosystème et ne propose que quelques bases de données. Son catalogue de métadonnées demeure incomplet, ce qui est très en deçà des ambitions initiales de servir de guichet unique pour la recherche.
+
+   C. Problématiques d'interopérabilité des systèmes d'information hospitaliers.
+
+      La constitution d'un réseau d'EDSH est complexifiée par le manque d'interopérabilité des systèmes d'information hospitaliers, particulièrement dans les hôpitaux publics. Les EDSH doivent se construire sur la base d'infrastructures informatiques hétérogènes, ce qui retarde les projets et augmente les coûts.
+
+      La mutualisation des moyens humains et matériels est un facteur clé de réussite, mais l'hétérogénéité des SIH entrave les opérations de convergence des données. L'État et l'ANS doivent poursuivre les efforts de standardisation engagés pour le dossier patient dans le cadre du Ségur du numérique.
+
+      Les groupements de coopération sanitaire ont permis de créer des plateformes locales de mise en réseau pour la recherche multicentrique, mais les EDSH restent souvent propres à chaque établissement. Cela limite la portée de la mutualisation qui se cantonne à des infrastructures de mise en réseau plutôt qu'à une infrastructure commune unique.
+
+III. GESTION DES RISQUES TECHNIQUES ET JURIDIQUES.
+
+   A. Enjeux de l'hébergement cloud et souveraineté des données.
+
+      Le déploiement des EDSH doit recourir à des fournisseurs certifiés hébergeurs de données de santé en cas d'utilisation du cloud.
+
+      Il existe un flou concernant l'applicabilité aux établissements publics de la doctrine visant à favoriser l'hébergement en nuage et à imposer la qualification SecNumCloud.
+
+      L'hétérogénéité des solutions retenues par les EDSH est marquée alors que leur objet est identique.
+
+      La dépendance envers les prestataires étrangers, notamment américains comme Microsoft, Amazon et Google qui concentrent environ 2/3 du marché mondial, constitue un enjeu de souveraineté et un risque économique majeur.
+
+      Le recours au cloud offre une scalabilité et une évolutivité pour adapter le volume d'activité, mais il rend les établissements captifs de tarifs imprévisibles.
+
+      Au quatre juin deux mille vingt-six, le catalogue de l'ANSSI ne répertorie que dix-sept services d'informatique en nuage proposés par dix fournisseurs qualifiés SNC.
+
+   B. Complexité et hétérogénéité du cadre réglementaire CNIL.
+
+      La CNIL encadre le développement des EDSH par un régime d'autorisation spécifique incluant une procédure simplifiée de déclaration de conformité au référentiel du sept octobre deux mille vingt et un.
+
+      L'encadrement actuel, évolutif et parfois difficile à saisir, ne garantit pas une homogénéité des procédures applicables aux différents acteurs.
+
+      Certains EDSH bénéficient d'une autorisation tacite tandis que d'autres ne sont pas conformes au référentiel.
+
+      Le dispositif repose largement sur la responsabilisation des gestionnaires d'EDSH et peu de contrôles techniques sont réalisés.
+
+      Les exigences de sécurité et de confidentialité sont jugées élevées et sont parfois perçues comme un frein au développement des usages.
+
+   C. Nécessité d'une meilleure traçabilité des usages et de la recherche.
+
+      La diversité des données impose des opérations de traitement préalable comme la normalisation par des terminologies et nomenclatures identiques.
+
+      Les travaux réalisés à partir des données des EDSH sont encore peu nombreux, peu suivis et peu évalués.
+
+      La Cour des comptes souligne la nécessité d'une meilleure traçabilité des usages pour pallier le manque de recul sur les projets.
+
+      Les porteurs de projets externes, qu'ils soient privés ou publics, signalent un manque de visibilité sur les données disponibles et sur les modalités d'accès.
+
+      L'entrée en vigueur de l'espace européen des données de santé représente une opportunité pour renforcer la visibilité des données grâce à des catalogues et une harmonisation des procédures.
+
+IV. ANALYSE DE LA VIABILITÉ DU MODÈLE ÉCONOMIQUE.
+
+   A. Difficultés de maîtrise et de suivi des coûts d'investissement et d'exploitation.
+
+      L'absence de comptabilité analytique fiable et de distinction claire entre investissement et exploitation rend impossible une comparaison robuste des coûts des EDSH. Les établissements de santé ne disposent pas souvent d'une comptabilité permettant un suivi fin, ce qui nécessite une reconstitution extracomptable des dépenses.
+
+      Les coûts d'investissement initiaux sont difficiles à comparer en raison de la variabilité de la taille et du périmètre des projets. L'AP-HP a valorisé son investissement initial à vingt et un virgule quatre M euros, tandis que le GCS HUGO fait état d'un coût de treize virgule cinq M euros pour le projet ODH deux virgule zéro.
+
+      L'estimation du coût d'exploitation annuel est très hétérogène selon les entités contrôlées. Les dépenses de l'AP-HP s'élèvent à plus de quinze M euros par an en moyenne sur la trajectoire deux mille vingt-six à deux mille trente, alors que le CHU de Bordeaux estime son coût à zéro virgule six M euros.
+
+      La dépendance aux technologies américaines et asiatiques provoque des fluctuations de prix sur les composants matériels. Bien que les coûts matériels soient inférieurs à la masse salariale, l'incertitude sur les tarifs des hébergeurs cloud peut rendre les budgets imprévisibles.
+
+   B. Dépendance aux financements publics et incertitude du modèle.
+
+      Le modèle économique actuel est en gestation et repose majoritairement sur des financements publics. Le plan France deux mille trente a octroyé soixante-quinze M euros, dont quarante M euros de crédits étatiques et trente-cinq M euros provenant de l'ONDAM, pour couvrir la moitié des investissements prévisionnels.
+
+      La pérennité des financements est incertaine car le maintien en condition opérationnelle n'a pas été anticipé par les aides initiales. À ce jour, le seul financement pérenne octroyé est de cinq M euros au niveau national via l'ONDAM.
+
+      La plupart des porteurs de projets, publics comme privés, estiment que leur financement doit reposer sur les fonds publics. Cette position suggère un faible potentiel de valorisation économique des données, contrairement aux promesses initiales.
+
+      Le règlement européen EEDS prévoit un système de redevances pour l'utilisation secondaire des données, mais ses modalités restent à préciser. La Commission européenne doit publier un acte d'exécution sur ces redevances entre fin deux mille vingt-six et début deux mille vingt-sept.
+
+      Les établissements devraient développer une politique active de prestations de services pour viser une autonomie financière. Cela impliquerait de valoriser leur expertise et les données qu'ils hébergent pour ne plus dépendre uniquement des crédits publics.
+
+   C. Implications écologiques et enjeux de la transition numérique durable.
+
+      Les enjeux écologiques ne font pas l'objet d'orientations nationales spécifiques pour les établissements de santé. Il n'existe pas de réglementation environnementale visant directement les EDSH en matière de choix d'hébergement ou de minimisation des données.
+
+      Le coût environnemental est étroitement lié au coût financier, notamment via la consommation d'électricité et d'eau. L'absence de détails dans la facturation des hébergeurs et le secret des affaires sur les indicateurs de performance compliquent le suivi.
+
+      L'usage des données pour l'entraînement de modèles d'intelligence artificielle augmente les besoins de calcul et donc la consommation énergétique. La Cour préconise de promouvoir une programmation d'intelligences artificielles frugales pour limiter cet impact.
+
+      Le principe de minimisation des données prévu par le RGPD pose la question de la compatibilité avec le stockage massif des EDSH. Une part importante des données collectées pourrait rester inexploitée, ce qui interroge sur la pertinence de leur conservation.
+
+V. PERSPECTIVES EUROPÉENNES ET MÉCANISMES DE REDEVANCES.
+
+   A. Mise en œuvre de l'espace européen des données de santé (EEDS).
+
+      L'espace européen des données de santé repose sur un règlement adopté en mars deux mille vingt-cinq qui vise à améliorer la circulation des données et à renforcer leur valorisation scientifique et économique.
+
+      Ce cadre juridique distingue les usages primaires liés aux soins des usages secondaires tels que la recherche, l'innovation, la prévention ou le pilotage des politiques publiques.
+
+      La mise en œuvre opérationnelle de l'EEDS nécessite encore la complétion par des actes d'exécution déterminants pour les EDSH.
+
+      Le déploiement de ce dispositif se fera de manière progressive, certaines dispositions n'étant applicables qu'au début de la décennie deux mille trente.
+
+   B. Ambiguïtés sur les modalités de facturation et de redevances.
+
+      L'article soixante-deux du règlement EEDS prévoit que les organismes responsables de l'accès aux données de santé ou les détenteurs de données de confiance peuvent percevoir des redevances.
+
+      Ces redevances doivent être proportionnelles au coût de la mise à disposition des données et ne pas restreindre la concurrence.
+
+      Une confusion subsiste dans le considérant soixante-neuf du règlement, car il indique que les détenteurs devraient s'abstenir de demander des redevances qui ne seraient pas proportionnées aux coûts marginaux de collecte.
+
+      La stratégie française au niveau européen se concentre sur l'obtention d'une définition du coût de mise à disposition incluant autant que possible les coûts fixes.
+
+      Il est envisagé d'ajouter la facturation facultative de prestations de services à valeur ajoutée à la ressource que constitueront les redevances pour les établissements de santé.
+
+   C. Rôle des organismes responsables de l'accès aux données (ORAD).
+
+      Les ORAD sont chargés de la procédure d'évaluation des demandes d'accès ou de modification des autorisations de traitement.
+
+      Ils peuvent collecter des redevances couvrant la procédure de délivrance, de refus ou de modification d'une autorisation.
+
+      Les redevances perçues par les ORAD peuvent inclure des compensations pour les coûts exposés par les détenteurs de données pour la compilation et la préparation des données.
+
+      Ces coûts de préparation incluent la consolidation, la pseudonymisation, l'anonymisation et la fourniture de données de santé électroniques.
+
+      En cas de violation des obligations par les détenteurs ou les utilisateurs, l'article soixante-quatre du règlement prévoit des amendes administratives pouvant atteindre dix M euros ou deux pour cent du chiffre d'affaires annuel mondial total.
+
+VI. SYNTHÈSE DES RECOMMANDATIONS DE LA COUR DES COMPTES.
+
+   A. Clarification de la stratégie de l'État et de l'organisation territoriale.
+
+      L'État doit clarifier dès deux mille vingt-sept sa stratégie globale à l'égard des entrepôts de données de santé hospitaliers. Cette clarification doit impérativement intégrer le nouveau cadre juridique instauré par l'espace européen des données de santé.
+
+      L'organisation territoriale des EDSH nécessite une réflexion approfondie pour éviter le manque de cohérence constaté depuis la crise sanitaire. La stratégie nationale doit définir des objectifs clairs en matière de structuration et de mise en réseau des infrastructures.
+
+      Le pilotage national doit s'articuler avec les exigences du règlement européen pour assurer une mise en œuvre opérationnelle efficace. Il s'agit de passer d'un déploiement empirique à une organisation coordonnée sur l'ensemble du territoire.
+
+   B. Renforcement des contrôles et du suivi des dépenses.
+
+      La CNIL est invitée à programmer dès deux mille vingt-sept la réalisation de contrôles sur pièces et sur place. Ces inspections viseront les EDSH ayant déjà obtenu une autorisation ou ayant déclaré leur conformité au référentiel.
+
+      Le ministère chargé de la santé doit établir un bilan régulier des usages effectifs des EDSH. Ce suivi doit également porter sur la qualité de la recherche publique qui découle de l'exploitation de ces données.
+
+      La mise en place d'un suivi homogénéisé des dépenses et des recettes doit être assurée dès deux mille vingt-sept. Cette mesure vise à corriger l'absence actuelle de comptabilité analytique fiable et de distinction entre investissement et exploitation.
+
+      Tout nouvel octroi de crédits nationaux aux EDSH doit être conditionné dès deux mille vingt-sept au respect de critères précis. Ces critères incluront la taille critique, les usages, la qualité des données et la standardisation, le tout mesuré par des indicateurs de résultat.
+
+   C. Promotion de la performance et de l'autonomie financière des établissements.
+
+      Les autorités doivent promouvoir dès deux mille vingt-sept la mise en place d'une politique active de prestations de services au sein des établissements de santé. Cette démarche vise à valoriser l'expertise et les données hébergées.
+
+      Le développement de cette politique de services est essentiel pour permettre aux établissements de viser une autonomie financière plus complète à long terme. Cela permettra de réduire la dépendance aux financements publics dans un contexte de finances contraintes.
+
+      Les EDSH partiellement financés par les fonds publics devraient servir de modèles pour les autres structures. Ils doivent notamment développer des solutions techniques capables d'être reprises par d'autres projets de la filière.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre l'infrastructure technique et les équipes avec la définition juridique de l'EDS de la CNIL qui vise uniquement les traitements de données.
+
+      La distinction entre l'usage primaire lié aux soins et l'usage secondaire destiné à la recherche est une nuance fondamentale pour comprendre le cadre réglementaire.
+
+      Il est crucial de ne pas confondre le SNDS qui est un système national reconnu avec les EDSH qui sont des dispositifs hospitaliers en cours de structuration.
+
+      L'absence de comptabilité analytique spécifique dans les établissements rend la distinction entre investissement et exploitation très difficile pour les EDSH.
+
+      La confusion entre l'hébergement HDS et l'hébergement SecNumCloud est un point de vigilance car la doctrine pour les établissements publics reste floue.
+
+EXEMPLES CITÉS.
+
+      L'AP-HP a investi environ quarante M euros en investissement et en masse salariale depuis deux mille dix-sept pour son projet ACCESS.
+
+      Le plan France deux mille trente a mobilisé soixante-quinze M euros pour les EDSH, dont quarante M euros de crédits étatiques et trente-cinq M euros provenant de l'ONDAM.
+
+      Le projet ODH deux virgule zéro du GCS HUGO prévoit un coût de treize virgule cinq M euros dont six virgule sept M euros sont financés par les crédits étatiques et l'ONDAM.
+
+      Au vingt-huit mai deux mille vingt-six, la CNIL recensait cinquante-quatre EDSH parmi un total de cent cinquante-six EDS.
+
+      Le règlement européen EEDS prévoit des amendes administratives pouvant atteindre dix M euros ou deux pour cent du chiffre d'affaires annuel mondial pour les violations.

@@ -1,0 +1,293 @@
+GUIDE DES BONNES PRATIQUES POUR L'USAGE DE L'INTELLIGENCE ARTIFICIELLE EN CONTEXTE DE SOINS.
+
+LEXIQUE COMPLET.
+
+      Le SIA désigne un système d'intelligence artificielle qui est un outil informatique conçu pour fonctionner avec un niveau d'autonomie variable.
+
+      Le RIA désigne le règlement (UE) 2024/1689 du treize juin deux mille vingt-quatre établissant des règles harmonisées concernant l'IA.
+
+      Le RGPD désigne le règlement (UE) 2016/679 du vingt-sept avril deux mille seize relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données.
+
+      Le CSP désigne le code de la santé publique qui régit notamment l'exercice d'une profession de santé et les droits des usagers.
+
+      La HAS désigne la Haute Autorité de santé qui a adopté ce guide le dix-huit novembre deux mille vingt-six.
+
+      La CNIL désigne la Commission nationale de l'informatique et des libertés qui est promotrice de ce guide avec la HAS.
+
+      Le DM désigne un dispositif médical soumis au règlement (UE) 2017/745.
+
+      Le biais de surconfiance désigne la tendance des utilisateurs à accorder une confiance aveugle au SIA au détriment du jugement humain.
+
+      Le biais d'automatisation désigne la tendance des utilisateurs à privilégier systématiquement les résultats du SIA dans la prise de décision au détriment de leur propre jugement.
+
+      L'IA fantôme ou shadow AI désigne l'utilisation des SIA dans le cadre professionnel sans autorisation institutionnelle préalable.
+
+      L'EIGS désigne un événement indésirable grave associé aux soins qui est un événement inattendu dont les conséquences sont le décès, la mise en jeu du pronostic vital ou la survenue probable d'un déficit fonctionnel permanent.
+
+      L'ANSM désigne l'Agence nationale de sécurité du médicament et des produits de santé qui assure la surveillance des DM et DMDIV.
+
+COURS DÉTAILLÉ.
+
+I. CADRE GÉNÉRAL ET GOUVERNANCE DE L'IA.
+
+   A. Objectifs et enjeux de l'IA en santé.
+
+      Le guide a pour objectif d'accompagner les établissements et les professionnels dans le bon usage des systèmes d'intelligence artificielle utilisés en contexte de soins.
+
+      L'introduction de l'IA conduit à répondre aux besoins du système de santé et des usagers tout en garantissant la qualité et la sécurité des soins.
+
+      Une enquête de deux mille vingt-cinq montre que soixante-cinq pour cent des cent dix établissements de santé publics interrogés utilisent déjà des systèmes d'intelligence artificielle en production.
+
+      Le déploiement doit aussi respecter les obligations légales et réglementaires comme le règlement (UE) 2024/1689 du treize juin deux mille vingt-quatre établissant des règles harmonisées concernant l'IA.
+
+      Les obligations du règlement s'appliquent par étapes : le deux août deux mille vingt-six pour la majorité d'entre elles, le deux décembre deux mille vingt-sept pour les systèmes à haut risque de l'annexe III et le deux août deux mille vingt-huit pour les systèmes à haut risque de l'annexe I, dont les dispositifs médicaux.
+
+      L'utilisation des SIA doit prendre en compte les risques d'exclusion liés au numérique ainsi que les impacts économiques et environnementaux des solutions.
+
+   B. Organisation et cartographie des systèmes d'IA.
+
+      La gouvernance dédiée à l'IA doit réaliser une cartographie de l'ensemble des SIA déployés ou en projet de déploiement, quelle que soit leur classification.
+
+      Cette cartographie inclut une analyse des risques et fait partie des éléments d'évaluation de la certification des établissements de santé dans la version deux mille vingt-sept du référentiel de la HAS.
+
+      Le recensement porte en priorité sur les SIA ayant un impact direct sur les soins et la prise en charge des patients.
+
+      Cette cartographie doit être actualisée autant que de besoin et au minimum une fois par an pour identifier les obligations légales associées.
+
+      Elle permet d'anticiper les modalités de continuité d'activité en cas d'indisponibilité du SIA selon son niveau de risque.
+
+   C. Mise en place d'un guichet unique.
+
+      La gouvernance dédiée à l'IA met en place un guichet unique à l'échelle de l'organisation de santé.
+
+      Ce guichet peut consister en une adresse électronique unique dédiée aux sollicitations des entreprises et aux demandes internes.
+
+      Il permet de centraliser les propositions de déploiement de SIA à l'échelle d'une structure.
+
+      Le guichet sert à éclairer la sélection des projets et à les évaluer de façon coordonnée, par exemple via un comité dédié.
+
+      Enfin, il permet d'accompagner le déploiement dans le respect des bonnes pratiques et d'alimenter la cartographie de façon continue.
+
+II. ACQUISITION ET CONTRACTUALISATION DES SYSTÈMES.
+
+   A. Prérequis et cahier des charges.
+
+      La sélection d'un SIA doit s'appuyer sur un cahier des charges minimal ou un document équivalent établi à l'avance et validé par la gouvernance de la structure.
+
+      Ce document doit préciser la finalité du SIA, son statut réglementaire comme DM ou DMDIV, ainsi que son niveau de risque selon le RIA.
+
+      Le cahier des charges doit détailler la phase de développement, notamment les principes algorithmiques, la description des données d'entraînement et les stratégies d'atténuation des biais.
+
+      Il est indispensable d'inclure les performances observées telles que la sensibilité et la spécificité, ainsi que le contexte de leur validation.
+
+      Le document doit définir la population cible éligible et la population exclue pour laquelle les performances n'ont pas été testées.
+
+      Enfin, le principe de fonctionnement doit être compréhensible par les utilisateurs afin de limiter l'effet boîte noire et permettre des pistes d'audits.
+
+   B. Clauses contractuelles spécifiques et niveaux de service.
+
+      Le contrat doit inclure une clause de niveau de service ou SLA qui précise les garanties de service et les modalités de maintenance.
+
+      Cette clause SLA détaille les délais de résolution en cas d'incident, les engagements de disponibilité comme quatre-vingt-dix-neuf virgule neuf pour cent pour un outil critique et les modalités de mise à jour.
+
+      Une clause relative à la période de calibrage doit permettre de valider l'outil dans son environnement d'utilisation avec une possibilité de rétractation sans pénalité.
+
+      Le contrat doit prévoir une clause de performance précisant les seuils et les indicateurs applicables, pouvant conditionner une partie de la rémunération du fournisseur.
+
+      Des clauses spécifiques doivent encadrer la confidentialité des données, la formation des utilisateurs, la traçabilité via l'accès aux journaux d'activité et les procédures de gestion des incidents.
+
+      Le contrat doit également prévoir les conditions de fin de contrat, notamment la réversibilité des données et les modalités de sortie en cas de rupture anticipée.
+
+   C. Protection des données et conformité RGPD.
+
+      L'utilisation d'un SIA impliquant un traitement de données personnelles nécessite un encadrement contractuel selon l'article vingt-huit du RGPD en cas de sous-traitance.
+
+      Le déployeur, en tant que responsable de traitement, doit s'assurer que le sous-traitant présente des garanties suffisantes en matière de protection des données.
+
+      En cas de responsabilité conjointe, les obligations doivent être encadrées conformément à l'article vingt-six du RGPD.
+
+      La clause relative au traitement de données doit préciser la répartition des rôles et les catégories de données personnelles nécessaires au fonctionnement du SIA.
+
+      Une vigilance particulière est requise pour les recours à des sous-traitants soumis à un droit extra-européen, notamment lors de l'usage de services cloud.
+
+      Pour les HDS, la communication de la liste des sous-traitants et de leur lieu d'établissement est une obligation et les données doivent être hébergées dans l'EEE.
+
+III. INFORMATION, SENSIBILISATION ET DROITS DES USAGERS.
+
+   A. Obligations d'information et transparence.
+
+      Le RIA impose des obligations de transparence lorsque les SIA à haut risque ou à risque limité sont utilisés pour faciliter la prise de décision ou générer des contenus.
+
+      Le CSP prévoit l'obligation d'informer le patient sur son état de santé et sur les investigations ou traitements proposés selon l'article L. mille cent onze-2.
+
+      L'article L. quatre mille un-3 du CSP impose d'informer le patient du recours à certains SIA qualifiés de DM et des conséquences qui en découlent.
+
+      Les textes d'application de cet article sont encore en cours d'élaboration.
+
+      La transparence vis-à-vis des usagers est une condition essentielle pour garantir une pratique professionnelle cohérente avec la relation de confiance.
+
+      Le déployeur doit informer les personnes sur les réutilisations de leurs données envisagées.
+
+      L'information doit être pédagogique, claire et compréhensible, en évitant la surcharge d'information ou les termes techniques excessifs.
+
+   B. Gestion du consentement et des droits des patients.
+
+      L'article L. mille cent onze-4 du CSP dispose qu'aucun acte médical ni aucun traitement ne peut être pratiqué sans le consentement libre et éclairé de la personne.
+
+      Le recueil d'un consentement spécifique pour l'utilisation d'un SIA dans le soin courant n'apparaît généralement pas nécessaire dans la majorité des cas.
+
+      L'utilisation de photographies, d'images ou d'enregistrements vidéo et vocaux permettant d'identifier une personne nécessite le recueil du consentement selon le code civil.
+
+      Le RGPD reconnaît aux usagers des droits tels que le droit d'accès, de rectification, d'effacement, de limitation du traitement et d'opposition.
+
+      L'article quatre-vingt-six du RIA permet aux personnes d'obtenir des explications sur une décision individuelle prise avec l'assistance de certains SIA.
+
+      Le professionnel peut envisager un accord à visée éthique pour renforcer la participation active du patient dans les décisions concernant sa santé.
+
+   C. Formation et habilitation des professionnels.
+
+      La formation des professionnels de santé, des personnels administratifs et des instances de gouvernance permet de disposer de compétences adaptées à leur rôle.
+
+      Le déployeur doit mettre en place ou participer à des modules de formation sur l'IA en santé et sur la protection des données personnelles.
+
+      La formation est une condition essentielle pour permettre aux professionnels de transmettre une information adaptée et de favoriser une compréhension éclairée des patients.
+
+      Le déployeur doit documenter la participation des professionnels aux formations en précisant l'intitulé, le contenu, la date et l'organisme de formation.
+
+      Cette documentation doit démontrer que les professionnels disposent effectivement des compétences requises pour exercer la supervision humaine.
+
+      La formation doit être maintenue tout au long de l'exploitation du SIA, notamment en cas de mise à jour du système.
+
+IV. UTILISATION ET SUPERVISION HUMAINE.
+
+   A. Principes de la supervision humaine et responsabilité.
+
+      La supervision humaine constitue un socle éthique, juridique et organisationnel fondamental pour le bon usage des SIA en santé. Elle permet de s'assurer que toute décision médicale est prise sous la responsabilité du professionnel de santé.
+
+      Toutes les décisions liées à l'utilisation d'un SIA doivent faire l'objet d'une supervision humaine. Cela implique une validation par le professionnel prenant en charge la personne conformément à l'intervention humaine prévue par le RGPD.
+
+      Le fournisseur doit également mettre en œuvre un contrôle humain proportionné à l'impact sur les soins, comme le prévoit le RIA. Le déployeur a la responsabilité de former le professionnel pour garantir ce contrôle humain.
+
+      Le professionnel de santé reste entièrement responsable d'un acte, même lorsque celui-ci est accompli avec l'assistance d'un SIA. Le déployeur doit garantir explicitement la liberté de décision du praticien pour éviter toute dilution de responsabilité.
+
+      L'utilisateur doit conserver un regard critique et une autonomie décisionnelle pour prévenir les biais. Le gain de temps ne justifie en aucun cas une réduction du niveau de supervision humaine.
+
+   B. Prévention des biais cognitifs et algorithmiques.
+
+      L'utilisateur doit exercer son jugement en toute responsabilité pour prévenir les biais liés aux SIA. Il doit confronter l'avis du SIA à son propre raisonnement et à son expertise clinique.
+
+      Les biais cognitifs influencent le processus de décision humaine, comme le biais de surconfiance qui pousse à accorder une confiance aveugle au système. Le biais d'ancrage conduit à s'appuyer excessivement sur la première information reçue, tandis que le biais d'automatisation privilégie systématiquement les résultats de l'IA.
+
+      Le biais de tunnelisation attentionnelle peut entraîner une fermeture mentale aux autres possibilités et une disparition de l'esprit critique. Pour limiter ces risques, les utilisateurs doivent explorer des hypothèses diagnostiques alternatives.
+
+      Les biais algorithmiques surviennent lorsque les données d'entraînement ne sont pas représentatives de la population cible. Ce manque de qualité peut provoquer une dérive algorithmique et des erreurs de diagnostic ou de traitement.
+
+      Pour limiter ces biais, une démarche d'algorithmovigilance doit être mise en place. Les utilisateurs doivent signaler les discordances entre le résultat du SIA et leur décision finale.
+
+   C. Respect de la notice d'utilisation et du jugement clinique.
+
+      L'utilisateur doit utiliser le SIA conformément à sa notice d'utilisation et à la finalité d'usage prévue par le fournisseur. Il doit respecter les bonnes pratiques professionnelles en vigueur.
+
+      Les résultats du SIA doivent être systématiquement revus par le professionnel de santé avant d'être versés dans le dossier patient. Dans le cas d'un SIA d'aide à la rédaction de comptes rendus, la validation relève de la responsabilité de la personne ayant participé à l'acte.
+
+      Le professionnel doit contextualiser le résultat du SIA en regard de la situation personnelle du patient. Cela inclut la prise en compte du contexte clinique, bio-psycho-social, environnemental et des choix du patient.
+
+      L'utilisateur doit être suffisamment compétent pour exercer un regard critique et pouvoir agir de façon autonome en cas d'indisponibilité du SIA. Cette compétence est essentielle pour éviter la perte d'expertise humaine.
+
+      Le déployeur doit assurer la traçabilité de l'utilisation en documentant la participation des professionnels aux formations nécessaires. Cette documentation doit préciser l'intitulé, le contenu, la date et l'organisme de la formation suivie.
+
+V. TRAÇABILITÉ ET GESTION DE LA QUALITÉ.
+
+   A. Journalisation et conservation des résultats.
+
+      Le déployeur doit conserver les journaux techniques placés sous son contrôle et déterminer une durée de conservation adaptée à la finalité poursuivie ainsi qu'à celles prévues par le CSP.
+
+      Les résultats d'un SIA, tels que les rapports ou les images, sont systématiquement conservés par le déployeur dans une rubrique dédiée au sein du dossier patient.
+
+      Conformément à l'article R. mille cent douze-7 du CSP, le dossier patient est conservé pendant une durée de vingt ans à compter de la date du dernier séjour ou de la dernière consultation externe.
+
+      Le déployeur doit également conserver une copie de la notice d'utilisation du SIA ainsi que ses versions successives pour garantir une utilisation conforme et sécurisée.
+
+      Pour les SIA à haut risque, le RIA impose au fournisseur la mise en place d'un enregistrement automatique des événements sous forme de journaux pendant au moins six mois. Le déployeur a une obligation similaire pour les journaux placés sous son contrôle.
+
+      Le déployeur veille à ce que le fournisseur mette en place un marquage spécifique, comme un filigrane, pour identifier les résultats générés par un SIA à risque limité selon l'article cinquante, paragraphe deux, du RIA.
+
+   B. Suivi des performances et algorithmovigilance.
+
+      Le déployeur réalise un suivi des performances adapté à la finalité et au niveau de risque du SIA afin de détecter une dégradation ou l'émergence de biais.
+
+      Cette démarche inclut une algorithmovigilance qui consiste en une surveillance continue du modèle algorithmique tout au long de son cycle de vie en routine clinique.
+
+      Les contrôles de performance peuvent s'appuyer sur des indicateurs comme les taux de faux positifs, les fréquences d'écarts avec l'avis des professionnels ou les dérives algorithmiques.
+
+      Des audits ciblés et réguliers sont réalisés, en particulier pour les SIA à haut risque, afin d'évaluer l'impact sur l'organisation des soins et de prévenir le biais de surconfiance.
+
+      En cas de baisse significative des performances observée, le déployeur doit en analyser les causes, mettre en œuvre des mesures correctrices et en informer le fournisseur.
+
+   C. Gestion des incidents et des vigilances sanitaires.
+
+      Les professionnels de santé ont l'obligation réglementaire de déclarer les événements indésirables graves associés aux soins selon l'article L. mille quatre cent treize-14 du CSP.
+
+      Pour les SIA ayant le statut de DM ou DMDIV, la surveillance relève de l'ANSM et les incidents graves doivent être déclarés par les professionnels de santé dans les meilleurs délais.
+
+      L'article soixante-treize du RIA impose au fournisseur de déclarer tout incident grave pour les SIA à haut risque aux autorités de surveillance du marché.
+
+      Un incident grave selon l'article trois, point quarante-neuf, du RIA peut entraîner le décès d'une personne ou une atteinte grave à sa santé.
+
+      Le déployeur doit organiser un circuit de signalement des incidents pour les SIA qui ne relèvent pas du statut de DM ou DMDIV en créant des procédures internes adaptées.
+
+      En cas de violation de données personnelles, le déployeur est tenu de notifier la CNIL dans les meilleurs délais selon l'article trente-trois du RGPD.
+
+VI. MAINTENANCE ET FIN DE VIE DES SYSTÈMES.
+
+   A. Gestion des mises à jour et continuité d'activité.
+
+      Le déployeur réalise les mises à jour d'un SIA dans le cadre défini contractuellement avec le fournisseur. Ces évolutions peuvent concerner le modèle algorithmique, l'interface utilisateur, l'infrastructure technique ou encore l'interopérabilité.
+
+      La planification des mises à jour doit être effectuée en dehors des horaires de travail pour minimiser l'impact sur l'activité clinique, par exemple durant la nuit ou le week-end. Le déployeur doit désigner un responsable du suivi, comme le référent local du SIA ou un ingénieur biomédical.
+
+      Il est nécessaire de disposer d'un environnement de test pour vérifier l'adéquation de la nouvelle version au contexte de soins avant son déploiement. Le déployeur doit également réaliser un contrôle des performances, particulièrement après une mise à jour importante.
+
+      Le déployeur doit anticiper l'indisponibilité du SIA en l'intégrant dans le plan de continuité d'activité (PCA) et le plan de reprise d'activité (PRA). Des modes dégradés de fonctionnement doivent être prévus selon la criticité clinique de l'outil.
+
+      Les utilisateurs doivent être formés à ces scénarios de fonctionnement dégradé par le biais de simulations. Des sauvegardes régulières doivent être conservées selon des mesures de sécurité appropriées et conformes au cadre juridique.
+
+   B. Procédures de maintenance partagée.
+
+      La maintenance est une obligation partagée entre le fournisseur et le déployeur du SIA. Elle doit être encadrée contractuellement afin que les responsabilités de chaque acteur soient clairement identifiées et explicitées.
+
+      Une procédure interne doit formaliser le plan de suivi des performances incluant les indicateurs et les fréquences d'évaluation. Elle doit aussi définir le processus de déclaration des vigilances et le plan de gestion des mises à jour.
+
+      Le plan de continuité d'activité et le plan de reprise d'activité en cas d'indisponibilité du SIA doivent être intégrés à cette procédure de maintenance. Cette organisation garantit la sécurité des soins et la gestion des risques.
+
+   C. Organisation de la fin de cycle de vie et réversibilité.
+
+      La fin du cycle de vie d'un SIA correspond à l'arrêt définitif de son utilisation suite à une décision du déployeur, du fournisseur ou d'une autorité. Cette étape doit être anticipée dès la phase de contractualisation.
+
+      L'anticipation de cette fin de cycle permet d'assurer la continuité des soins et la protection des données. Elle permet également de maîtriser les risques liés à l'arrêt ou au remplacement de la solution.
+
+      Le contrat doit prévoir des clauses de réversibilité pour organiser la transition. Cela inclut les conditions de décommissionnement et les modalités de réversibilité des données.
+
+      Le déployeur doit déterminer le devenir des données personnelles dont le traitement a été confié au sous-traitant au terme de la prestation. Si nécessaire, il doit conclure un contrat avec un prestataire HDS contenant les engagements requis par le CSP.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre la responsabilité médicale et l'usage de l'IA car un professionnel de santé reste entièrement responsable d'un acte même avec l'assistance d'un SIA.
+
+      Une confusion fréquente existe entre le consentement spécifique à l'IA et le consentement au soin car le recours à un consentement spécifique pour un SIA en soin courant n'est généralement pas nécessaire.
+
+      Il est crucial de distinguer les biais cognitifs comme la surconfiance ou l'ancrage des biais algorithmiques qui résultent d'un manque de représentativité des données d'entraînement.
+
+      La supervision humaine ne doit pas être réduite par le gain de temps car l'utilisateur doit impérativement confronter l'avis du SIA à son propre jugement clinique.
+
+      Il faut nuancer la notion de responsabilité en notant que l'absence d'un accord à visée éthique ne dispense pas des obligations légales de consentement prévues par le CSP.
+
+EXEMPLES CITÉS.
+
+      Une enquête de deux mille vingt-cinq montre que soixante-cinq pour cent des cent dix établissements de santé publics interrogés utilisent déjà des SIA en production.
+
+      Le taux d'agents hospitaliers déclarant utiliser des outils personnels d'IA atteint trente-deux pour cent tandis que quarante-cinq pour cent estiment que leur établissement ne dispose pas d'outil institutionnel dédié.
+
+      Le RIA classe les SIA selon quatre catégories incluant les SIA à risque inacceptable qui sont interdits selon l'article cinq du RIA.
+
+      Le dossier patient doit être conservé pendant vingt ans à compter de la date du dernier séjour ou de la dernière consultation externe conformément à l'article R. mille cent douze-7 du CSP.

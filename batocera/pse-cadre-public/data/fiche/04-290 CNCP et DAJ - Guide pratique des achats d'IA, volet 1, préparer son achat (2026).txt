@@ -1,0 +1,279 @@
+GUIDE PRATIQUE DES ACHATS D'INTELLIGENCE ARTIFICIELLE, VOLET PRÉPARATION DE L'ACHAT, NOVEMBRE deux mille vingt-six.
+
+LEXIQUE COMPLET.
+
+      Le SIA désigne un système d'intelligence artificielle qui est un système d'information intégrant un modèle d'IA.
+
+      Le CRPA désigne le code des relations entre le public et l'administration, dont l'article L. trois cents-2 définit les administrations concernées.
+
+      Le règlement 2024/1689 du treize juin deux mille vingt-quatre désigne le texte établissant des règles harmonisées concernant l'intelligence artificielle.
+
+      L'IA générative désigne un type de modèle capable de produire des contenus sous différents formats comme le texte, l'audio, la vidéo ou l'image.
+
+      Le RAG désigne le Retrieval Augmented Generation, une approche qui permet à l'IA de récupérer des données pertinentes à partir d'une base de connaissances propre à l'administration.
+
+      Le fine-tuning désigne l'adaptation d'un modèle pré-entraîné aux données et au contexte métier spécifique d'un client.
+
+      Le SaaS désigne le mode d'hébergement Logiciel en tant que service où l'utilisateur consomme une application complète opérée par le fournisseur.
+
+      Le SecNumCloud désigne une qualification de l'ANSSI pour les prestations cloud en application de la loi 2024-449 du vingt et un mai deux mille vingt-quatre.
+
+      L'API désigne une interface qui permet à différentes applications de communiquer entre elles en standardisant les échanges de données.
+
+      Le RGPD désigne le règlement général sur la protection des données qui encadre le traitement des données à caractère personnel.
+
+      Le RGESN désigne le Référentiel Général de l'Écoconception des Services Numériques utilisé pour évaluer l'éco-conception d'un logiciel.
+
+      La DAJ désigne la direction des affaires juridiques, qui a conçu et rédigé la publication dans le cadre du Conseil national de la commande publique, CNCP.
+
+      La DAE désigne la direction des achats de l'État, qui publie notamment le guide du sourçage.
+
+      L'inférence désigne le processus par lequel un modèle entraîné produit un résultat à partir de nouvelles données ou d'une requête.
+
+COURS DÉTAILLÉ.
+
+I. INTRODUCTION ET ENJEUX DE L'ACHAT D'IA.
+
+   A. Perspectives et défis de l'intelligence artificielle.
+
+      L'intelligence artificielle représente une évolution technologique majeure qui offre de nombreuses perspectives pour moderniser et optimiser le fonctionnement des administrations publiques.
+
+      Elle permet notamment d'automatiser des tâches répétitives et d'analyser des données massives pour générer des gains d'efficience dans la gestion des services publics.
+
+      Cependant, l'achat d'un système IA s'accompagne de défis importants comme la prise en compte des impacts environnementaux et la sécurisation du patrimoine immatériel.
+
+      Les équipes doivent également relever des enjeux liés à la sécurisation des systèmes d'information et à la conformité réglementaire.
+
+   B. Principes de l'achat responsable et impacts environnementaux.
+
+      Avant de faire appel à un service d'IA, il est nécessaire de questionner la valeur ajoutée de la technologie par rapport à son impact environnemental et social.
+
+      Un achat responsable consiste à sélectionner le service le plus adapté au besoin tout en limitant son impact environnemental via l'écoconception de la solution.
+
+      Les acheteurs doivent surveiller des critères comme le type et la taille du modèle ainsi que le volume de données utilisées.
+
+      Les administrations doivent veiller à préserver la maîtrise, la pérennité et l'indépendance de leurs systèmes d'information selon l'article seize de la loi n° 2016-1321 du sept octobre deux mille seize.
+
+      Cette obligation vise les administrations au sens de l'article L. trois cents-2 du code des relations entre le public et l'administration.
+
+   C. Objectifs de la publication et acteurs concernés.
+
+      La publication vise à accompagner les acheteurs dans la compréhension de la diversité des solutions IA et à faciliter la démarche de sourçage.
+
+      Elle fournit des outils pour l'expression du besoin, le dialogue avec les fournisseurs et la prise en compte des enjeux de sécurisation des données.
+
+      Ce document s'adresse aux acheteurs soumis au code de la commande publique ainsi qu'aux acteurs gravitant autour de la fonction achat comme les prescripteurs métier ou les directions informatiques.
+
+      L'objectif est de partager la démarche de transformation induite par le système IA et d'anticiper les transformations organisationnelles.
+
+      Enfin, la démarche permet de mettre en place des leviers de protection des actifs immatériels stratégiques et de garantir une démarche d'achat performante.
+
+II. COMPRÉHENSION DES COMPOSANTES TECHNIQUES.
+
+   A. Distinction entre modèle IA et système IA.
+
+      Le règlement 2024/1689 du treize juin deux mille vingt-quatre établit une distinction essentielle entre le modèle IA et le système IA pour définir l'objet de l'achat.
+
+      Les modèles d'IA sont des briques technologiques de base constituées de modèles statistiques entraînés sur des données pour accomplir diverses tâches.
+
+      Un système d'IA correspond à la mise en œuvre opérationnelle d'un ou plusieurs modèles au sein d'un environnement applicatif destiné aux utilisateurs finaux.
+
+      Selon l'article trois du règlement 2024/1689, les systèmes IA sont des systèmes automatisés capables de générer des prédictions, du contenu ou des décisions.
+
+      Un système d'IA intègre souvent une interface utilisateur, un orchestrateur, des bases de données, des API et des mécanismes de sécurité.
+
+   B. Typologie des modèles génératifs et non-génératifs.
+
+      Les modèles d'IA générative se caractérisent par leur capacité à produire de nouveaux contenus sous des formats tels que le texte, l'audio, la vidéo ou l'image.
+
+      Ces modèles sont considérés comme des modèles d'IA à usage général au sens du règlement et sont très polyvalents.
+
+      À l'inverse, les modèles d'IA non génératifs sont conçus pour des tâches précises comme l'analyse, la classification, la détection ou la prédiction.
+
+      L'entraînement ciblé des modèles non génératifs peut optimiser leurs performances pour des applications critiques malgré un champ d'application plus restreint.
+
+   C. Modalités d'implémentation et d'hébergement.
+
+      Le guide décrit les options selon l'hébergement, l'accès au modèle, le type de modèle, l'adaptation, l'entraînement et la licence. L'option SaaS permet à l'utilisateur de consommer une application complète opérée par le fournisseur sans gérer l'infrastructure ou le modèle.
+
+      L'accès via une API peut être grand public ou dédié au client, les garanties de localisation et de gouvernance des données variant selon les fournisseurs pour l'API grand public.
+
+      L'hébergement peut se faire dans un cloud public mutualisé, un cloud interministériel comme Nubo ou Pi, ou un cloud privé dédié.
+
+      Le cloud privé est utilisé par une seule entité et n'est pas aligné avec la doctrine cloud au centre applicable à l'État, des exceptions étant possibles en cas de certification SecNumCloud.
+
+      L'API dédiée isole mieux les données, avec un coût d'installation plus élevé. L'auto-hébergement demande le plus de ressources, d'expertise et de responsabilité. Le modèle local, installé sur les postes, ne convient qu'aux modèles de petite taille.
+
+      L'infrastructure traditionnelle hors cloud donne un contrôle physique et exclusif des données, mais elle n'est pas alignée avec la doctrine cloud au centre.
+
+      Un modèle propriétaire tiers crée une dépendance envers son fournisseur. Un modèle ouvert réduit cette dépendance mais laisse à l'acheteur la sécurité, la maintenance et l'analyse des licences.
+
+      Un modèle open weight ne rend publics que ses poids, alors qu'un modèle open source rend accessibles l'architecture, le code source, les poids et, si elles sont disponibles, les données d'entraînement.
+
+   D. Options d'adaptation des modèles au contexte métier.
+
+      Le prompt engineering consiste à optimiser les instructions fournies au modèle pour améliorer la précision et la reproductibilité des réponses.
+
+      La technique du RAG utilise une base documentaire propre à l'organisation pour réduire le risque d'hallucination et faciliter la citation des sources.
+
+      La connexion directe à un système tiers permet au modèle d'utiliser des outils via API ou via le Model Context Protocol.
+
+      Le fine-tuning adapte un modèle pré-entraîné aux données et aux règles métier d'un client. Il coûte moins cher que le développement d'un modèle initial, mais peut dégrader les performances sur les tâches génériques.
+
+      L'approche symbolique applique des règles définies, transparentes et faciles à auditer mais rigides. L'apprentissage automatique s'adapte mieux, mais il est sensible aux biais des données et moins explicable.
+
+      L'IA agentique repose sur l'orchestration de plusieurs modèles et outils pour réaliser des tâches complexes à horizon long.
+
+III. DÉFINITION DU BESOIN ET DÉMARCHE DE SOURÇAGE.
+
+   A. Cadrage du besoin métier et acteurs internes.
+
+      La définition du besoin doit être réalisée en amont de la phase de sourçage pour identifier les exigences fonctionnelles, techniques et réglementaires. Elle nécessite l'implication de plusieurs services internes pour garantir l'adéquation de la solution.
+
+      Le service prescripteur définit précisément le processus métier, les tâches à accomplir, les performances attendues et les contraintes opérationnelles. Il doit également préciser les bénéfices attendus comme le gain de temps ou la réduction des erreurs.
+
+      Le responsable de la sécurité des systèmes d'information participe au recensement des jeux de données et définit les niveaux de sécurisation techniques. Le délégué à la protection des données à caractère personnel intervient dès que des données personnelles sont concernées.
+
+      Les services juridiques sont chargés de qualifier le niveau de risque du système IA et de traduire les exigences de conformité dans les documents de consultation. Ils veillent au respect des cadres comme le RGPD ou la loi n° 2016-1321 du sept octobre deux mille seize pour une République numérique.
+
+   B. Comparaison entre automatisation classique et IA.
+
+      L'acheteur doit questionner la nécessité de recourir à l'IA plutôt qu'à une automatisation classique pour éviter un simple effet d'innovation. Les systèmes d'automatisation comme la RPA, les workflows ou les scripts métiers sont souvent plus frugaux.
+
+      L'automatisation classique est plus prévisible, moins coûteuse et ses sorties sont plus facilement explicables. Elle est particulièrement adaptée aux tâches répétitives, normées et faiblement évolutives.
+
+      Les systèmes d'IA offrent des gains de productivité grâce à leur capacité d'apprentissage et de traitement contextuel. Cependant, ils sont plus consommateurs de ressources et introduisent des contraintes liées à la cybersécurité et à la transparence algorithmique.
+
+      Le choix doit être proportionné en réservant l'IA aux cas où sa valeur ajoutée justifie les coûts et les obligations de contrôle supplémentaires. Les technologies déterministes doivent être privilégiées pour les processus simples et critiques nécessitant de la robustesse.
+
+   C. Cartographie et qualification des données.
+
+      La cartographie des données est un préalable indispensable pour maîtriser les risques de sécurité et de confidentialité. Elle doit intégrer les données d'entraînement, les données d'inférence, les données de l'utilisateur ainsi que les métadonnées et les journaux système.
+
+      L'acheteur doit identifier les flux de traitement, les lieux de stockage et les modalités d'accès des fournisseurs ou sous-traitants. Cette analyse permet de détecter les risques de soumission à des lois à portée extra-territoriale comme le CLOUD Act de deux mille dix-huit.
+
+      Les données critiques incluent notamment les informations classifiées relevant de l'instruction générale interministérielle n° mille trois cents et les données à diffusion restreinte.
+
+      Le régime juridique varie selon la nature des informations, incluant le RGPD pour les données personnelles ou le CRPA pour les secrets protégés. Les exigences de protection doivent être traduites en clauses contractuelles précises pour garantir la maîtrise des données.
+
+   D. Processus de sourçage et mutualisation de l'État.
+
+      Le sourçage vise à identifier les acteurs du marché, à évaluer leur capacité à répondre au besoin et à anticiper les facteurs de coûts. Il s'appuie sur des outils comme le questionnaire-type prescripteur et le questionnaire-type fournisseur.
+
+      Conformément à la circulaire du Premier ministre du cinq février deux mille vingt-six relative à la commande publique numérique, l'acheteur doit respecter un ordre d'examen spécifique. Il réutilise d'abord les solutions mutualisées de l'État, recourt ensuite au marché et ne fait développer qu'en dernier recours. Cette règle s'applique aux administrations de l'État et aux organismes sous tutelle.
+
+      Les offres mutualisées incluent le socle interministériel d'IA générative, les Clouds interministériels comme Nubo ou Pi, et les solutions déjà déployées. Si une offre est écartée, l'acheteur doit en conserver les motifs par écrit, comme une inadéquation fonctionnelle.
+
+      L'inadéquation d'un modèle d'IA s'apprécie sur les tâches à accomplir et le niveau de performance attendu, et non sur son nom. Cette démarche permet d'obtenir le juste niveau d'information pour adapter le cahier des charges aux réalités techniques.
+
+IV. MAÎTRISE DES DONNÉES ET ENJEUX JURIDIQUES.
+
+   A. Cartographie des flux et types de données.
+
+      La cartographie des données est un préalable indispensable qui doit intégrer les données d'entraînement de base, les données d'inférence qu'elles soient publiques ou privées via le RAG, ainsi que les données de l'utilisateur comme les requêtes et les prompts.
+
+      Elle doit également recenser les métadonnées, les journaux système, les modalités de stockage et les accès accordés au fournisseur ou à ses sous-traitants pour maîtriser les risques de soumission à des lois extra-territoriales comme le CLOUD Act de deux mille dix-huit.
+
+      L'acheteur doit identifier les flux de retour des résultats vers l'administration et la localisation géographique des composants pour définir les exigences contractuelles sur la conservation et la suppression des données.
+
+      La qualité et la représentativité des données d'apprentissage déterminent directement la performance et la fiabilité de l'outil, tandis que le déploiement crée des informations supplémentaires comme les journaux système qui influent sur l'évolutivité.
+
+      Lorsque les données d'entraînement sont complétées par l'acheteur pour adapter l'IA, il est nécessaire de déterminer les conditions de mise en qualité et de protection de ces données amendées.
+
+   B. Qualification des régimes de protection juridique.
+
+      Les données sont classées selon quatre niveaux de sensibilité, allant du niveau faible comme l'open data jusqu'au niveau critique, qui comprend les données classifiées, les données à diffusion restreinte, les dossiers médicaux et les décisions de justice non publiées.
+
+      Pour les données de niveau critique, le régime juridique repose sur le code de la défense, le RGPD en son article neuf et le secret professionnel, imposant des obligations de chiffrement et le recours à des prestataires agréés.
+
+      Les données de niveau élevé, comme les données personnelles, les données procédurales de justice et les contrats stratégiques, sont soumises au RGPD, au CRPA et à la loi SREN, nécessitant des clauses interdisant la réutilisation par les fournisseurs.
+
+      Le niveau moyen concerne les données administratives internes soumises aux règles internes de sécurité et à la déontologie, tandis que le niveau faible concerne les données publiques comme celles de Légifrance.
+
+      La qualification SecNumCloud de l'ANSSI, ou équivalente, est obligatoire pour les systèmes d'IA traitant des données sensibles pour les personnes morales relevant de l'article trente et un de la loi SREN.
+
+      Les exigences de protection peuvent se cumuler lorsque le système intègre plusieurs catégories de données relevant de régimes juridiques distincts.
+
+   C. Gouvernance des données et conformité au règlement IA.
+
+      Le règlement 2024/1689 du treize juin deux mille vingt-quatre impose une gouvernance des données adaptée pour les IA à haut risque afin de garantir la qualité, la représentativité et la fiabilité des jeux de données.
+
+      Cette gouvernance doit assurer le respect de la vie privée, la transparence, l'explicabilité du traitement et l'absence de biais ou de discrimination, ainsi qu'un développement durable. Les dates d'application diffèrent selon la qualification du système.
+
+      Les administrations doivent également garantir le respect du droit des usagers face aux décisions automatisées, en application de l'article quatre-vingt-six du règlement IA, de l'article quarante-sept de la loi du six janvier mille neuf cent soixante-dix-huit, de l'article vingt-deux du RGPD et des articles L. trois cent onze-3-1 et suivants du CRPA.
+
+      L'acheteur doit traduire ces enjeux de sécurisation en exigences opérationnelles dans le CCTP et le RC, tout en assurant un suivi de l'exécution du marché pour tracer les évolutions du système.
+
+      La mise en place d'une gouvernance efficace nécessite d'associer les services métiers, techniques et juridiques pour définir les critères de qualité et de protection des données.
+
+V. OUTILS PRATIQUES POUR L'ACHETEUR.
+
+   A. Questionnaire d'expression de besoin pour les prescripteurs.
+
+      Les questions du socle sont à renseigner quelle que soit la sensibilité de l'achat, les autres selon le besoin. Le questionnaire doit être complété en amont de la phase de sourçage et visé par les services métiers, la DSI, la direction juridique et le DPO. Il permet d'identifier les exigences fonctionnelles, les contraintes techniques et les niveaux de sécurisation attendus.
+
+      Les prescripteurs doivent décrire précisément le cas d'usage, les tâches à accomplir comme la génération ou la classification, et la nature du résultat attendu. Il est crucial de définir ce que le système ne doit pas faire et de préciser si une validation humaine est nécessaire.
+
+      La définition du besoin doit inclure une estimation de la volumétrie des données et leur structure comme les formats Excel, SQL ou JSON. L'acheteur doit également qualifier le niveau de risque du SIA au sens du règlement IA, qu'il soit à haut risque ou à risque limité.
+
+      Le document doit intégrer les aspects de cybersécurité en précisant les mesures de protection souhaitées et les référentiels de certification comme SecNumCloud ou ISO vingt-sept mille un. Il faut aussi prévoir les modalités de gestion des droits d'accès et de conservation des données.
+
+   B. Questionnaire de sourçage pour les fournisseurs.
+
+      Il distingue les questions du socle, celles posées selon le besoin et celles d'exécution, facultatives au stade du sourçage. Ce n'est ni un cahier des charges ni une liste uniforme d'exigences contractuelles. Ce questionnaire sert d'outil de dialogue technique pour évaluer les capacités des fournisseurs sur les enjeux juridiques, la souveraineté et la maîtrise des risques. Il doit être adapté selon la sensibilité des données et la criticité du système d'information.
+
+      La présentation de la société doit permettre d'identifier la structure juridique, le pays d'implantation et l'actionnariat principal. L'acheteur doit notamment vérifier la répartition géographique des investisseurs et le rattachement éventuel à un groupe.
+
+      Le fournisseur doit préciser si sa solution est une IA à usage général ou si elle est soumise au règlement sur la cyberrésilience, CRA.
+
+      Les modalités d'hébergement doivent être explicitées, qu'il s'agisse de cloud mutualisé, de cloud dédié ou d'une infrastructure on premise. L'acheteur doit vérifier si l'inférence est exécutée sur l'infrastructure du fournisseur ou sur celle de l'administration.
+
+      La tarification doit être détaillée pour les phases de build et de run, en incluant les coûts liés aux tokens ou aux API. Les fournisseurs peuvent préciser si une montée en charge rapide permettrait une tarification dégressive.
+
+   C. Évaluation de la cybersécurité et de la réversibilité.
+
+      L'évaluation de la cybersécurité repose sur l'analyse du système de gestion des identités, de l'authentification MFA et de la segmentation des accès. Il est nécessaire de vérifier les modalités de journalisation, de traçabilité et de supervision des incidents.
+
+      La protection contre les lois à portée extraterritoriale, comme le CLOUD Act de deux mille dix-huit, est un enjeu majeur pour la souveraineté des données. L'acheteur doit s'assurer de la localisation géographique des composants et des flux de données.
+
+      La réversibilité doit être anticipée pour garantir la maîtrise de l'acheteur en cas de changement de modèle ou d'hébergeur. Cela inclut les modalités techniques d'exportation des données, des prompts et des modèles entraînés.
+
+      L'interopérabilité doit être vérifiée via les protocoles techniques permettant la connexion avec les outils métiers existants. L'utilisation de standards ouverts comme les API REST ou OpenAPI est un critère important pour faciliter ces échanges.
+
+   D. Types de tâches et limites.
+
+      L'annexe un distingue la prédiction, la classification, la détection, l'optimisation, l'IA générative et l'IA agentique.
+
+      Les prédictions dépendent de la qualité des données historiques, la classification demande une supervision humaine et la détection des réévaluations fréquentes.
+
+      L'IA générative expose aux hallucinations et impose de valider les sorties avant diffusion. L'agentique exige un contrôle humain et une gestion fine des permissions.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre le modèle IA qui est une brique statistique de base avec le système IA qui est la mise en œuvre opérationnelle incluant une interface et des règles métier.
+
+      L'acheteur doit éviter de recourir à l'IA par simple effet d'innovation si une automatisation classique comme la RPA est plus frugale, prévisible et moins coûteuse.
+
+      Une confusion fréquente existe entre les modèles et les solutions comme Le Chat ou Claude qui sont des systèmes s'appuyant sur des modèles sous-jacents.
+
+      La distinction entre IA générative et non-générative est cruciale car les premières sont polyvalentes tandis que les secondes sont conçues pour des tâches précises et critiques.
+
+      L'achat d'un système IA nécessite de distinguer l'accès via une API grand public de l'utilisation d'une API dédiée pour mieux maîtriser la sécurité des données.
+
+      Le guide désigne le règlement sur la cyberrésilience par un numéro et une date inexacts. Il s'agit du règlement 2024/2847 du vingt-trois octobre deux mille vingt-quatre.
+
+      Le guide annonce la fiche sur les exigences réglementaires pour janvier deux mille vingt-six dans une note et janvier deux mille vingt-sept dans une autre. Publié en novembre deux mille vingt-six, il vise nécessairement janvier deux mille vingt-sept.
+
+      Il emploie la mention Très Secret Défense, remplacée par Très Secret depuis le premier juillet deux mille vingt et un.
+
+EXEMPLES CITÉS.
+
+      Le règlement 2024/1689 du treize juin deux mille vingt-quatre établit une distinction essentielle entre le modèle IA et le système IA pour définir l'objet de l'achat.
+
+      L'article seize de la loi n° 2016-1321 du sept octobre deux mille seize pour une République numérique impose aux administrations de préserver la maîtrise de leurs systèmes d'information.
+
+      Le cloud interministériel propose deux offres distinctes à la date de publication, à savoir Nubo opérée par la DGFiP et Pi opérée par le ministère de l'Intérieur.
+
+      Le CLOUD Act de deux mille dix-huit est cité comme un risque de lois à portée extra-territoriale pouvant contraindre les fournisseurs américains à divulguer des informations.
+
+      L'exemple de l'outil de synthèse de courriers montre qu'une administration doit tester l'offre mutualisée de l'État avant d'envisager l'achat d'une solution sur mesure.

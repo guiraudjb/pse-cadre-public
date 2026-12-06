@@ -128,6 +128,34 @@ V. LES FOCUS THÉMATIQUES.
 
       Les API partagent le strict nécessaire, séparent administration et usage courant, journalisent les échanges et désactivent les anciennes versions non sûres.
 
+VI. LES SANCTIONS DE SÉCURITÉ DE NOVEMBRE 2026.
+
+   A. Dix sanctions contre des collectivités, 9 novembre 2026.
+
+      La CNIL a prononcé dix sanctions simplifiées à l'encontre de collectivités territoriales et d'un établissement public, avec des amendes de 3 000 à 20 000 euros, ce dernier montant étant le maximum légal de cette procédure.
+
+      Les manquements portent notamment sur l'absence d'authentification multifacteur des administrateurs, les accès permanents ou partagés des prestataires, une journalisation incomplète ou non exploitée, un cloisonnement insuffisant du réseau, des systèmes obsolètes et des mots de passe faibles ou transmis en clair.
+
+      Plusieurs téléservices n'avaient pas fait l'objet de l'homologation de sécurité exigée par le RGS.
+
+      Plusieurs collectivités n'avaient pas réalisé d'analyse d'impact avant d'installer une vidéoprotection sur la voie publique.
+
+      La CNIL consacre en 2026 la moitié de ses contrôles et actions répressives à la sécurité des données.
+
+   B. Mots de passe conservés en clair, 5 millions d'euros.
+
+      Par délibération SAN-2026-016 du 12 novembre 2026, la CNIL a infligé 5 millions d'euros d'amende à une société, non nommée, qui conservait en clair les mots de passe de ses espaces clients et laissait plusieurs salariés partager les mêmes identifiants.
+
+      Seuls des comptes individuels permettent la traçabilité des accès, notamment lors d'un incident.
+
+      La société conservait aussi plus de dix ans les données de son formulaire de contact, ce qui constitue un manquement à l'article 5-1-e du RGPD.
+
+   C. Procédure simplifiée.
+
+      La CNIL a prononcé 38 nouvelles sanctions simplifiées depuis juin 2026, soit 61 depuis début 2026, pour les cookies, la sécurité, la prospection commerciale et le défaut de coopération.
+
+      La fonction de hachage SHA-1 y est jugée non conforme à l'état de l'art.
+
 POINTS D'ATTENTION.
 
       Le hachage n'est pas du chiffrement : une empreinte rapide peut être retrouvée par essais systématiques.

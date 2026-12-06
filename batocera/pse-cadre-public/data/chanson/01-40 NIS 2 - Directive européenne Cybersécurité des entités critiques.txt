@@ -1,56 +1,53 @@
-TITRE : NIS Deux Résilience
+TITRE : NIS 2 Riddim
 
 [Intro]
-Écoute l'Europe qui se protège
-Réseaux, systèmes, un niveau commun s'élève
-NIS deux, NIS deux, la cybersécurité
+Écoute la directive pour la sécurité,
+Cybersécurité pour toute l'Europe, la liberté.
 
 [Couplet 1]
-Entité essentielle, entité importante
-Energie, santé, transport, la liste s'allonge
-Vingt-quatre heures pour la première alerte
-Soixante-douze heures le rapport se concerte
-
-Le CSIRT surveille jour et nuit
-La stratégie nationale prend son essor aussi
-Gestion des risques, chaîne d'approvisionnement
-Chiffrement, hygiène, tout est important
+La disponibilité et l'intégrité sont la clé,
+Contre les cybermenaces pour tout protéger.
+Les entités essentielles et importantes sont visées,
+Moyennes ou grandes entreprises, elles sont concernées.
+L'énergie et la santé dans les secteurs critiques,
+Sont sous la surveillance des autorités politiques.
+Les organes de direction doivent bien se former,
+Pour que les risques puissent être maîtrisés.
 
 [Refrain]
-NIS deux, NIS deux, résilience commune
-Organe de direction, responsabilité, aucune excuse
-NIS deux, NIS deux, le réseau protégé
-Dix millions d'amende pour qui ne respecte pas
+NIS deux, protège nos réseaux et nos données,
+Gestion des risques pour ne pas être déstabilisés.
+Signalement rapide pour éviter le chaos,
+La cybersécurité devient notre nouveau drapeau.
 
 [Couplet 2]
-Réseau des CSIRT échange les alertes
-EU-CyCLONe coordonne la crise ouverte
-Groupe de coopération entre les nations
-ENISA garde la base des vulnérabilités, attention
-
-Supervision ex ante pour les essentielles
-Ex post pour les autres, moins formelle
-Dix-sept avril, la liste est publiée
-Dix-sept octobre, tout doit être transposé
+Vingt-quatre heures pour l'alerte précoce et le signal,
+Soixante-douze heures pour le rapport initial.
+Un mois pour le rapport final et les détails,
+Pour que face à l'incident, rien ne nous déraille.
+Les amendes sont lourdes pour les entités essentielles,
+Dix millions d'euros ou deux pourcent du chiffre mondial.
+Pour les importantes, sept millions ou un virgule quatre,
+C'est la rigueur de la loi pour éviter le désastre.
 
 [Refrain]
-NIS deux, NIS deux, résilience commune
-Organe de direction, responsabilité, aucune excuse
-NIS deux, NIS deux, le réseau protégé
-Dix millions d'amende pour qui ne respecte pas
+NIS deux, protège nos réseaux et nos données,
+Gestion des risques pour ne pas être déstabilisés.
+Signalement rapide pour éviter le chaos,
+La cybersécurité devient notre nouveau drapeau.
 
 [Pont]
-Formation obligatoire pour les dirigeants
-Fournisseurs à risque, on les évalue avant
-Certification européenne encouragée
-Normes harmonisées pour avancer
+L'ENISA et les CSIRT travaillent en coopération,
+Pour gérer les crises et la vulnérabilité en action.
+La chaîne d'approvisionnement doit être sous contrôle,
+Pour que la sécurité joue son plus grand rôle.
 
 [Refrain final]
-NIS deux, l'Union se renforce
-Cybersécurité, notre meilleure force
-NIS deux, résilience commune
-Jusqu'au bout du réseau, jusqu'à la lune
+NIS deux, protège nos réseaux et nos données,
+Gestion des risques pour ne pas être déstabilisés.
+Signalement rapide pour éviter le chaos,
+La cybersécurité devient notre nouveau drapeau.
 
 [Outro]
-NIS deux, réseau protégé
-One love, one network, oh yeah...
+Transposition d'ici octobre deux mille vingt-quatre,
+Cybersécurité, pour un avenir plus clair.

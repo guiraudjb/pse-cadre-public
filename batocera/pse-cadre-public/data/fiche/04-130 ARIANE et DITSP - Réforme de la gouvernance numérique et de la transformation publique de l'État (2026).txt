@@ -1,14 +1,14 @@
-ARIANE ET DITSP, LA RÉFORME DE LA GOUVERNANCE NUMÉRIQUE ET DE LA TRANSFORMATION PUBLIQUE DE L'ÉTAT, ANNONCES DU 30 AVRIL 2026 ET PROJETS DE DÉCRET D'OCTOBRE 2026.
+ARIANE ET DITSP, LA RÉFORME DE LA GOUVERNANCE NUMÉRIQUE ET DE LA TRANSFORMATION PUBLIQUE DE L'ÉTAT, ANNONCES DU 30 AVRIL 2026 ET DÉCRETS DU 26 NOVEMBRE 2026.
 
 LEXIQUE COMPLET.
 
-      La DINUM, direction interministérielle du numérique, est la direction des systèmes d'information de l'État, placée auprès du Premier ministre, appelée à devenir ARIANE.
+      La DINUM, direction interministérielle du numérique, est la direction des systèmes d'information de l'État, transformée en ARIANE au 1er janvier 2027 par le décret n° 2026-1087 du 26 novembre 2026.
 
-      ARIANE est l'Autorité nationale pour l'intelligence artificielle et le numérique de l'État, nom futur de la DINUM, parfois présentée comme Autorité référente pour l'intelligence artificielle et le numérique de l'État.
+      ARIANE est le nom usuel de l'autorité de référence de l'intelligence artificielle et du numérique de l'État, dénomination retenue par le décret, après les appellations provisoires d'autorité nationale ou d'autorité référente.
 
       La DITP, direction interministérielle de la transformation publique, coordonne la transformation publique et l'amélioration des services rendus aux usagers.
 
-      La DITSP, direction interministérielle de la transformation et des services publics, est le nom futur de la DITP, également annoncée sous le nom de direction des services publics.
+      La DITSP, direction interministérielle de la transformation et des services publics, réunit la DITP et une partie des services de la DINUM au 1er janvier 2027, en application du décret n° 2026-1096 du 26 novembre 2026.
 
       L'ANTS, Agence nationale des titres sécurisés, a subi en avril 2026 la cyberattaque qui a déclenché la réforme.
 
@@ -90,7 +90,9 @@ III. DE LA FUSION À DEUX RÉFORMES DISTINCTES.
 
       Les projets de décret et d'organigramme ont été présentés en comité social d'administration les 14 et 15 octobre 2026.
 
-      ARIANE doit prendre officiellement ses fonctions le 1er janvier 2027.
+      Le décret n° 2026-1087, relatif à ARIANE, vise l'avis du comité social d'administration du 15 octobre 2026, et le décret n° 2026-1096, relatif à la DITSP, l'avis du comité social unique d'administration centrale des ministères économiques et financiers du 3 novembre 2026.
+
+      Les deux décrets, datés du 26 novembre 2026, entrent en vigueur le 1er janvier 2027.
 
 IV. ARIANE, LA NOUVELLE AUTORITÉ DU NUMÉRIQUE DE L'ÉTAT.
 
@@ -100,25 +102,51 @@ IV. ARIANE, LA NOUVELLE AUTORITÉ DU NUMÉRIQUE DE L'ÉTAT.
 
       Sa mission principale est de constituer un socle numérique interministériel unifié, alors que les systèmes d'information de l'État restent trop fragmentés.
 
-   B. La validation des nominations ministérielles.
+   B. Les liens avec les directeurs du numérique ministériels.
 
-      Selon le projet de décret, le directeur d'ARIANE validera les nominations des responsables numériques ministériels pour garantir une cohérence globale de la gouvernance du numérique public.
+      Le projet de décret prévoyait que le directeur d'ARIANE valide les nominations des responsables numériques ministériels. Cette mesure ne figure pas dans le décret publié.
 
-      Cette mesure est contestée par d'anciens directeurs du numérique, qui y voient une mise sous tutelle, la DGAFP ne validant pas, par comparaison, les DRH ministériels.
+      Elle avait été contestée par d'anciens directeurs du numérique, qui y voyaient une mise sous tutelle. L'article 4 du décret prévoit à la place que le directeur d'ARIANE anime leur réseau et transmet à leur supérieur hiérarchique, pour l'évaluation annuelle, son appréciation sur la mise en œuvre de la stratégie interministérielle du numérique et de l'intelligence artificielle.
 
       Les directeurs du numérique restent nommés en Conseil des ministres, après avis d'un comité présidé par le secrétaire général du Gouvernement.
 
       Les ministères et leurs directions du numérique restent maîtres de leurs choix d'infrastructures, mais dans un cadre homogène.
 
-   C. Une organisation en secrétariat général.
+   C. L'organisation annoncée avant le décret.
 
-      ARIANE prendra la forme d'un secrétariat général composé de six sous-directions, qui remplacent les six départements de la DINUM.
+      Selon le projet d'organigramme rapporté par la presse, ARIANE prendrait la forme d'un secrétariat général composé de six sous-directions, qui remplaceraient les six départements de la DINUM. Le décret ne fixe pas cette organisation interne.
 
       Parmi elles figurent l'expertise technique, qui fixe les normes des projets numériques, et le réseau interministériel de l'État, chargé des infrastructures interministérielles.
 
       Figurent aussi les projets numériques de l'État, comme FranceConnect ou La Suite numérique, la stratégie numérique à trois à dix ans, et la régulation, chargée des audits de projets et des politiques d'achat.
 
-      Deux instances consultatives l'entoureront : un conseil scientifique d'experts en intelligence artificielle, économie, cyber et droit, et un conseil éthique, nommés pour trois à cinq ans.
+      Deux instances consultatives, que le décret ne mentionne pas, l'entoureraient : un conseil scientifique d'experts en intelligence artificielle, économie, cyber et droit, et un conseil éthique, nommés pour trois à cinq ans.
+
+   D. Le statut et les missions fixés par le décret.
+
+      ARIANE est une direction d'administration centrale placée sous l'autorité du Premier ministre et l'autorité technique interministérielle du numérique et de l'intelligence artificielle de l'État.
+
+      Elle garantit la cohérence du système d'information et de communication non classifié de l'État, l'article 2 lui confiant vingt et une missions.
+
+      Elle élabore la stratégie et la doctrine technique, en y incluant les prescriptions de l'ANSSI, et définit l'urbanisation, les architectures de référence, les standards et les prescriptions techniques.
+
+      Elle pilote la mutualisation, contrôle, valide et accompagne les grands projets numériques, et veille à la souveraineté du système d'information de l'État par la réduction de ses dépendances.
+
+      Elle coordonne la politique de la donnée, des algorithmes et des codes sources et administre le portail unique des informations publiques.
+
+      Elle est consultée avec la direction du budget sur les trajectoires d'emplois, de crédits et d'investissements numériques, pilote la filière professionnelle du numérique et appuie la direction des achats de l'État.
+
+      Elle conçoit et opère les infrastructures et services partagés, dont le réseau interministériel de l'État.
+
+      Son directeur exerce la fonction de directeur technique du numérique et de l'intelligence artificielle de l'État et celle d'administrateur général des données, des algorithmes et des codes source.
+
+   E. Le recours obligatoire aux services partagés.
+
+      L'article 4 bis ajouté au décret du 25 octobre 2019 rend obligatoire le recours des services de l'État aux infrastructures et services partagés dont la liste est fixée par le directeur d'ARIANE, pour les besoins qu'ils couvrent.
+
+      Une dérogation suppose une demande motivée de l'administration et une décision motivée du directeur, pour une durée limitée et, le cas échéant, avec une trajectoire de convergence.
+
+      Elle est accordée lorsque le service ne satisfait pas aux exigences de sécurité, de confidentialité ou de disponibilité applicables à l'administration concernée.
 
 V. LA DITSP, DIRECTION DE LA TRANSFORMATION ET DES SERVICES PUBLICS.
 
@@ -134,7 +162,7 @@ V. LA DITSP, DIRECTION DE LA TRANSFORMATION ET DES SERVICES PUBLICS.
 
       La DITSP coordonne l'action des ministères en matière de transformation publique, au service des usagers, des citoyens et, pour la première fois, des entreprises.
 
-      Son rôle sur les opérateurs est renforcé : elle est associée et donne son avis sur les objectifs de gestion, de performance et de qualité de service des contrats pluriannuels.
+      Le projet de décret renforçait son rôle sur les opérateurs, avec un avis sur les objectifs de leurs contrats pluriannuels. Cette mesure ne figure pas dans le décret publié.
 
       Elle continue d'animer la modernisation de la gestion publique avec la direction du Budget, la DGFiP et la DGAFP, ainsi que les audits et évaluations avec les corps d'inspection.
 
@@ -144,19 +172,29 @@ V. LA DITSP, DIRECTION DE LA TRANSFORMATION ET DES SERVICES PUBLICS.
 
       Le service de conseil interne confirme l'agence de conseil interne de l'État créée en 2024.
 
-      Le projet de décret ne modifie pas le pilotage du réseau France Services, qui reste à l'ANCT.
+      Le décret ne mentionne pas le pilotage du réseau France Services, que le projet laissait à l'ANCT.
+
+   D. Le statut fixé par le décret.
+
+      La DITSP est placée sous l'autorité du ministre chargé de la réforme de l'État et dirigée par le délégué interministériel à la transformation et aux services publics, lui-même placé sous l'autorité du Premier ministre.
+
+      Le comité interministériel de la transformation publique réunit l'ensemble des membres du Gouvernement, sous la présidence du Premier ministre ou, par délégation, du ministre chargé de la réforme de l'État. Le délégué en assure le secrétariat.
+
+      Les décrets du 21 septembre 2015 relatif à la DITP et du 20 novembre 2017 relatif au comité interministériel et au délégué sont abrogés.
 
 POINTS D'ATTENTION.
 
       La fusion DINUM et DITP annoncée le 30 avril 2026 a été abandonnée au profit de deux réformes distinctes.
 
-      ARIANE valide les nominations des responsables numériques ministériels, pas celles des RSSI.
+      Le décret publié ne donne pas à ARIANE la validation des nominations, mais une appréciation transmise pour l'évaluation annuelle des directeurs du numérique.
 
-      C'est ARIANE qui devient un secrétariat général à six sous-directions.
+      Le recours aux services partagés listés par le directeur d'ARIANE est obligatoire, sauf dérogation motivée et limitée dans le temps.
+
+      Les six sous-directions, les conseils consultatifs et les effectifs transférés proviennent de la presse d'octobre 2026, et non des décrets.
 
       L'ANSSI reste hors de la réforme et rattachée au SGDSN.
 
-      Ces éléments proviennent de projets de décret rapportés par la presse en octobre 2026 et doivent être confirmés par les décrets publiés.
+      ARIANE relève du Premier ministre, alors que la DITSP relève du ministre chargé de la réforme de l'État.
 
 EXEMPLES CITES.
 

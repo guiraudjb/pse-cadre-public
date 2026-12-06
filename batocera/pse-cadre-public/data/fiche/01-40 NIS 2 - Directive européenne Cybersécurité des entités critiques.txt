@@ -170,6 +170,14 @@ VI. DISPOSITIONS FINALES.
 
       La Commission réexaminera le fonctionnement de la directive au plus tard le 17 octobre 2027 et tous les 36 mois par la suite.
 
+   C. État de la transposition française au 30 novembre 2026.
+
+      La directive devait être transposée au plus tard le 17 octobre 2024.
+
+      Le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité, dit loi Résilience, transpose les directives NIS 2 et REC et adapte le droit français au règlement DORA.
+
+      Selon la presse, l'Assemblée nationale l'a adopté en première lecture le 17 novembre 2026, par 464 voix pour, 64 contre et 16 abstentions. Restent la commission mixte paritaire, l'adoption définitive, la promulgation et les décrets d'application.
+
 POINTS D'ATTENTION.
 
       La responsabilité des organes de direction est personnelle et directe concernant la validation et la supervision des mesures de cybersécurité.

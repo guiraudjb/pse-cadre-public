@@ -25,3 +25,5 @@
 "Cryptographie ?","SHA-2/3, AES, RSA ≥ 2 048 bits ; jamais DES, 3DES, MD5, SHA-1."
 "Cloud ?","Sécurité partagée ; chiffrer au repos et en transit ; SecNumCloud pour le sensible."
 "IA et API ?","IA : qualité des données, documentation. API : minimisation, séparation admin, journaux."
+"Sanctions CNIL de collectivités (9 novembre 2026) ?","Dix, de 3 000 à 20 000 € : MFA absente, accès prestataires, journalisation, cloisonnement, obsolescence, mots de passe, homologation RGS, AIPD vidéoprotection."
+"SAN-2026-016 ?","5 M€, 12 novembre 2026 : mots de passe clients en clair, comptes partagés, conservation excessive."

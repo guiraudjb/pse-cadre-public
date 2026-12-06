@@ -1,0 +1,53 @@
+TITRE : Algorithmes et Libertés Riddim
+
+[Intro]
+Écoute la vibration de la donnée et du droit,
+Pour que l'administration ne nous fasse pas perdre la foi.
+
+[Couplet 1]
+L'action publique change avec le big data et l'IA,
+L'algorithme est une recette, un code qui nous guidera.
+Les algorithmes fermés suivent des règles écrites par l'humain,
+Mais les apprenants créent leurs propres chemins demain.
+Le machine learning tire des infos de l'entraînement,
+Le deep learning utilise des neurones en mouvement.
+L'AI Act de deux mille vingt-quatre arrive en puissance,
+Pour encadrer les systèmes et protéger la confiance.
+
+[Refrain]
+Vigilance sur les biais et l'automatisation,
+L'humain doit rester maître de la décision.
+Transparence et explicabilité pour tous les citoyens,
+Contre la discrimination, levons nos mains.
+
+[Couplet 2]
+Le RGPD et la Cnil veillent sur nos données,
+Le CRPA codifie les droits des administrés.
+La Dinum et Etalab pilotent la stratégie de l'État,
+Mais attention au biais d'automatisation, ce combat.
+L'agent ne doit pas être un simple amortisseur moral,
+Si l'intervention humaine n'est que symbolique et fatale.
+L'agence AMS en Autriche en deux mille dix-neuf a montré,
+Que les scores peuvent discriminer sans aucun émoi.
+
+[Refrain]
+Vigilance sur les biais et l'automatisation,
+L'humain doit rester maître de la décision.
+Transparence et explicabilité pour tous les citoyens,
+Contre la discrimination, levons nos mains.
+
+[Pont]
+L'applicabilité directe est le nouveau critère,
+Pour distinguer l'aide à la décision de la décision entière.
+Pas de décisions automatisées sur les données sensibles,
+Pour que la justice et les droits restent accessibles.
+
+[Refrain final]
+Vigilance sur les biais et l'automatisation,
+L'humain doit rester maître de la décision.
+Transparence et explicabilité pour tous les citoyens,
+Contre la discrimination, levons nos mains.
+
+[Outro]
+Respecte le code source et la loi Informatique et Libertés,
+Pour une République numérique de justice et de vérité.

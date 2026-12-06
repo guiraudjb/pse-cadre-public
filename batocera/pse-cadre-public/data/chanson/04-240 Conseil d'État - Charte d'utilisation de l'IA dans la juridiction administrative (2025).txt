@@ -1,0 +1,53 @@
+TITRE : Charte Administrative Riddim
+
+[Intro]
+Écoute le Conseil d'État qui donne la direction,
+Pour l'intelligence artificielle et la juridiction.
+
+[Couplet 1]
+Le treize juin deux mille vingt-quatre est la date du RIA,
+Avec le RGPD et la loi informatique et libertés en loi.
+Le SIA peut créer du texte ou bien des images,
+Mais l'IA générative n'est pas un juge de passage.
+L'article vingt-deux du RGPD protège tes droits,
+Contre les décisions automatisées qui dictent leur loi.
+L'article quarante-sept de la loi de mille neuf cent soixante-dix-huit,
+Interdit l'évaluation de la personnalité par le traitement de données.
+
+[Refrain]
+L'humain garde le contrôle et le raisonnement,
+L'IA est un outil, pas un décideur de jugement.
+Vérifie chaque donnée pour éviter l'hallucination,
+Garde ton autonomie avec toute ton attention.
+
+[Couplet 2]
+Attention au biais d'ancrage ou de confirmation,
+Au biais d'apprentissage et de discrimination.
+L'hallucination invente des textes ou des jurisprudences,
+Vérifie systématiquement pour éviter les erreurs d'usage.
+Un prompt consomme dix fois plus qu'un moteur de recherche,
+En électricité, l'impact environnemental est une tâche.
+Ne verse jamais de secret ou de données de santé,
+Dans un chatbot externe pour protéger la confidentialité.
+
+[Refrain]
+L'humain garde le contrôle et le raisonnement,
+L'IA est un outil, pas un décideur de jugement.
+Vérifie chaque donnée pour éviter l'hallucination,
+Garde ton autonomie avec toute ton attention.
+
+[Pont]
+L'ANSSI donne les règles pour la sécurité,
+La CEPEJ guide vers la justice et la vérité.
+Pour les projets internes le risque est très limité,
+Comme l'anonymisation pour la juridiction administrative.
+
+[Refrain final]
+L'humain garde le contrôle et le raisonnement,
+L'IA est un outil, pas un décideur de jugement.
+Vérifie chaque donnée pour éviter l'hallucination,
+Garde ton autonomie avec toute ton attention.
+
+[Outro]
+Respecte la charte de décembre deux mille vingt-cinq,
+Pour une justice sereine et un esprit critique.

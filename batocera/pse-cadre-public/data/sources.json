@@ -300,5 +300,29 @@
    "pages": 2,
    "taille": 80741
   }
+ ],
+ "04-290 CNCP et DAJ - Guide pratique des achats d'IA, volet 1, préparer son achat (2026)": [
+  {
+   "fichier": "source/daj-guide-achats-ia-2026.pdf",
+   "titre": "CNCP et DAJ - Guide pratique des achats d'IA, volet 1, préparer son achat (2026)",
+   "pages": 42,
+   "taille": 1142489
+  }
+ ],
+ "04-300 CNIL et HAS - IA en contexte de soins, accompagner le bon usage (2026)": [
+  {
+   "fichier": "source/cnil-has-ia-soins-2026.pdf",
+   "titre": "CNIL et HAS - IA en contexte de soins, accompagner le bon usage (2026)",
+   "pages": 99,
+   "taille": 1291089
+  }
+ ],
+ "04-310 Cour des comptes - Les entrepôts de données de santé hospitaliers (2026)": [
+  {
+   "fichier": "source/ccomptes-edsh-2026.pdf",
+   "titre": "Cour des comptes - Les entrepôts de données de santé hospitaliers (2026)",
+   "pages": 121,
+   "taille": 2913777
+  }
  ]
 }

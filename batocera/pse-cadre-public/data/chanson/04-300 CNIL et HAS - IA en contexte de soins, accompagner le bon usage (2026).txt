@@ -1,0 +1,53 @@
+TITRE : L'IA EN SOINS Riddim
+
+[Intro]
+Écoute la vibration de la HAS et de la CNIL,
+Pour un usage de l'intelligence artificielle sans péril.
+
+[Couplet 1]
+Le RIA de juin deux mille vingt-quatre fixe les règles,
+Pour les systèmes d'intelligence artificielle qui nous appellent.
+Le déploiement arrive par étapes, faut bien s'organiser,
+Le deux août deux mille vingt-six pour la majorité, faut s'adapter.
+Le deux décembre deux mille vingt-sept pour le haut risque annexe trois,
+Le deux août deux mille vingt-huit pour l'annexe un, c'est la loi.
+Soixante-cinq pour cent des cent dix établissements publics,
+Utilisent déjà des systèmes en production, c'est le flux qui s'établit.
+
+[Refrain]
+Supervision humaine, c'est la clé du chemin,
+Le professionnel reste maître de son propre destin.
+Ne laisse pas l'algorithme dicter ta décision,
+Garde ton jugement pour la sécurité des patients en action.
+
+[Couplet 2]
+Le cahier des charges doit préciser la finalité,
+Le statut de dispositif médical ou de DMDIV, avec clarté.
+Le contrat prévoit la SLA et la maintenance nécessaire,
+Pour éviter l'indisponibilité et rester exemplaire.
+Le RGPD protège les données et la vie privée,
+Le responsable de traitement doit être bien encadré.
+Le dossier patient se garde vingt ans, c'est le CSP,
+Depuis le dernier séjour ou la dernière consultation passée.
+
+[Refrain]
+Supervision humaine, c'est la clé du chemin,
+Le professionnel reste maître de son propre destin.
+Ne laisse pas l'algorithme dicter ta décision,
+Garde ton jugement pour la sécurité des patients en action.
+
+[Pont]
+Attention au biais de surconfiance et d'automatisation,
+Ou à l'IA fantôme qui crée une mauvaise situation.
+L'algorithmovigilance surveille le modèle en continu,
+Pour éviter les erreurs et les biais qui sont imprévus.
+
+[Refrain final]
+Supervision humaine, c'est la clé du chemin,
+Le professionnel reste maître de son propre destin.
+Ne laisse pas l'algorithme dicter ta décision,
+Garde ton jugement pour la sécurité des patients en action.
+
+[Outro]
+Respecte la notice et le jugement clinique,
+Pour une médecine sûre et une pratique éthique.

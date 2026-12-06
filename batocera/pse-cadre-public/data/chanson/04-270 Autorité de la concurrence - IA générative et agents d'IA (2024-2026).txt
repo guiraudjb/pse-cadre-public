@@ -1,0 +1,53 @@
+TITRE : IA Riddim
+
+[Intro]
+Écoute le rythme de la machine qui s'éveille,
+De l'entraînement jusqu'à l'inférence sans pareille.
+
+[Couplet 1]
+L'entraînement fixe les poids du modèle de fondation,
+Puis l'inférence crée du contenu avec précision.
+Les GPU de Nvidia sont les moteurs du calcul,
+Pour les LLM, le besoin de puissance est brutal.
+Alphabet et Microsoft sont intégrés verticalement,
+Sur toute la chaîne de valeur, ils mènent le mouvement.
+De l'amont avec les puces jusqu'à l'aval des services,
+Les hyperscalers contrôlent les nuages et les récits.
+
+[Refrain]
+Générative ou agentique, l'IA change le destin,
+Entre puissance de calcul et nouveaux chemins.
+Attention aux barrières et aux monopoles de demain,
+Pour une concurrence saine, traçons le bon chemin.
+
+[Couplet 2]
+L'IA agentique raisonne et planifie en autonomie,
+Orchestrant les tâches sans l'humain pour seule vie.
+Le commerce agentique automatise le parcours d'achat,
+Mais le trafic vers les marchands reste encore très bas.
+Moins de cinq pour cent en France, c'est la réalité,
+Mais vingt-cinq pour cent en deux mille trente, c'est la probabilité.
+L'Autorité de la concurrence surveille les pratiques,
+Comme les recrutements d'équipes ou les liens de pacte.
+
+[Refrain]
+Générative ou agentique, l'IA change le destin,
+Entre puissance de calcul et nouveaux chemins.
+Attention aux barrières et aux monopoles de demain,
+Pour une concurrence saine, traçons le bon chemin.
+
+[Pont]
+Le DMA et le DSA imposent la transparence,
+L'AI Act en deux mille vingt-six impose la vigilance.
+Google paie soixante millions pour les données de Reddit,
+Pendant que les géants surveillent chaque petit crédit.
+
+[Refrain final]
+Générative ou agentique, l'IA change le destin,
+Entre puissance de calcul et nouveaux chemins.
+Attention aux barrières et aux monopoles de demain,
+Pour une concurrence saine, traçons le bon chemin.
+
+[Outro]
+Interopérabilité et standards ouverts pour tous,
+Pour que l'innovation ne soit pas un jeu de loups.
