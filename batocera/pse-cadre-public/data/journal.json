@@ -1,0 +1,246 @@
+{
+ "depot": "pse-cadre-public",
+ "genere": "2026-12-10",
+ "modules": [
+  {
+   "m": "00-10 ANSSI - Rapport d'incident sur les cyberattaques ayant touché la DGFiP (2026)",
+   "ajout": "2026-09-29",
+   "maj": "2026-10-07"
+  },
+  {
+   "m": "01-10 CRA - Règlement européen Cybersécurité des produits numériques",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "01-20 DATA ACT - Règlement européen Données et équité numérique",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "01-30 DSA - Règlement européen Services numériques et intermédiaires",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "01-40 NIS 2 - Directive européenne Cybersécurité des entités critiques",
+   "ajout": "2026-09-04",
+   "maj": "2026-12-06"
+  },
+  {
+   "m": "01-45 Référentiel Cyber France - Mesures de gestion des risques NIS 2",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "01-50 RGPD - Règlement européen Protection des données personnelles",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "01-55 CNIL - Guide de la sécurité des données personnelles et bilan cybersécurité 2025",
+   "ajout": "2026-09-24",
+   "maj": "2026-12-06"
+  },
+  {
+   "m": "01-60 DORA - Résilience opérationnelle numérique du secteur financier, notice ACPR et premier bilan 2025",
+   "ajout": "2026-09-24",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "01-65 Cybermalveillance - Obligations et responsabilités des collectivités locales en matière de cybersécurité",
+   "ajout": "2026-09-25",
+   "maj": "2026-10-09"
+  },
+  {
+   "m": "01-70 EUCC - Schéma européen de certification de cybersécurité fondé sur les critères communs",
+   "ajout": "2026-10-01",
+   "maj": "2026-10-01"
+  },
+  {
+   "m": "01-80 Commission européenne - Lignes directrices transparence IA (Art. 50)",
+   "ajout": "2026-11-15",
+   "maj": "2026-11-15"
+  },
+  {
+   "m": "01-90 Commission européenne - Transparence de l'IA, article 50 de l'AI Act, vue d'ensemble et systèmes interagissant avec les personnes (2026)",
+   "ajout": "2026-12-10",
+   "maj": "2026-12-10"
+  },
+  {
+   "m": "01-100 Commission européenne - Transparence de l'IA, marquage des contenus générés et code de bonnes pratiques (2026)",
+   "ajout": "2026-12-10",
+   "maj": "2026-12-10"
+  },
+  {
+   "m": "01-110 Commission européenne - Transparence de l'IA, hypertrucages, textes d'intérêt public et application de l'article 50 (2026)",
+   "ajout": "2026-12-10",
+   "maj": "2026-12-10"
+  },
+  {
+   "m": "02-10 RGESN - Référentiel national Écoconception des services numériques",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "02-20 RGAA 4.1.2 - Référentiel national Accessibilité des administrations",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "02-30 RGI 2.0 - Référentiel national Interopérabilité",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "02-40 RGS 2.0 - Référentiel national Sécurité",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "04-10 Accompagner et former les agents publics à l'IA",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "04-20 La Suite Numérique L'écosystème souverain de l'État français",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "04-50 Gouvernance et Résilience La Stratégie Cybersécurité 2026-2030",
+   "ajout": "2026-09-04",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "04-60 Guide d'usage de l'IA pour les agents publics de l'État",
+   "ajout": "2026-09-19",
+   "maj": "2026-09-24"
+  },
+  {
+   "m": "04-80 DITP - L'Assistant IA, bilan de l'expérimentation auprès des agents publics",
+   "ajout": "2026-10-01",
+   "maj": "2026-10-01"
+  },
+  {
+   "m": "04-90 CHAI - Guide d'audit des systèmes d'information, gouvernance, ITIL et COBIT",
+   "ajout": "2026-10-01",
+   "maj": "2026-10-01"
+  },
+  {
+   "m": "04-100 DINUM - Accompagnement et maîtrise des risques des grands projets numériques de l'État",
+   "ajout": "2026-10-01",
+   "maj": "2026-10-01"
+  },
+  {
+   "m": "04-110 Cour des comptes - La conduite des grands projets numériques de l'État (2020)",
+   "ajout": "2026-10-01",
+   "maj": "2026-10-01"
+  },
+  {
+   "m": "04-120 Lexique de la gouvernance des systèmes d'information, français et anglais",
+   "ajout": "2026-10-01",
+   "maj": "2026-10-01"
+  },
+  {
+   "m": "04-130 ARIANE et DITSP - Réforme de la gouvernance numérique et de la transformation publique de l'État (2026)",
+   "ajout": "2026-10-16",
+   "maj": "2026-12-06"
+  },
+  {
+   "m": "04-140 Cour des comptes - Les outils bureautiques et collaboratifs au sein de l'État (2026)",
+   "ajout": "2026-10-26",
+   "maj": "2026-10-26"
+  },
+  {
+   "m": "04-160 Commission de l'IA - IA, notre ambition pour la France (2024)",
+   "ajout": "2026-11-30",
+   "maj": "2026-11-30"
+  },
+  {
+   "m": "04-170 Cour des comptes - La stratégie nationale pour l'intelligence artificielle (2025)",
+   "ajout": "2026-11-30",
+   "maj": "2026-11-30"
+  },
+  {
+   "m": "04-180 IGF, IGAS et IGA - Le déploiement de l'IA dans les administrations publiques (2026)",
+   "ajout": "2026-11-30",
+   "maj": "2026-11-30"
+  },
+  {
+   "m": "04-190 OPECST - Où va l'IA, innovations et usages (2026)",
+   "ajout": "2026-11-30",
+   "maj": "2026-11-30"
+  },
+  {
+   "m": "04-200 Sénat - L'entreprise 5.0, impact de l'IA sur les entreprises (2026)",
+   "ajout": "2026-11-30",
+   "maj": "2026-11-30"
+  },
+  {
+   "m": "04-210 Sénat - L'empreinte environnementale de l'intelligence artificielle (2026)",
+   "ajout": "2026-11-30",
+   "maj": "2026-11-30"
+  },
+  {
+   "m": "04-220 Assemblée nationale - L'IA, l'éducation et la culture (2026)",
+   "ajout": "2026-11-30",
+   "maj": "2026-11-30"
+  },
+  {
+   "m": "04-230 Assemblée nationale - Groupe de travail sur l'IA, usages des députés et des collaborateurs (2026)",
+   "ajout": "2026-11-30",
+   "maj": "2026-11-30"
+  },
+  {
+   "m": "04-240 Conseil d'État - Charte d'utilisation de l'IA dans la juridiction administrative (2025)",
+   "ajout": "2026-11-30",
+   "maj": "2026-11-30"
+  },
+  {
+   "m": "04-250 Défenseur des droits - Algorithmes, systèmes d'IA et services publics (2024)",
+   "ajout": "2026-11-30",
+   "maj": "2026-11-30"
+  },
+  {
+   "m": "04-260 Cour des comptes - La CNIL, une montée en puissance inachevée (2026)",
+   "ajout": "2026-11-30",
+   "maj": "2026-11-30"
+  },
+  {
+   "m": "04-270 Autorité de la concurrence - IA générative et agents d'IA (2024-2026)",
+   "ajout": "2026-11-30",
+   "maj": "2026-11-30"
+  },
+  {
+   "m": "04-280 CESE - Une intelligence artificielle au service de l'intérêt général (2025)",
+   "ajout": "2026-11-30",
+   "maj": "2026-11-30"
+  },
+  {
+   "m": "04-290 CNCP et DAJ - Guide pratique des achats d'IA, volet 1, préparer son achat (2026)",
+   "ajout": "2026-12-06",
+   "maj": "2026-12-06"
+  },
+  {
+   "m": "04-300 CNIL et HAS - IA en contexte de soins, accompagner le bon usage (2026)",
+   "ajout": "2026-12-06",
+   "maj": "2026-12-06"
+  },
+  {
+   "m": "04-310 Cour des comptes - Les entrepôts de données de santé hospitaliers (2026)",
+   "ajout": "2026-12-06",
+   "maj": "2026-12-06"
+  },
+  {
+   "m": "04-320 CNIL, Inria, PEReN et ANSSI - PANAME, audit de la confidentialité des modèles d'IA (2026)",
+   "ajout": "2026-12-10",
+   "maj": "2026-12-10"
+  },
+  {
+   "m": "04-330 DINUM - Notre IA, bilan à six mois de la stratégie d'IA de l'État (2026)",
+   "ajout": "2026-12-10",
+   "maj": "2026-12-10"
+  }
+ ]
+}
