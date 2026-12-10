@@ -1,0 +1,227 @@
+GUIDE COMPLET DES OBLIGATIONS DE TRANSPARENCE DE L'ARTICLE cinquante DU RÈGLEMENT SUR L'IA.
+
+LEXIQUE COMPLET.
+
+      Le règlement (UE) 2024/1689 du Parlement européen et du Conseil du treize juin deux mille vingt-quatre établissant des règles harmonisées concernant l'intelligence artificielle désigne le règlement sur l'IA.
+
+      L'article cinquante désigne la disposition du règlement sur l'IA qui établit quatre obligations de transparence pour certains systèmes d'IA ou leurs sorties.
+
+      Le fournisseur désigne une personne physique ou morale, une autorité publique ou un organisme qui développe ou fait développer des systèmes d'IA et les met sur le marché de l'Union ou les met en service sous son propre nom ou sa propre marque.
+
+      Le déployeur désigne une personne physique ou morale, une autorité publique ou un organisme qui utilise sous sa propre autorité un système d'IA, sauf pour une activité strictement personnelle à caractère non professionnel.
+
+      L'interaction directe désigne un échange bidirectionnel d'informations ou d'actions entre des personnes physiques et un système d'IA présentant un caractère conversationnel ou réactif.
+
+      L'hypertrucage désigne un contenu généré ou manipulé par une IA faisant l'objet de règles spécifiques de transparence au titre de l'article cinquante, paragraphe quatre.
+
+      Le système d'IA à usage général désigne un système d'IA fondé sur un modèle d'IA à usage général capable de répondre à diverses finalités.
+
+      La Commission désigne la Commission européenne, l'organisme qui a publié les lignes directrices C(deux mille vingt-six) sept mille sept cent deux final le 05/11/2026.
+
+      Le DSA désigne le règlement (UE) 2022/2065 relatif à un marché unique des services numériques.
+
+      Les groupes vulnérables désignent les personnes physiques telles que les enfants, les personnes âgées ou les personnes en situation de handicap qui nécessitent des notifications adaptées et accessibles.
+
+COURS DÉTAILLÉ.
+
+I. CONTEXTE, OBJECTIFS ET ACTEURS.
+
+   A. Objectifs de protection et approche par les risques.
+
+      Le règlement (UE) 2024/1689 du Parlement européen et du Conseil du treize juin deux mille vingt-quatre établit des règles harmonisées pour la mise sur le marché et l'utilisation de l'IA dans l'Union.
+
+      L'objectif est de promouvoir l'innovation et l'adoption d'une IA digne de confiance tout en garantissant la protection de la santé, de la sécurité et des droits fondamentaux.
+
+      Le règlement adopte une approche fondée sur les risques en classant les systèmes d'IA en quatre catégories de risque différentes.
+
+      Les obligations de transparence prévues à l'article cinquante visent à réduire les risques d'usurpation d'identité, de tromperie, de désinformation et de fraude.
+
+      Ces mesures cherchent également à atténuer les incidences négatives sur les processus démocratiques et la confiance de la société.
+
+   B. Définition et responsabilités des fournisseurs.
+
+      Les fournisseurs sont les personnes physiques ou morales, les autorités publiques ou les agences qui développent ou font développer des systèmes d'IA.
+
+      Ils doivent mettre ces systèmes sur le marché de l'Union ou les mettre en service sous leur propre nom ou marque, que ce soit à titre onéreux ou gratuit.
+
+      Les fournisseurs sont responsables du respect des obligations de transparence de l'article cinquante, paragraphes un et deux, qu'ils soient établis dans l'Union ou dans un pays tiers.
+
+      Les fournisseurs situés hors de l'Union sont soumis au règlement si les sorties de leur système d'IA sont utilisées dans l'Union.
+
+      Ils doivent intégrer la transparence dès la conception et veiller à ce que les obligations soient remplies au plus tard lors de la mise sur le marché.
+
+      Une entreprise qui modifie un système d'IA existant pour le mettre en service sous son propre nom devient alors le fournisseur du nouveau système.
+
+   C. Définition et responsabilités des déployeurs.
+
+      Les déployeurs sont les personnes physiques ou morales, les autorités publiques ou les agences qui utilisent un système d'IA sous leur propre autorité.
+
+      L'autorité signifie assumer la responsabilité de la décision de déployer le système et de la manière dont il est utilisé.
+
+      Les déployeurs sont soumis aux obligations de l'article cinquante, paragraphes trois et quatre, s'ils sont situés dans l'Union ou si leurs sorties sont utilisées dans l'Union.
+
+      Les employés agissant sous l'autorité d'une personne morale ne sont pas considérés comme des déployeurs distincts de cette entité.
+
+      Les acteurs dont le rôle se limite à diffuser des contenus créés par des tiers, comme les hébergeurs ou les radiodiffuseurs, ne sont pas des déployeurs.
+
+   D. Exclusions du champ d'application.
+
+      Le règlement ne s'applique pas aux déployeurs qui sont des personnes physiques utilisant l'IA dans le cadre d'une activité strictement personnelle à caractère non professionnel.
+
+      Les systèmes d'IA spécifiquement développés et mis en service uniquement à des fins de recherche et de développement scientifiques sont exclus.
+
+      Cette exclusion de la recherche ne s'applique pas si les systèmes ou leurs sorties sont utilisés à d'autres finalités que le développement scientifique.
+
+      Les systèmes d'IA publiés dans le cadre de licences libres et ouvertes sont exclus, sauf s'ils sont classés à haut risque ou visés par les interdictions de l'article cinq.
+
+      Les fournisseurs de composants d'IA libres et ouverts qui ne constituent pas en eux-mêmes un système d'IA ne sont pas soumis aux obligations de l'article cinquante.
+
+II. TRANSPARENCE DES SYSTÈMES D'IA INTERACTIFS.
+
+   A. Critères d'application de l'interaction directe.
+
+      L'article cinquante, paragraphe un, du règlement sur l'IA s'applique aux fournisseurs de systèmes d'IA qui sont destinés à interagir directement avec des personnes physiques.
+
+      Pour qu'un système soit concerné, il doit réunir quatre éléments essentiels, à savoir être un système d'IA, être destiné à interagir, le faire de manière directe et avec des personnes physiques.
+
+      L'interaction suppose un échange bidirectionnel d'informations ou d'actions présentant un caractère conversationnel ou réactif, qu'il s'agisse d'un échange unique ou de plusieurs échanges successifs.
+
+      L'interaction doit être directe, ce qui implique généralement un échange en temps réel ou quasi réel, excluant ainsi les interactions humaines indirectes passant par un intermédiaire.
+
+      Les systèmes qui collectent des données de manière passive, comme les contrôles d'accès par reconnaissance faciale, ou les filtres anti-spam ne sont pas considérés comme interagissant avec des personnes physiques.
+
+      Les agents d'IA sont visés par cette obligation s'ils sont capables d'interagir avec les personnes qui leur donnent des instructions ou avec d'autres personnes physiques pour l'exécution de tâches.
+
+   B. Modalités et contenu de l'obligation d'information.
+
+      Les fournisseurs doivent concevoir les systèmes de manière à ce que les personnes physiques soient informées de la nature artificielle et non humaine de leur interlocuteur.
+
+      L'information doit être fournie au plus tard au moment de la première interaction et doit être maintenue de manière efficace et cohérente tout au long du cycle de vie du système.
+
+      Les modalités de communication sont libres tant qu'elles respectent les exigences d'accessibilité et qu'elles sont adaptées aux groupes vulnérables comme les enfants ou les personnes âgées.
+
+      Les techniques recommandées incluent la communication textuelle via des bannières, la communication auditive par des déclarations orales, ou encore l'utilisation de signaux visuels comme des icônes ou des filigranes.
+
+      Une notification unique bien visible avant la première interaction peut suffire, mais des rappels périodiques sont nécessaires dans des contextes à risques comme les conseils financiers ou les liens affectifs.
+
+      Les informations contenues uniquement dans les conditions d'utilisation, les URL ou les descriptions techniques ne sont pas suffisantes pour remplir l'obligation de transparence.
+
+   C. Exceptions liées au caractère manifeste ou aux fins répressives.
+
+      L'obligation d'information ne s'applique pas si l'origine artificielle de l'interaction est manifeste pour une personne physique normalement informée, attentive et avisée.
+
+      Le caractère manifeste peut être évalué selon le type d'interaction, comme la visibilité de composants mécaniques pour un robot, ou le ton de la voix pour un assistant vocal.
+
+      L'exception du caractère manifeste est interprétée de manière restrictive et ne peut être invoquée si le système est accessible à des groupes vulnérables comme les enfants ou les personnes âgées.
+
+      Une autre exception s'applique si la loi autorise l'utilisation du système à des fins de prévention ou de détection des infractions pénales, d'enquêtes ou de poursuites en la matière.
+
+      Cette exception répressive ne s'applique pas si le système est mis à la disposition du public et offre une fonctionnalité permettant de signaler des infractions pénales.
+
+      Les exemples de systèmes soumis à l'obligation malgré leur usage policier incluent les dialogueurs permettant de déposer plainte ou les assistants virtuels pour le recueil de témoignages.
+
+III. MARQUAGE DES CONTENUS DE SYNTHÈSE ET DES HYPERTRUCAGES.
+
+   A. Obligations de marquage et de détection des contenus générés.
+
+      L'article cinquante, paragraphe deux, du règlement sur l'IA impose aux fournisseurs de veiller à ce que les sorties des systèmes d'IA générant ou manipulant des contenus de synthèse de type image, vidéo, audio ou texte soient marquées.
+
+      Ce marquage doit être effectué dans un format lisible par machine et être identifiable comme ayant été généré ou manipulé par une IA.
+
+      Les fournisseurs doivent utiliser des solutions techniques qui sont efficaces, interopérables, solides et fiables pour remplir cette obligation de marquage.
+
+      L'obligation de détection complète le marquage pour assurer que les contenus de synthèse soient correctement identifiés par les utilisateurs.
+
+      Ces règles visent à réduire les risques de tromperie, de désinformation et de manipulation à grande échelle au sein de l'écosystème informationnel.
+
+   B. Régime spécifique des hypertrucages et textes d'intérêt public.
+
+      L'article cinquante, paragraphe quatre, du règlement sur l'IA prévoit un régime spécifique pour les hypertrucages et les textes publiés pour informer le public sur des questions d'intérêt public.
+
+      Les déployeurs ont l'obligation d'indiquer explicitement que ces contenus ont été générés ou manipulés par une IA.
+
+      Pour les hypertrucages faisant partie d'œuvres ou de programmes artistiques, créatifs, fictifs, satiriques ou analogues, un régime spécial de divulgation est appliqué.
+
+      Concernant les textes générés par une IA sur des questions d'intérêt public, l'obligation d'information s'applique aux publications qui ne font pas l'objet d'un contrôle éditorial humain.
+
+      Les déployeurs doivent veiller à ce que ces informations soient fournies de manière claire et reconnaissable au plus tard au moment de la première exposition.
+
+   C. Exceptions applicables aux contenus de synthèse.
+
+      Une exception au marquage de l'article cinquante, paragraphe deux, s'applique si le système d'IA remplit une fonction d'assistance pour la mise en forme standard sans modifier substantiellement les données d'entrée ou leur sémantique.
+
+      L'obligation de marquage ne s'applique pas non plus si la loi autorise l'utilisation du système à des fins de prévention ou de détection des infractions pénales, d'enquêtes ou de poursuites.
+
+      Pour les textes d'intérêt public, une exception existe si le texte a fait l'objet d'un examen humain ou d'un contrôle éditorial et qu'une personne physique ou morale assume la responsabilité éditoriale de la publication.
+
+      L'obligation d'étiquetage des hypertrucages et des textes d'intérêt public est également levée lorsque l'utilisation est autorisée par la loi à des fins répressives.
+
+      La réserve relative aux systèmes mis à la disposition du public pour signaler une infraction pénale concerne l'exception répressive du paragraphe un, propre aux systèmes interactifs.
+
+IV. RECONNAISSANCE DES ÉMOTIONS ET CATÉGORISATION BIOMÉTRIQUE.
+
+   A. Notions et obligations d'information des personnes exposées.
+
+      L'article cinquante, paragraphe trois, du règlement sur l'IA traite des systèmes de reconnaissance des émotions et des systèmes de catégorisation biométrique.
+
+      La notion de système de reconnaissance des émotions et celle de système de catégorisation biométrique constituent les deux principaux composants de cette disposition.
+
+      Les déployeurs ont l'obligation d'informer les personnes physiques exposées au fonctionnement de ces systèmes d'IA.
+
+      Cette obligation de transparence vise à garantir que les individus concernés soient conscients de l'utilisation de ces technologies sur eux.
+
+   B. Exception pour les finalités répressives.
+
+      Une exception est prévue si la loi autorise l'utilisation du système d'IA à des fins de prévention ou de détection des infractions pénales ou d'enquêtes en la matière.
+
+      Cette dérogation permet l'usage de ces systèmes dans le cadre de procédures répressives sous réserve de garanties appropriées pour les droits et libertés des tiers.
+
+      L'interaction avec d'autres actes juridiques de l'Union s'applique également à ces dispositions de l'article cinquante, paragraphe trois.
+
+V. EXIGENCES HORIZONTALES ET MISE EN ŒUVRE.
+
+   A. Accessibilité et clarté des informations fournies.
+
+      Les informations prévues par l'article cinquante doivent être fournies aux personnes physiques de manière claire et reconnaissable au plus tard au moment de la première interaction ou de la première exposition.
+
+      Ces communications doivent impérativement être conformes aux exigences applicables en matière d'accessibilité pour garantir que tous les utilisateurs puissent les comprendre.
+
+      Les fournisseurs doivent adapter les notifications aux caractéristiques des groupes vulnérables, notamment les enfants ou les personnes âgées, ainsi qu'aux personnes présentant un handicap.
+
+      Pour les enfants, les notifications doivent être adaptées à leur âge, faciles à comprendre et accessibles à tous, y compris ceux ayant des besoins supplémentaires en matière d'accessibilité.
+
+   B. Application et surveillance du marché.
+
+      L'adhésion à un code de bonne pratique jugé approprié peut produire des effets sur l'application de l'article cinquante du règlement sur l'IA.
+
+      La surveillance du marché est assurée par les autorités de surveillance du marché compétentes.
+
+   C. Sanctions et entrée en application.
+
+      Le règlement prévoit des sanctions pour garantir le respect des obligations de transparence.
+
+      Les obligations de transparence de l'article cinquante s'appliquent à partir du deux août deux mille vingt-six, soit deux ans après l'entrée en vigueur du règlement sur l'IA.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre les obligations des fournisseurs et celles des déployeurs car elles ne s'appliquent pas aux mêmes paragraphes de l'article cinquante. Les fournisseurs sont responsables des paragraphes un et deux tandis que les déployeurs sont concernés par les paragraphes trois et quatre.
+
+      L'exception liée au caractère manifeste de l'interaction doit être interprétée de manière très restrictive pour protéger les personnes vulnérables. Le simple fait que les gens connaissent l'existence de l'IA ne signifie pas qu'ils reconnaissent une interaction spécifique comme étant artificielle.
+
+      Le respect de l'article cinquante ne signifie pas que l'utilisation du système est licite ou qu'il n'est pas interdit par l'article cinq. Un système peut être soumis à des obligations de transparence tout en étant classé à haut risque, et le respect de l'article cinquante ne rend pas licite une pratique interdite.
+
+      L'exception pour les fins répressives ne s'applique pas si le système est mis à la disposition du public pour signaler une infraction pénale. Dans ce cas précis, l'obligation d'informer l'utilisateur de la nature artificielle du système demeure obligatoire.
+
+      Les acteurs comme les hébergeurs ou les diffuseurs ne sont pas des déployeurs s'ils n'ont pas d'autorité sur l'utilisation du système. Ils sont toutefois encouragés à préserver le marquage mis en œuvre par les responsables de la production.
+
+EXEMPLES CITÉS.
+
+      Un fournisseur de système d'IA interactive doit informer l'utilisateur au plus tard lors de la première interaction conformément à l'article cinquante, paragraphe cinq. Cela peut se faire par des moyens textuels, auditifs ou visuels comme des icônes ou des bannières.
+
+      Les dialogueurs d'assistance au codage réservés aux développeurs professionnels constituent un exemple où la nature artificielle est considérée comme manifeste. Dans ce contexte spécifique, l'obligation d'information de l'article cinquante, paragraphe un peut ne pas s'appliquer.
+
+      Un animal de compagnie robotique conçu pour reproduire fidèlement les interactions naturelles ne permet pas d'invoquer l'exception du caractère manifeste. L'ambiguïté créée par son apparence et son comportement impose le respect des obligations de transparence.
+
+      L'article cinquante, paragraphe quatre concerne les hypertrucages et les textes d'intérêt public. Un organe de presse utilisant l'IA pour rédiger des articles sur des questions d'intérêt public est considéré comme un déployeur.
+
+      Les obligations de transparence de l'article cinquante s'appliqueront à partir du deux août deux mille vingt-six. Cette date marque l'entrée en vigueur des obligations de transparence pour les systèmes d'IA présentant des risques de ce type.

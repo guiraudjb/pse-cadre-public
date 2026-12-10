@@ -1,0 +1,279 @@
+GUIDE DE RÉVISION SUR LES OBLIGATIONS DE TRANSPARENCE RELATIVES AUX HYPERTRUCAGES ET AUX TEXTES D'INTÉRÊT PUBLIC SELON L'ARTICLE cinquante DU RÈGLEMENT SUR L'IA.
+
+LEXIQUE COMPLET.
+
+      L'hypertrucage désigne une image ou un contenu audio ou vidéo généré ou manipulé par l'IA, présentant une ressemblance avec des personnes, des objets, des lieux, des entités ou événements existants et pouvant être perçu à tort par une personne comme authentiques ou véridiques.
+
+      Le déployeur désigne l'entité qui utilise un système d'IA à des fins professionnelles pour générer ou manipuler des contenus.
+
+      L'article cinquante, paragraphe quatre, du règlement sur l'IA désigne la disposition établissant les obligations d'étiquetage des hypertrucages et des textes générés par une IA publiés pour informer le public sur des questions d'intérêt public.
+
+      Le contenu d'intérêt public désigne les sujets présentant un intérêt pour la société dans son ensemble, comme la politique, la santé publique ou la protection de l'environnement, et qui justifient un débat public.
+
+      L'examen humain désigne l'examen délibéré du fond du contenu par des personnes physiques possédant les connaissances pertinentes et portant un jugement professionnel.
+
+      La responsabilité éditoriale désigne le fait qu'une personne physique ou morale soit juridiquement responsable en dernier ressort de la publication du contenu.
+
+      Le code de bonne pratique désigne un cadre pratique reconnu à l'échelle de l'Union permettant aux fournisseurs et aux déployeurs de démontrer le respect de leurs obligations de transparence.
+
+      Le Bureau de l'IA désigne l'autorité de surveillance du marché compétente pour les systèmes d'IA fondés sur des modèles d'IA à usage général fournis par le même fournisseur.
+
+      Le Contrôleur européen de la protection des données désigne l'autorité chargée de la surveillance et du respect des règles de protection des données.
+
+      Le DSA désigne le règlement (UE) 2022/2065 sur les services numériques, qui impose des obligations de gestion des risques systémiques aux fournisseurs de TGPL et de TGMRL.
+
+      La TGPL désigne une très grande plateforme en ligne au sens du DSA.
+
+      Le TGMRL désigne un très grand moteur de recherche en ligne au sens du DSA.
+
+COURS DÉTAILLÉ.
+
+I. CADRE GÉNÉRAL ET DÉFINITION DE L'HYPERTRUCAGE.
+
+   A. Conditions d'application de l'article cinquante paragraphe quatre.
+
+      L'article cinquante, paragraphe quatre, du règlement sur l'IA impose deux obligations distinctes aux déployeurs de systèmes d'IA générative concernant l'étiquetage des hypertrucages et des textes d'intérêt public.
+
+      L'application de cette disposition nécessite que le système utilisé soit un système d'IA utilisé par les déployeurs à des fins professionnelles.
+
+      Le système doit servir à générer ou manipuler des images ou des contenus audio ou vidéo qui constituent un hypertrucage.
+
+      L'obligation ne s'applique pas si l'utilisation relève de l'exception relative à la prévention ou à la détection des infractions pénales, des enquêtes ou des poursuites.
+
+      Ces obligations s'appliquent sans préjudice des règles de marquage et de détection lisibles par machine prévues à l'article cinquante, paragraphe deux, pour les fournisseurs de systèmes d'IA.
+
+   B. Les quatre critères cumulatifs de l'hypertrucage.
+
+      L'hypertrucage est défini par l'article trois, point soixante), comme un contenu généré ou manipulé par l'IA présentant une ressemblance avec des sujets existants et pouvant être perçu à tort comme authentique.
+
+      Le premier critère est la ressemblance, qui doit être sensible et caractérisée par un degré élevé de similitude entre le contenu et le sujet simulé.
+
+      Le deuxième critère exige que les sujets soient existants, ce qui inclut des personnes, des objets, des lieux, des entités ou des événements qui peuvent plausiblement exister dans la réalité.
+
+      Le troisième critère précise la nature des sujets, englobant des êtres humains réalistes, des objets matériels inanimés, des endroits, des êtres non humains animés ou des scènes réalistes.
+
+      Le quatrième critère concerne la perception à tort du contenu comme étant authentique ou véridique par une personne physique.
+
+      Les contenus qui défient les lois de la nature ou de la physique, comme des dragons, sont considérés comme irréalistes et ne sont pas soumis à l'obligation de transparence.
+
+   C. Évaluation de la perception de l'authenticité et de la véracité.
+
+      L'évaluation de la perception repose sur l'authenticité, qui désigne la réalité de la source ou du processus, et sur la véracité, qui concerne l'exactitude factuelle des représentations.
+
+      Cette analyse doit être effectuée de manière objective en tenant compte du message substantiel, du contexte de déploiement et de la composition du public visé.
+
+      L'évaluation ne dépend pas de l'intention du déployeur de tromper, mais de la capacité réelle du contenu à induire une personne en erreur.
+
+      Le déploiement dans un contexte où le public n'attend pas de contenu authentique, comme les effets spéciaux au cinéma, peut exclure la qualification d'hypertrucage.
+
+      L'évaluation ne doit pas se baser sur une personne moyenne, mais doit considérer la diversité du public, notamment les enfants ou les personnes ayant un faible niveau de compétence numérique.
+
+      Les manipulations techniques mineures, telles que la correction des couleurs ou la réduction du bruit, n'ont généralement pas d'incidence suffisante pour constituer un hypertrucage.
+
+II. OBLIGATIONS DE TRANSPARENCE POUR LES CONTENUS VISUELS ET AUDIO.
+
+   A. Méthodes d'étiquetage pour les déployeurs.
+
+      Les déployeurs de systèmes d'IA qui génèrent ou manipulent des hypertrucages doivent indiquer de manière claire et reconnaissable que les contenus ont été créés ou manipulés par une IA.
+
+      Cette obligation d'étiquetage doit être effectuée en mentionnant l'origine artificielle des sorties de l'IA de façon à ce qu'elles soient compréhensibles par les personnes physiques.
+
+      Les méthodes utilisées doivent être perceptibles sans que les utilisateurs n'aient besoin d'utiliser des outils techniques particuliers ou d'effectuer des actions spécifiques.
+
+      Les déployeurs ne peuvent pas se contenter du marquage lisible par machine prévu à l'article cinquante, paragraphe deux, car celui-ci n'est pas immédiatement clair pour les personnes physiques.
+
+      Les informations doivent être fournies au plus tard au moment de la première interaction ou de la première exposition, conformément à l'article cinquante, paragraphe cinq.
+
+   B. Régime assoupli pour les œuvres artistiques, satiriques et fictives.
+
+      L'article cinquante, paragraphe quatre, premier alinéa, prévoit une obligation de transparence assouplie pour les hypertrucages faisant partie d'œuvres manifestement artistiques, créatives, satiriques, fictives ou analogues.
+
+      Pour ces catégories, la divulgation de l'origine artificielle doit se faire de manière appropriée sans entraver l'affichage ou la jouissance de l'œuvre.
+
+      Le classement d'un contenu dans ces catégories doit être manifeste pour le public et évalué au cas par cas par le déployeur selon le contexte et les attentes.
+
+      Les contenus dont la nature est ambiguë ou exclusivement informative et commerciale sont exclus de ce régime de transparence assoupli.
+
+      Si un hypertrucage combine des caractères informatifs et créatifs, le caractère informatif doit toujours prévaloir et exiger le respect des exigences d'étiquetage standard.
+
+   C. Garanties pour les droits et libertés des tiers.
+
+      L'utilisation d'hypertrucages artistiques, créatifs, satiriques ou fictifs doit se faire sous réserve de garanties appropriées pour les droits et libertés des tiers.
+
+      Les déployeurs doivent veiller à ce que les droits à la protection des données à caractère personnel et les droits de propriété intellectuelle soient respectés.
+
+      L'invocation de l'obligation de transparence limitée ne peut pas justifier le non-respect des droits fondamentaux des personnes ou des titulaires de droits en vertu du droit de l'Union.
+
+      Lorsque des personnes physiques sont représentées, les déployeurs doivent également se conformer aux régimes juridiques protégeant les droits de la personnalité sur les images ou les voix.
+
+      La production d'hypertrucages illégaux, comme des images intimes non consenties, reste interdite malgré les exceptions liées à la création artistique.
+
+III. RÉGLEMENTATION DES TEXTES GÉNÉRÉS OU MANIPULÉS PAR L'IA.
+
+   A. Critères du texte d'intérêt public et de la publication.
+
+      L'article cinquante, paragraphe quatre, deuxième alinéa, du règlement sur l'IA s'applique si le système d'IA est utilisé pour générer ou manipuler des textes publiés dans le but d'informer le public sur des questions d'intérêt public.
+
+      Un texte est considéré comme publié lorsqu'il est accessible simultanément ou successivement à un nombre indéterminé et assez important de lecteurs potentiels sans lien particulier entre eux.
+
+      Le texte n'est pas considéré comme publié si l'accès est limité à un groupe privé fermé, comme une correspondance privée ou des communications internes à une organisation.
+
+      Pour informer le public, le texte doit avoir pour objectif de communiquer des connaissances, des opinions ou des faits de manière substantielle.
+
+      Les questions d'intérêt public concernent des sujets présentant un intérêt pour la société dans son ensemble et justifiant un débat public, tels que la politique, la santé publique ou l'environnement.
+
+   B. Obligations d'information pour les textes d'intérêt public.
+
+      Les déployeurs d'un système d'IA doivent indiquer de manière claire et reconnaissable que le texte a été généré ou manipulé par une IA.
+
+      Cette déclaration doit mentionner l'origine artificielle du contenu en étiquetant les sorties de l'IA de façon compréhensible et perceptible par les personnes physiques.
+
+      Les méthodes d'étiquetage, comme des mesures visibles ou audibles, ne doivent pas nécessiter l'utilisation d'outils techniques particuliers ou d'actions spécifiques de la part de l'utilisateur.
+
+      L'obligation d'information doit être fournie au plus tard au moment de la première interaction ou de la première exposition au contenu.
+
+      Pour les contenus générés ou manipulés avant le deux août deux mille vingt-six, il n'y a pas d'obligation d'étiquetage rétroactif, mais les textes publiés à partir de cette date doivent l'être.
+
+   C. Exception pour l'examen humain et la responsabilité éditoriale.
+
+      Une exception à l'obligation de transparence existe si le texte a fait l'objet d'un examen humain ou d'un contrôle éditorial et qu'une personne assume la responsabilité éditoriale de la publication.
+
+      L'examen humain exige un examen délibéré du fond par des personnes possédant des connaissances pertinentes, tandis que le contrôle éditorial implique un pouvoir d'approbation ou de modification par une entité responsable.
+
+      Les contrôles superficiels comme la vérification orthographique ou les processus d'examen automatisés ne permettent pas de bénéficier de cette exception.
+
+      La responsabilité éditoriale signifie qu'une personne physique ou morale est juridiquement responsable en dernier ressort de la publication, comme un rédacteur en chef ou une société d'édition.
+
+      L'identité et les coordonnées de la personne ou de la fonction assumant cette responsabilité doivent être mises à la disposition du public dans un endroit facilement repérable.
+
+IV. EXIGENCES HORIZONTALES DE COMMUNICATION ET D'ACCESSIBILITÉ.
+
+   A. Modalités de fourniture d'informations claires et reconnaissables.
+
+      Les informations doivent être fournies de manière claire, c'est-à-dire qu'elles doivent être visibles, faciles à comprendre pour les personnes physiques et accessibles.
+
+      Pour être considérées comme reconnaissables, les informations doivent être faciles à distinguer des autres données et à repérer dans l'environnement de présentation du contenu.
+
+      La clarté et la reconnaissance impliquent que les informations soient comprises par le public, y compris par des groupes spécifiques comme les enfants ou les personnes handicapées.
+
+      Les informations peuvent être présentées directement dans le cadre de l'interaction au titre de l'article cinquante, paragraphe un, ou en accompagnement du contenu concerné.
+
+      Une information n'est pas considérée comme claire ou reconnaissable si elle peut facilement passer inaperçue, par exemple si elle est masquée dans des menus ou des conditions d'utilisation.
+
+   B. Gestion de la première interaction et de la première exposition.
+
+      L'obligation de fournir les informations s'applique au plus tard au moment de la première interaction ou de la première exposition de la personne physique concernée.
+
+      La première interaction concerne le début d'une session interactive, comme le lancement d'une conversation avec un dialogueur ou une interaction physique avec un système d'IA.
+
+      La première exposition s'applique aux contenus de synthèse, comme au début d'une vidéo comportant un hypertrucage ou lors de la découverte d'un contenu sur les médias sociaux.
+
+      Pour les contenus de synthèse, l'obligation s'applique à chaque sortie du système d'IA à l'égard de toute personne physique exposée au contenu.
+
+      Si une indication au début d'un contenu ne suffit pas à informer les personnes car elles pourraient ne pas percevoir l'information, elle doit être complétée par une communication ultérieure.
+
+   C. Conformité aux normes d'accessibilité et protection des enfants.
+
+      Les fournisseurs et les déployeurs doivent garantir que les informations transmises sont conformes aux exigences applicables en matière d'accessibilité, comme la directive (UE) 2016/2102 ou la directive (UE) 2019/882.
+
+      L'article cinquante du règlement sur l'IA n'impose pas d'exigences d'accessibilité distinctes ou supplémentaires par rapport à ces règles existantes.
+
+      Lorsque des enfants font partie du public cible, les notifications doivent être adaptées à leur âge, faciles à comprendre et présentées de manière simple et succincte.
+
+      Ces informations pour enfants doivent être attrayantes, par exemple via l'utilisation de graphiques ou de personnages, et fournies de manière progressive pour favoriser la rétention.
+
+      Les notifications destinées aux enfants doivent être présentées dans la ou les langues officielles de l'État membre où le service est fourni et offrir un accès immédiat et intuitif.
+
+V. MISE EN ŒUVRE, SURVEILLANCE ET SANCTIONS.
+
+   A. Rôle et effets de l'adhésion à un code de bonne pratique.
+
+      L'adhésion à un code de bonne pratique jugé approprié selon l'article cinquante, paragraphe sept, du règlement sur l'IA permet aux fournisseurs et aux déployeurs de démontrer le respect de leurs obligations de transparence. Ce code ne remplace pas le règlement sur l'IA mais le complète en offrant un cadre pratique reconnu à l'échelle de l'Union.
+
+      Les signataires de ce code bénéficient d'une confiance accrue de la part de la Commission, des autorités de surveillance du marché et du grand public. En étant transparents sur leurs mesures de conformité, ils voient leurs activités de surveillance axées sur l'évaluation de l'application effective de ce code.
+
+      Toute décision d'un signataire de ne pas appliquer certaines sections du code entraînera la perte du bénéfice de pouvoir démontrer plus facilement sa conformité. Les acteurs qui ne sont pas signataires doivent prouver leur respect des obligations par d'autres moyens adéquats.
+
+      Les non-signataires devront expliquer comment leurs mesures garantissent le respect de l'article cinquante, paragraphes deux, quatre et cinq. Ils peuvent être soumis à des demandes d'informations plus détaillées pour évaluer la solidité et la fiabilité de leurs solutions techniques.
+
+   B. Compétences des autorités de surveillance du marché.
+
+      La surveillance et l'application des règles de transparence incombent aux autorités de surveillance du marché désignées par les États membres, au Bureau de l'IA et au Contrôleur européen de la protection des données. Ces autorités interviennent dans le cadre du système de surveillance du marché et de conformité des produits.
+
+      Les autorités de surveillance peuvent agir de leur propre initiative ou suite à une plainte déposée par une personne concernée ou une entité ayant des motifs de violation. Leurs pouvoirs de contrôle sont définis par les règlements (UE) 2019/1020 et le règlement sur l'IA.
+
+      Les missions de ces autorités ne portent pas préjudice aux pouvoirs des autres autorités de contrôle chargées des droits fondamentaux. Cela inclut les compétences spécifiques en matière de protection des données ou de protection des consommateurs.
+
+   C. Échelle des sanctions financières et modalités de calcul.
+
+      Les fournisseurs et les déployeurs ne respectant pas les obligations de l'article cinquante s'exposent à une amende pouvant atteindre quinze millions EUR. Pour une entreprise, le montant peut s'élever jusqu'à trois pour cent de son chiffre d'affaires annuel mondial total réalisé au cours de l'exercice précédent.
+
+      Le montant le plus élevé entre ces deux calculs est systématiquement retenu pour les entreprises. Les institutions, organes et agences de l'Union sont quant à eux passibles d'amendes administratives allant jusqu'à sept cent cinquante mille EUR.
+
+      Pour les petites et moyennes entreprises et les jeunes pousses, le calcul est inversé avec le plafonnement au chiffre le plus faible des deux montants mentionnés. Les autorités veillent à ce que les amendes soient effectives, proportionnées et dissuasives tout en respectant la viabilité économique des structures.
+
+      La décision d'imposer une amende et son montant final dépendent de la gravité de la violation, notamment sa nature, sa durée et ses conséquences. L'adhésion à un code de bonne pratique peut être prise en compte comme une circonstance atténuante lors de la fixation de l'amende.
+
+VI. CALENDRIER D'APPLICATION ET INTERACTIONS JURIDIQUES.
+
+   A. Dates d'entrée en vigueur et périodes transitoires.
+
+      L'article cinquante du règlement sur l'IA entre en application à partir du deux août deux mille vingt-six.
+
+      Tous les systèmes d'IA relevant du champ d'application mis sur le marché ou mis en service dans l'Union doivent être conformes à cette date.
+
+      Une règle de maintien des droits acquis permet une période transitoire pour les obligations de marquage et de détection prévues à l'article cinquante, paragraphe deux.
+
+      Les fournisseurs de ces systèmes existants ont jusqu'au deux décembre deux mille vingt-six pour mettre leurs systèmes en conformité.
+
+      Les systèmes partiellement interactifs et partiellement génératifs ne bénéficient de cette transition que pour le marquage de l'article cinquante, paragraphe deux.
+
+      L'obligation d'information pour les systèmes d'IA interagissant directement avec les personnes physiques doit être assurée dès le deux août deux mille vingt-six.
+
+   B. Interaction avec le droit de la protection des données et de la propriété intellectuelle.
+
+      Si un hypertrucage concerne une personne physique identifiable, les déployeurs doivent respecter les obligations du droit de l'Union en matière de protection des données.
+
+      Cela inclut l'utilisation d'une base juridique appropriée et la communication d'informations sur le traitement des données aux personnes concernées.
+
+      Les déployeurs doivent également se conformer au droit de l'Union en matière de propriété intellectuelle, comme le droit des marques ou le droit d'auteur.
+
+      L'apposition d'une étiquette sur un hypertrucage n'influence pas son éligibilité à la protection du droit d'auteur.
+
+      L'utilisation d'hypertrucages artistiques ou satiriques doit se faire sous réserve de garanties appropriées pour les droits et libertés des tiers.
+
+      L'invocation de la transparence limitée ne peut pas justifier le non-respect des droits fondamentaux ou des droits de propriété intellectuelle.
+
+   C. Complémentarité avec le Digital Services Act.
+
+      L'obligation de transparence de l'article cinquante, paragraphe quatre, du règlement sur l'IA interagit avec les obligations des fournisseurs de TGPL et de TGMRL du DSA.
+
+      L'article trente-cinq, paragraphe un, point k) du DSA s'applique à un éventail plus large de contenus, quelle que soit la technologie utilisée.
+
+      Le champ d'application personnel diffère car le règlement sur l'IA impose des obligations aux déployeurs, tandis que le DSA s'applique aux fournisseurs de TGPL et de TGMRL.
+
+      Les fournisseurs de TGPL et de TGMRL peuvent mettre à disposition des outils d'étiquetage pour aider les déployeurs à remplir leurs obligations.
+
+      La mise à disposition de ces outils par les plateformes ne décharge pas les déployeurs de leur responsabilité au titre de l'article cinquante du règlement sur l'IA.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre l'obligation d'étiquetage des déployeurs avec le marquage lisible par machine des fournisseurs. Le premier doit être clair et reconnaissable pour les personnes physiques sans outil technique.
+
+      L'évaluation de la perception d'un hypertrucage ne repose pas sur une personne moyenne mais sur la diversité du public raisonnablement prévisible. Il faut notamment prendre en compte les enfants ou les personnes ayant un faible niveau de compétence numérique.
+
+      L'exception pour les textes ne s'applique que si deux conditions sont réunies. Le texte doit avoir fait l'objet d'un examen humain ou d'un contrôle éditorial et une personne doit assumer la responsabilité éditoriale.
+
+      Un contrôle superficiel comme la simple correction orthographique ne permet pas de bénéficier de l'exception pour les textes. Toute intervention substantielle de l'IA après un examen humain rend l'exception caduque.
+
+      Le caractère artistique ou satirique d'un contenu doit être manifeste pour bénéficier d'une obligation de transparence assouplie. Si la nature du contenu est ambiguë ou floue pour le public, il ne peut bénéficier de ce régime.
+
+EXEMPLES CITÉS.
+
+      Un hypertrucage peut être une vidéo générée par une IA présentant un avatar de synthèse réaliste d'un PDG d'entreprise. À l'inverse, une image d'un sphinx survolant la tour Eiffel n'est pas un hypertrucage car elle est irréaliste.
+
+      Les sanctions pour non respect des obligations de l'article cinquante peuvent atteindre quinze millions EUR ou trois pour cent du chiffre d'affaires annuel mondial total. Pour les institutions de l'Union, l'amende peut aller jusqu'à sept cent cinquante mille EUR.
+
+      L'article cinquante du règlement sur l'IA s'appliquera à partir du deux août deux mille vingt-six. Les contenus générés ou manipulés avant cette date ne feront pas l'objet d'un étiquetage rétroactif.
+
+      Un exemple de texte devant être étiqueté est un résumé généré par une IA d'un article de journal sur une décision municipale. En revanche, un roman fantasy généré par une IA ne relève pas du champ d'application de l'article cinquante, paragraphe quatre.

@@ -11,6 +11,9 @@
     "01-65 Cybermalveillance - Obligations et responsabilités des collectivités locales en matière de cybersécurité.csv",
     "01-70 EUCC - Schéma européen de certification de cybersécurité fondé sur les critères communs.csv",
     "01-80 Commission européenne - Lignes directrices transparence IA (Art. 50).csv",
+    "01-90 Commission européenne - Transparence de l'IA, article 50 de l'AI Act, vue d'ensemble et systèmes interagissant avec les personnes (2026).csv",
+    "01-100 Commission européenne - Transparence de l'IA, marquage des contenus générés et code de bonnes pratiques (2026).csv",
+    "01-110 Commission européenne - Transparence de l'IA, hypertrucages, textes d'intérêt public et application de l'article 50 (2026).csv",
     "02-10 RGESN - Référentiel national Écoconception des services numériques.csv",
     "02-20 RGAA 4.1.2 - Référentiel national Accessibilité des administrations.csv",
     "02-30 RGI 2.0 - Référentiel national Interopérabilité.csv",
@@ -41,5 +44,7 @@
     "04-280 CESE - Une intelligence artificielle au service de l'intérêt général (2025).csv",
     "04-290 CNCP et DAJ - Guide pratique des achats d'IA, volet 1, préparer son achat (2026).csv",
     "04-300 CNIL et HAS - IA en contexte de soins, accompagner le bon usage (2026).csv",
-    "04-310 Cour des comptes - Les entrepôts de données de santé hospitaliers (2026).csv"
+    "04-310 Cour des comptes - Les entrepôts de données de santé hospitaliers (2026).csv",
+    "04-320 CNIL, Inria, PEReN et ANSSI - PANAME, audit de la confidentialité des modèles d'IA (2026).csv",
+    "04-330 DINUM - Notre IA, bilan à six mois de la stratégie d'IA de l'État (2026).csv"
 ]

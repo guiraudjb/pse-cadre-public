@@ -1,0 +1,245 @@
+PRÉSENTATION ET FONCTIONNEMENT DE LA LIBRAIRIE PANAME POUR L'AUDIT DE CONFIDENTIALITÉ DES MODÈLES D'IA.
+
+LEXIQUE COMPLET.
+
+      PANAME désigne la librairie en source ouverte Privacy Auditing of AI Models destinée à évaluer la confidentialité des modèles d'intelligence artificielle.
+
+      La CNIL désigne la Commission nationale de l'informatique et des libertés qui participe au consortium et produit des recommandations depuis deux mille vingt-trois.
+
+      L'ANSSI désigne l'Agence nationale de la sécurité des systèmes d'information qui est l'un des quatre partenaires du projet.
+
+      Le PEReN désigne le Pôle d'expertise de la régulation numérique, service de l'État partenaire de la CNIL, d'Inria et de l'ANSSI pour le développement de l'outil.
+
+      Inria désigne l'institut de recherche national qui contribue à l'initiative PANAME lancée en deux mille vingt-cinq.
+
+      Le RGPD désigne le Règlement général sur la protection des données qui définit le cadre réglementaire de la protection des données personnelles.
+
+      Le CEPD désigne le Comité européen de la protection des données qui a précisé dans son avis 28/2024 du dix-sept décembre deux mille vingt-quatre qu'un modèle d'IA ne peut être présumé anonyme dans tous les cas.
+
+      L'inférence d'appartenance désigne une technique d'extraction permettant de deviner si un échantillon était présent dans les données d'entraînement.
+
+      La reconstruction de données désigne une méthode d'extraction visant à reconstruire les échantillons utilisés lors de la phase d'apprentissage.
+
+      L'inférence d'attributs désigne une technique d'extraction permettant d'inférer des informations sur une colonne de données potentiellement sensible.
+
+      La licence MIT désigne la licence de logiciel libre sous laquelle la librairie PANAME est publiée.
+
+COURS DÉTAILLÉ.
+
+I. CONTEXTE ET ENJEUX DE LA PROTECTION DES DONNÉES.
+
+   A. Risques de mémorisation des données par les modèles d'IA.
+
+      Les modèles d'intelligence artificielle sont entraînés sur de vastes corpus de données.
+
+      Au lieu de dégager uniquement des règles générales, ces modèles peuvent mémoriser des exemples ou des informations précises issus de leur phase d'apprentissage.
+
+      Cette mémorisation expose les modèles au risque de restituer des données personnelles ou sensibles.
+
+      La protection des données personnelles et la conformité face à ces risques constituent un défi majeur.
+
+   B. Techniques d'extraction et vulnérabilités.
+
+      La recherche scientifique a développé plusieurs techniques d'extraction pour tester ces vulnérabilités.
+
+      On distingue notamment l'inférence d'appartenance, la reconstruction de données ou l'inférence d'attributs.
+
+      Ces attaques peuvent être réalisées en accès boîte noire ou en boîte blanche.
+
+      L'inférence d'appartenance, ou MIA, consiste à deviner si un échantillon était présent dans les données d'entraînement via une classification binaire.
+
+      Les attaques de reconstruction, ou RA, visent à reconstruire les échantillons d'entraînement.
+
+      L'inférence d'attributs permet d'inférer des informations sur une colonne de données potentiellement sensible.
+
+   C. Cadre réglementaire et exigences du RGPD.
+
+      Le cadre réglementaire est désormais clarifié pour concilier innovation et protection des données.
+
+      La CNIL a produit des recommandations depuis deux mille vingt-trois pour accompagner les acteurs de l'IA.
+
+      Au niveau européen, le CEPD a précisé les règles dans son avis 28/2024 du dix-sept décembre deux mille vingt-quatre.
+
+      Un modèle d'IA entraîné sur des données personnelles ne peut pas être présumé anonyme dans tous les cas.
+
+      Pour sortir du champ d'application du RGPD, le développeur ou le responsable de traitement doit conduire une analyse documentée.
+
+      Cette analyse doit inclure, dans la plupart des cas, des tests d'extraction de données.
+
+II. PRÉSENTATION DU PROJET PANAME.
+
+   A. Origine et partenaires du consortium.
+
+      Le projet PANAME est une initiative conjointe portée par un consortium composé de la CNIL, de l'Inria, du PEReN et de l'ANSSI.
+
+      Cette collaboration réunit des acteurs majeurs de la régulation, de la recherche et de la cybersécurité en France.
+
+      Le développement de ce projet a été partiellement financé par l'Agence nationale de la recherche dans le cadre du programme France deux mille trente avec la référence ANR-25-APEV-0001.
+
+      L'initiative répond à des exigences juridiques précises, notamment l'avis 28/2024 du CEPD du dix-sept décembre deux mille vingt-quatre et les recommandations de la CNIL produites depuis deux mille vingt-trois.
+
+   B. Objectifs de la librairie open source.
+
+      La librairie PANAME a pour but de faciliter l'évaluation de la mémorisation des données d'entraînement par les modèles d'intelligence artificielle.
+
+      Elle vise à standardiser les techniques d'extraction de données pour aider les chercheurs, les industriels et les régulateurs.
+
+      L'outil propose une architecture modulaire capable de gérer la connexion au modèle, l'instanciation des jeux de données et le calcul des métriques de risque.
+
+      Grâce à un système de wrappers, la librairie est agnostique et peut tester des modèles de type API OpenAI, GGUF ou TorchClassifier.
+
+      Pour les industriels, elle permet d'intégrer des audits dans les pipelines de développement à moindre coût humain et computationnel.
+
+      Elle offre également un socle commun à la communauté scientifique pour comparer objectivement les méthodes de défense et d'extraction.
+
+   C. Historique du développement et expérimentations.
+
+      L'initiative PANAME a été lancée en deux mille vingt-cinq par les membres du consortium après une phase de cadrage scientifique.
+
+      Les développements techniques ont débuté à l'automne deux mille vingt-cinq suite à la spécification des besoins.
+
+      La première version de la librairie a été officiellement annoncée le huit décembre deux mille vingt-six lors de la journée INESIA du sept décembre deux mille vingt-six.
+
+      Avant sa publication, la librairie a été expérimentée auprès d'une trentaine d'industriels volontaires pour valider son fonctionnement.
+
+      Cette campagne de tests a permis de recueillir des retours positifs et d'identifier des pistes d'améliorations avant la phase de consolidation.
+
+III. ARCHITECTURE TECHNIQUE ET FONCTIONNALITÉS.
+
+   A. Structure modulaire de l'audit en cinq étapes.
+
+      La librairie PANAME repose sur une architecture modulaire conçue pour s'adapter aux besoins de la recherche et aux contraintes de la production industrielle.
+
+      Ce système standardise l'ensemble du processus d'audit en suivant une séquence rigoureuse de cinq étapes distinctes.
+
+      Le processus débute par la connexion au modèle suivi de l'instanciation des jeux de données nécessaires à l'évaluation.
+
+      L'audit se poursuit par l'exécution de la méthode d'extraction et le calcul des métriques de risque.
+
+      La dernière étape consiste en la génération du rapport d'évaluation pour l'utilisateur.
+
+   B. Compatibilité et système de wrappers.
+
+      La librairie est conçue pour être agnostique au modèle évalué qu'il soit hébergé localement ou accessible via une API.
+
+      Elle utilise un système de wrappers déjà fournis nativement pour des modèles de type API OpenAI, GGUF ou TorchClassifier.
+
+      Ces composants permettent de connecter les signaux d'un modèle à des techniques d'extraction compatibles.
+
+      Le système est extensible à d'autres environnements pour répondre aux besoins de l'écosystème.
+
+      Cette approche permet d'intégrer des tests d'audit dans les pipelines de développement à moindre coût humain et computationnel.
+
+   C. Types d'attaques implémentées.
+
+      Les techniques d'extraction proposées par PANAME se divisent en deux catégories principales.
+
+      Les Membership Inference Attacks, ou MIA, permettent de deviner si un échantillon était présent dans les données d'entraînement par une classification binaire.
+
+      Les Reconstruction Attacks, ou RA, visent à reconstruire directement les échantillons de données utilisés pour l'entraînement.
+
+      La librairie propose des implémentations pour les modèles de type LLM via des moteurs comme transformers, vLLM ou llama.cpp.
+
+      Les Attribute Inference Attacks, qui servent à inférer des informations sur une colonne de données sensibles, ne sont pas encore implémentées dans la librairie.
+
+IV. UTILISATION ET DÉPLOIEMENT DE L'OUTIL.
+
+   A. Méthodes d'installation via PyPI et source.
+
+      L'installation de la version de base de la librairie s'effectue simplement via la commande pip install paname.
+
+      Pour des besoins spécifiques, il est possible d'ajouter des supports comme onnx-cpu ou onnx-gpu pour les modèles ONNX.
+
+      Les utilisateurs peuvent également installer des extensions pour les modèles de type diffusion ou pour les formats gguf-llm et vllm-llm.
+
+      L'installation par les sources nécessite de cloner le dépôt git puis d'utiliser l'outil uv sync pour gérer les dépendances.
+
+      Pour les contributeurs, l'ajout des dépendances de développement comme la documentation se fait avec les options dev et group docs.
+
+   B. Exemples d'utilisation et notebooks pédagogiques.
+
+      La librairie propose des notebooks dans le dossier examples/cookbook/ pour servir de tutoriels progressifs aux développeurs.
+
+      Ces documents permettent de comprendre comment construire des cas d'usage, des adaptateurs et exécuter des extractions.
+
+      Certains notebooks se concentrent sur les attaques de type MIA comme le démarrage rapide ou l'utilisation de modèles d'ombre.
+
+      D'autres exemples illustrent l'utilisation de wrappers pour connecter des modèles via des API compatibles OpenAI ou des formats GGUF.
+
+      Des notebooks spécifiques traitent de la reconstruction de données pour les modèles de diffusion ou des meilleures pratiques pour les jeux de données d'évaluation.
+
+   C. Environnement de développement et tests.
+
+      Un Dockerfile est mis à disposition pour reproduire un environnement de développement incluant Python trois virgule onze et le gestionnaire de projets uv.
+
+      La suite de tests permet de vérifier une installation rapide avec la commande uv run poe test-fast sans appel à Hugging Face.
+
+      Pour une vérification complète de l'installation, la commande uv run poe test-all peut être utilisée avec CUDA.
+
+      Les cas d'usage enregistrés dans le dossier paname_use_cases permettent de tester des attaques sur des paires modèles et jeux de données précises.
+
+      L'utilisation de la ligne de commande est organisée par technique d'extraction comme mia ou reconstruction avec des sous-commandes dédiées.
+
+V. GOUVERNANCE ET PERSPECTIVES D'ÉVOLUTION.
+
+   A. Limites juridiques et responsabilité de l'utilisateur.
+
+      PANAME est défini comme un outil technique d'aide à la décision visant à évaluer si les modèles d'IA mémorisent des données personnelles.
+
+      L'utilisation de la librairie, ainsi que les cas d'usage ou les résultats produits, ne constituent en aucun cas une opinion juridique ou une certification de conformité au RGPD.
+
+      Le consortium composé de l'ANSSI, la CNIL, Inria et le PEReN n'émet ni ne valide aucun résultat ou rapport d'audit généré par l'outil.
+
+      La librairie est fournie en l'état sous la licence MIT et l'utilisateur demeure le seul responsable de l'interprétation et de l'usage de ses résultats.
+
+      Un résultat négatif lors d'un audit ne permet pas d'exclure définitivement tout risque de fuite de données en raison de l'évolution constante des techniques d'extraction.
+
+   B. Contribution de la communauté scientifique.
+
+      La pérennité de PANAME repose sur sa capacité à être maintenue à l'état de l'art grâce à la mobilisation des chercheurs.
+
+      La librairie offre un socle commun et des protocoles d'évaluation identiques pour permettre à la communauté scientifique de comparer objectivement les nouvelles méthodes de défense et d'extraction.
+
+      Un challenge scientifique sera prochainement lancé pour illustrer les capacités de l'outil et encourager l'enrichissement de la librairie par les chercheurs.
+
+      Les contributions publiques ne sont pas encore ouvertes et seront possibles une fois que l'accord de licence de contributeur sera finalisé.
+
+   C. Événements et animation de l'écosystème.
+
+      La publication de la première version de PANAME a été annoncée le huit décembre deux mille vingt-six lors de la journée INESIA du sept décembre deux mille vingt-six.
+
+      Les quatre partenaires organisent un atelier dédié en début d'année deux mille vingt-sept pour faciliter l'appropriation de l'outil et sa prise en main opérationnelle par les professionnels.
+
+      L'initiative vise à établir un langage commun entre les industriels, la communauté scientifique et le régulateur pour accompagner la mise en conformité.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre l'utilisation de PANAME avec une certification de conformité au RGPD.
+
+      L'outil est un instrument technique d'aide à la décision et ses résultats ne constituent pas une opinion juridique.
+
+      Un résultat négatif lors d'un audit ne permet pas d'exclure définitivement tout risque de fuite de données.
+
+      Les connaissances et les techniques d'extraction évoluent constamment, ce qui nécessite une vigilance continue.
+
+      L'anonymisation d'un modèle d'IA n'est pas automatique et ne peut être présumée dans tous les cas.
+
+      Selon l'avis 28/2024 du CEPD, une analyse documentée incluant des tests d'extraction est souvent nécessaire.
+
+      La librairie ne permet pas encore de réaliser des attaques par inférence d'attributs.
+
+      Elle se concentre actuellement sur les attaques d'inférence d'appartenance et les attaques de reconstruction.
+
+EXEMPLES CITÉS.
+
+      L'initiative PANAME a été lancée en deux mille vingt-cinq par la CNIL, Inria, le PEReN et l'ANSSI.
+
+      La première version de la librairie a été publiée le huit décembre deux mille vingt-six.
+
+      La librairie a été testée auprès d'une trentaine d'industriels volontaires avant sa mise à disposition générale.
+
+      L'architecture propose des wrappers natifs pour des modèles de type API OpenAI, GGUF ou TorchClassifier.
+
+      Le projet a bénéficié d'un financement partiel de l'Agence nationale de la recherche via le programme France deux mille trente.
+
+      La référence de ce financement est ANR-25-APEV-0001.

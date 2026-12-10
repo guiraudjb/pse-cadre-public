@@ -1,0 +1,317 @@
+GUIDE COMPLET SUR LES OBLIGATIONS DE TRANSPARENCE DE L'IA SELON L'ARTICLE cinquante DU RÈGLEMENT EUROPÉEN.
+
+LEXIQUE COMPLET.
+
+      L'article cinquante, paragraphe deux, du règlement sur l'IA désigne l'obligation imposée aux fournisseurs de systèmes d'IA de mettre en œuvre des solutions techniques pour le marquage lisible par machine et la détection des contenus de synthèse.
+
+      Le marquage lisible par machine désigne un format structuré permettant à des applications logicielles d'identifier et d'extraire les informations sans intervention humaine.
+
+      La manipulation de contenus désigne la modification de contenus de synthèse ou non déjà existants par un système d'IA au-delà d'une mise en forme standard.
+
+      Le terme deepfake désigne un contenu audio, une image ou une vidéo qui ressemble à des personnes, des objets, des lieux, des entités ou des événements existants et qui apparaîtrait faussement comme authentique ou vrai à une personne.
+
+      Le système d'IA à usage général désigne un système d'IA capable de répondre à plusieurs finalités et de produire divers types de contenus.
+
+      La Commission désigne l'organisme qui publie les lignes directrices et le code de bonnes pratiques pour assurer la transparence de l'IA.
+
+      Le DSA désigne le règlement (UE) 2022/2065 sur les services numériques, qui encadre notamment les plateformes en ligne et interagit avec les obligations de l'article cinquante.
+
+      Les TGPL désignent les très grandes plateformes en ligne qui doivent recenser et atténuer les risques systémiques liés à la diffusion de contenus générés ou manipulés par une IA.
+
+      Les TGMRL désignent les très grands moteurs de recherche en ligne qui ont des obligations de gestion des risques liés aux contenus de synthèse.
+
+      Le système de reconnaissance des émotions désigne un système d'IA permettant la reconnaissance ou la déduction des émotions ou des intentions de personnes physiques sur la base de leurs données biométriques.
+
+      Le système de catégorisation biométrique désigne un système d'IA destiné à affecter des personnes physiques à des catégories spécifiques sur la base de leurs données biométriques.
+
+      L'AI Office désigne l'organisme qui facilite le processus de rédaction du code de bonnes pratiques et supervise la mise en œuvre des obligations de transparence.
+
+COURS DÉTAILLÉ.
+
+I. MARQUAGE ET DÉTECTION DES CONTENUS GÉNÉRÉS OU MANIPULÉS PAR L'IA.
+
+   A. Objectifs de l'article cinquante paragraphe deux et bénéficiaires.
+
+      L'article cinquante, paragraphe deux, du règlement sur l'IA impose aux fournisseurs de systèmes d'IA qui génèrent des contenus de synthèse de mettre en œuvre des solutions techniques pour le marquage et la détection.
+
+      L'objectif principal est de permettre aux personnes physiques de distinguer les contenus générés ou manipulés par une IA des contenus créés par des êtres humains.
+
+      Cette mesure vise également à permettre la vérification de l'origine des contenus pour renforcer l'intégrité et la confiance dans l'écosystème informationnel.
+
+      Les bénéficiaires de cette obligation de transparence incluent toutes les personnes physiques susceptibles d'être exposées à ces contenus.
+
+      Sont aussi concernés les acteurs clés tels que les autorités de surveillance du marché, les chercheurs indépendants, les médias et les fournisseurs de plateformes en ligne.
+
+   B. Conditions d'application et formats de contenus concernés.
+
+      L'application de l'article cinquante, paragraphe deux, nécessite que le système soit un système d'IA capable de générer ou de manipuler des contenus de synthèse.
+
+      Le contenu doit impérativement se présenter sous l'un des formats suivants : audio, image, vidéo ou texte.
+
+      L'obligation ne s'applique pas si le système remplit une fonction d'assistance pour la mise en forme standard ou s'il ne modifie pas substantiellement les données d'entrée.
+
+      Une exception est également prévue si l'utilisation du système est autorisée par la loi à des fins de prévention ou de détection d'infractions pénales.
+
+      Les formats incluent les contenus multimodaux ainsi que les technologies de réalité virtuelle, augmentée ou mixte qui peuvent être considérées comme de la vidéo.
+
+      Les jumeaux numériques sont également visés s'ils prennent la forme d'un contenu audio, d'une image, d'une vidéo ou d'un texte.
+
+   C. Définitions de la production et de la manipulation de contenus.
+
+      La production de contenus désigne la création d'éléments de synthèse par le système d'IA, comme la génération d'une image ou d'une chanson.
+
+      Cette définition s'applique aux systèmes d'IA générative à finalité limitée ainsi qu'aux systèmes d'IA à usage général et agentique.
+
+      La manipulation de contenus désigne la modification de contenus déjà existants, qu'ils soient de synthèse ou non, par un système d'IA.
+
+      Pour que la manipulation relève de l'obligation, elle doit aller au-delà de la simple mise en forme standard définie par le règlement.
+
+      Les contenus combinés à des éléments créés par un être humain sont considérés comme des contenus de synthèse s'ils sont manipulés ou générés dans les formats visés.
+
+   D. Exceptions relatives à la mise en forme standard et aux modifications mineures.
+
+      La mise en forme standard consiste à préparer un contenu existant pour sa publication sans produire de nouveaux contenus.
+
+      Cela inclut des actions comme la correction grammaticale, la vérification de l'orthographe ou des retouches linguistiques mineures qui ne modifient pas le fond.
+
+      Les opérations techniques comme la compression, le redimensionnement d'un clip vidéo ou l'ajustement de la couleur et du contraste sont également exemptées.
+
+      L'exception s'applique aussi si le système d'IA ne modifie pas de manière substantielle les données d'entrée ou leur sémantique.
+
+      Une modification est considérée comme substantielle si elle a une incidence sur la signification, le style ou l'intention du contenu original.
+
+      Les résumés de texte, la réécriture modifiant la structure ou le remplacement d'objets et de visages dans une image ne bénéficient pas de cette exception.
+
+II. MODALITÉS TECHNIQUES DE MISE EN ŒUVRE DU MARQUAGE ET DE LA DÉTECTION.
+
+   A. L'obligation de marquage dans un format lisible par machine.
+
+      Le champ d'application de l'obligation de marquage est limité à la mise en œuvre de marquages dans un format lisible par machine. Cela signifie que les marquages doivent être structurés pour permettre aux applications logicielles de les identifier, de les reconnaître et de les extraire sans intervention humaine.
+
+      Les fournisseurs peuvent utiliser une seule technique ou une combinaison de techniques pour se conformer à cette obligation. La solution technique globale doit répondre aux exigences d'efficacité, d'interopérabilité, de solidité et de fiabilité prévues par la loi.
+
+      Le règlement sur l'IA mentionne des exemples de techniques incluant les filigranes, les identifications de métadonnées ou les méthodes cryptographiques pour prouver la provenance. Les marquages et les étiquettes perceptibles ne sont pas exclus en tant que mesure complémentaire pour faciliter l'étiquetage des hypertrucages.
+
+      Les fournisseurs peuvent mettre en œuvre le marquage à différents stades de la chaîne de valeur, comme au niveau du modèle ou du processus d'inférence. Ils peuvent s'appuyer sur une solution de marquage fournie par un tiers ou un fournisseur de modèle en amont.
+
+   B. L'obligation de détection et accessibilité pour les personnes physiques.
+
+      Les fournisseurs doivent veiller à ce que les sorties de leurs systèmes soient identifiables comme du contenu généré ou manipulé par une IA. Ils sont tenus de mettre les moyens de détection à la disposition des personnes potentiellement exposées au contenu.
+
+      Les solutions de détection doivent être capables de produire des résultats lisibles par un être humain indiquant si le contenu a été généré ou manipulé par une IA. Cette information doit être fournie au plus tard au moment de la première interaction ou de la première exposition.
+
+      Un outil de détection est un mécanisme qui repère des marqueurs techniques ou des signatures pour confirmer l'origine du contenu. Les fournisseurs doivent s'appuyer sur des solutions conformes aux normes du secteur pour garantir une interopérabilité totale.
+
+      Si les normes ne sont pas disponibles, le fournisseur peut utiliser sa propre solution ou une solution tierce. Cette possibilité est limitée dans le temps jusqu'à la création de normes harmonisées, sécurisées et respectueuses de la vie privée.
+
+   C. Exigences de qualité : efficacité, fiabilité, solidité et interopérabilité.
+
+      L'efficacité désigne la capacité de la solution technique à permettre aux personnes physiques de distinguer les contenus générés par l'IA. Cela contribue à l'intégrité de l'écosystème informationnel et à la confiance en celui-ci.
+
+      La fiabilité est la capacité de la solution à repérer avec précision les contenus générés par une IA dans des conditions nominales. La solidité, quant à elle, concerne la capacité à identifier ces contenus dans des conditions variables, incluant les attaques par exemples contradictoires.
+
+      L'interopérabilité est la capacité des différentes solutions de marquage et de détection à fonctionner de manière fluide entre plusieurs systèmes et acteurs. Elle doit permettre la détection quel que soit le type de technique de marquage déployée par les fournisseurs.
+
+      La combinaison des solutions techniques doit répondre globalement à ces quatre exigences au niveau requis par la loi. Les fournisseurs doivent tenir compte des limites et des complémentarités des différentes solutions déployées.
+
+   D. Considérations sur l'état de la technique et les coûts de mise en œuvre.
+
+      Les solutions doivent correspondre à l'état de la technique généralement reconnu, fondé sur des découvertes scientifiques et des bonnes pratiques. Les fournisseurs doivent adapter leurs solutions de manière proportionnée à mesure que la technologie évolue.
+
+      Le fournisseur n'est pas tenu d'utiliser une solution technique qui n'est pas encore disponible sur le marché ou qui est techniquement irréalisable. La faisabilité technique est une notion objective qui ne dépend pas des ressources spécifiques des fournisseurs.
+
+      Les coûts de mise en œuvre peuvent être pris en considération si ceux-ci sont disproportionnés par rapport aux gains marginaux. Dans certains cas définis, une solution fondée sur des métadonnées moins solides peut être suffisante.
+
+      Cela peut s'appliquer lorsque le système est intégré dans des produits physiques fonctionnant dans un environnement techniquement contrôlé et fermé. Un autre cas concerne les applications industrielles ou interentreprises répondant à des critères de nature strictement technique et professionnelle.
+
+III. CHAMP D'APPLICATION ET EXCLUSIONS DES CONTENUS DE SYNTHÈSE.
+
+   A. Contenus et technologies inclus comme la réalité virtuelle et les jumeaux numériques.
+
+      L'article cinquante, paragraphe deux, du règlement sur l'IA s'applique aux contenus de synthèse sous les formats audio, image, vidéo ou texte. Cette liste exhaustive inclut également les contenus multimodaux composés d'une combinaison de ces formats.
+
+      Les systèmes d'IA générant de la réalité virtuelle, de la réalité augmentée ou mixte sont inclus car ils sont considérés comme des contenus vidéo. La réalité virtuelle englobe les environnements générés par ordinateur permettant une interaction en temps réel avec l'utilisateur.
+
+      Les jumeaux numériques qui fournissent une réplique virtuelle de personnes, d'objets ou de systèmes entrent dans le champ d'application. Ils sont visés s'ils prennent la forme d'un contenu audio, d'une image, d'une vidéo ou d'un texte.
+
+      Les systèmes d'IA agentiques sont également concernés dès lors qu'ils génèrent des sorties de type audio, image, vidéo ou texte. Les sorties perceptibles par les personnes physiques doivent donc être marquées et identifiables.
+
+      Les contenus combinés à des éléments créés par un être humain sont considérés comme des contenus de synthèse s'ils sont manipulés par une IA. Cela s'applique aux formats visés par l'article cinquante, paragraphe deux, du règlement sur l'IA.
+
+   B. Exclusions liées au traitement de données simple et aux processus industriels.
+
+      Les contenus issus d'un simple traitement de données, comme une image provenant d'un rendu, ne relèvent pas de l'obligation. De même, les systèmes qui ne font que reproduire ou agencer des contenus existants sont exclus.
+
+      Les systèmes de recommandation ou les listes de lecture musicale qui classent des contenus sans rien créer de nouveau sont exemptés. Les processus analytiques internes qui extraient et structurent des données sans les résumer ne sont pas couverts.
+
+      Les observations et enregistrements de données provenant d'environnements physiques ou virtuels sont exclus du champ d'application. Cela concerne notamment les données de fabrication pour les robots ou les mesures de consommation des compteurs intelligents.
+
+      Les applications industrielles ou interentreprises peuvent être exemptées si les sorties sont strictement techniques, comme des plans d'ingénierie. Cette exclusion nécessite que les données soient destinées à un nombre limité de professionnels au sein de l'organisation.
+
+      Les contenus éphémères produits en temps réel dans des environnements en boucle fermée, tels que les jeux vidéo, peuvent être exemptés. Cette exception est possible si la technologie ne permet pas le marquage et si les utilisateurs sont informés de l'usage de l'IA.
+
+   C. Exclusions pour les contenus non destinés à la perception humaine ou au code source.
+
+      Tout contenu qui n'est pas destiné à être interprété ou vérifié par des personnes physiques est exclu de la disposition. L'objectif est de protéger l'intégrité de l'écosystème informationnel face aux risques de tromperie humaine.
+
+      Les sorties sous forme de courtes suites de chiffres, de symboles ou de lettres comme les légendes d'images ne sont pas visées. Les étiquettes d'interface utilisateur et les graphiques à l'échelle d'une icône sont également exclus.
+
+      Le code source écrit dans un langage de programmation ou de script est formellement exclu du champ d'application. Cela inclut le SQL, le YAML, le JSON, les API et les bibliothèques de logiciels destinés à être exécutés par des machines.
+
+      Les communications de machine à machine, comme les signaux anti-spam ou les échanges entre agents, ne sont pas soumises au marquage. Ces sorties ne doivent pas être perçues par des personnes physiques pour être exemptées.
+
+      Les étapes de traitement intermédiaire d'un agent d'IA, telles que le raisonnement ou la chaîne de pensée, ne constituent pas des contenus de synthèse. Les actions effectuées par une IA qui ne sont pas destinées à être perçues directement par l'humain sont également exclues.
+
+IV. RECONNAISSANCE DES ÉMOTIONS ET CATÉGORISATION BIOMÉTRIQUE.
+
+   A. Définitions et fonctionnement des systèmes de reconnaissance des émotions.
+
+      Un système de reconnaissance des émotions est défini par l'article trois, point trente-neuf), du règlement sur l'IA comme un système d'IA permettant la reconnaissance ou la déduction des émotions ou des intentions de personnes physiques sur la base de leurs données biométriques.
+
+      L'objectif de l'obligation de transparence est de veiller à ce que les personnes physiques, y compris les personnes handicapées, soient conscientes de leur exposition à ces systèmes qui peuvent porter atteinte à leur vie privée.
+
+      Cette obligation de transparence s'applique que les personnes soient exposées à ces systèmes en temps réel ou que ceux-ci soient exploités a posteriori.
+
+      Tous les systèmes de reconnaissance des émotions sont classés à haut risque, sauf s'ils sont interdits sur le lieu de travail et dans les établissements d'enseignement en vertu de l'article cinq, paragraphe un, point f).
+
+      Par conséquent, l'obligation de transparence prévue à l'article cinquante, paragraphe trois, du règlement sur l'IA doit s'appliquer en conjonction avec les autres garanties et exigences applicables aux systèmes d'IA à haut risque.
+
+   B. Règles relatives aux systèmes de catégorisation biométrique.
+
+      Un système de catégorisation biométrique est un système d'IA destiné à affecter des personnes physiques à des catégories spécifiques sur la base de leurs données biométriques.
+
+      Cette définition exclut les cas où cette catégorisation est accessoire à un autre service commercial et strictement nécessaire pour des raisons techniques objectives.
+
+      L'article cinquante, paragraphe trois, du règlement sur l'IA s'applique à tout système de catégorisation biométrique, comme la classification par âge ou par genre fondée sur des données biométriques.
+
+      Cette règle s'applique même si le système ne relève pas du champ d'application des systèmes d'IA à haut risque, sauf s'il est interdit en vertu de l'article cinq, paragraphe un, point g).
+
+   C. Obligations d'information des personnes exposées et modalités de communication.
+
+      Les déployeurs sont tenus d'informer toutes les personnes physiques exposées au fonctionnement du système, y compris les enfants, qu'elles sont exposées à un système de reconnaissance des émotions ou de catégorisation biométrique en fonctionnement.
+
+      L'information doit être fournie de manière claire et reconnaissable, en respectant les exigences applicables en matière d'accessibilité pour répondre aux besoins des personnes physiques handicapées.
+
+      Les modalités de communication dépendent du lieu de déploiement, de la durée de l'exposition et de la nature des destinataires, et peuvent inclure des écrits, des icônes normalisées ou des messages oraux.
+
+      Par exemple, une fenêtre contextuelle peut informer un joueur de jeu vidéo que son visage est enregistré, ou un panneau peut indiquer dans une salle d'exposition que les images faciales sont capturées pour l'affectation à un groupe d'âge.
+
+      L'information doit être communiquée au plus tard au moment de la première interaction avec le système d'IA ou de la première exposition à celui-ci, conformément à l'article cinquante, paragraphe cinq.
+
+   D. Exception pour les fins de prévention et de détection des infractions pénales.
+
+      L'obligation d'information ne s'applique pas aux systèmes de reconnaissance des émotions et de catégorisation biométrique dont la loi autorise l'utilisation à des fins de prévention ou de détection des infractions pénales ou d'enquêtes.
+
+      Cette exception est soumise à des garanties appropriées pour les droits et libertés des tiers et doit être conforme au droit de l'Union.
+
+      L'utilisation non transparente est possible lorsque les règles légales régissant les pouvoirs des autorités répressives autorisent l'usage de ces systèmes sans en informer les personnes concernées.
+
+V. LE CODE DE BONNES PRATIQUES ET LE PROCESSUS DE CONFORMITÉ.
+
+   A. Rôle et structure du Code de bonnes pratiques pour les fournisseurs et déployeurs.
+
+      Le Code de bonnes pratiques est un outil volontaire conçu pour aider les fournisseurs et les déployeurs de systèmes d'IA générative à respecter les obligations de transparence de l'IA Act. Il vise à faciliter la mise en œuvre des articles cinquante, paragraphes deux, quatre et cinq du règlement.
+
+      Le document est structuré en deux sections distinctes pour répondre aux besoins spécifiques des acteurs. La section un s'adresse aux fournisseurs et traite du marquage et de la détection des contenus audio, image, vidéo ou texte.
+
+      La section deux concerne les déployeurs et définit les règles pour l'étiquetage des deepfakes ainsi que des publications textuelles générées ou manipulées par une IA. Elle offre également des conseils pratiques sur la présentation des étiquettes ou des icônes.
+
+      L'objectif principal est de promouvoir une application cohérente, pratique et proportionnée des règles de l'UE. Le code ne remplace pas l'IA Act ni les lignes directrices de la Commission, mais fournit un cadre reconnu pour démontrer la conformité.
+
+   B. Processus de rédaction et implication des parties prenantes.
+
+      Le code a été élaboré par des experts indépendants lors d'un processus multipartite facilité par l'AI Office. Ce processus de rédaction a impliqué plus de cent quatre-vingt-sept participants issus de l'industrie, du milieu académique et de la société civile.
+
+      Le travail s'est organisé autour de deux groupes de travail dirigés par des présidents et vice-présidents indépendants. Le premier groupe s'est concentré sur les obligations des fournisseurs, tandis que le second a traité les obligations des déployeurs.
+
+      La rédaction a suivi plusieurs cycles, conduits par six experts indépendants nommés par l'AI Office, avec des consultations des parties prenantes. Le processus a également pris en compte des études d'experts commandées par l'AI Office.
+
+      Des observateurs internationaux et européens ont également été invités à participer aux sessions plénières et aux ateliers thématiques. Cette approche collaborative visait à garantir que les solutions techniques soient conformes à l'état de la technique.
+
+   C. Avantages de l'adhésion au code et démonstration de la conformité.
+
+      L'adhésion au code est volontaire mais permet aux signataires de bénéficier d'une méthode simplifiée pour démontrer leur conformité. Cela apporte une prévisibilité et une sécurité juridique accrue dans tous les États membres de l'UE.
+
+      Les signataires contribuent également à des groupes de travail dédiés pour partager les pratiques et faire progresser la mise en œuvre du marquage. Cela réduit la charge administrative pour les entreprises qui choisissent de suivre ce cadre reconnu.
+
+      Les fournisseurs et déployeurs qui ne signent pas le code peuvent tout de même respecter la loi par d'autres moyens. Toutefois, ils devront démontrer individuellement que leurs mesures sont adéquates auprès des autorités de surveillance du marché.
+
+      Le code aide à distinguer les mesures obligatoires prévues par l'article cinquante des mesures purement volontaires. Il assure que les solutions techniques de marquage et de détection soient efficaces, interopérables, robustes et fiables.
+
+   D. Calendrier de mise en œuvre et échéances réglementaires.
+
+      Le processus de rédaction a débuté par une consultation en septembre deux mille vingt-cinq. Le premier projet de code a été publié le dix-sept décembre deux mille vingt-cinq, suivi d'une version finale le dix juin deux mille vingt-six.
+
+      Les obligations de transparence de l'article cinquante de l'IA Act deviendront applicables à partir du deux août deux mille vingt-six. Les systèmes d'IA mis sur le marché avant cette date bénéficient d'une période de transition jusqu'au deux décembre deux mille vingt-six.
+
+      À la fin du mois de juillet deux mille vingt-six, environ cent quatre-vingt-dix entreprises et organisations avaient déjà signé le code. L'AI Office prévoit de réviser le code au moins tous les deux ans pour suivre l'évolution technologique.
+
+      La Commission et l'AI Board ont confirmé que le code est un outil volontaire adéquat pour démontrer la conformité. Il est complété par les lignes directrices de la Commission sur le champ d'application de l'article cinquante, adoptées le cinq novembre deux mille vingt-six.
+
+VI. INTERACTIONS AVEC LES AUTRES CADRES JURIDIQUES DE L'UNION.
+
+   A. Conformité avec le droit sur la protection des données et la vie privée.
+
+      Les obligations de marquage et de détection ne portent pas sur l'identité de l'auteur mais sur l'origine artificielle du contenu.
+
+      Toute solution technique utilisée par les fournisseurs doit être conforme au droit de l'Union en matière de protection des données.
+
+      Cela inclut le respect des principes de protection des données dès la conception et par défaut ainsi que la minimisation des données.
+
+      Les informations relatives au créateur du contenu ne devraient pas être traitées lors de ces processus.
+
+      Toute autre donnée à caractère personnel traitée doit être supprimée dès que la finalité de la détection est atteinte.
+
+      La sécurité et la confidentialité des données doivent être garanties tout au long de l'application de ces mesures.
+
+   B. Articulation avec le Digital Services Act (DSA) et les plateformes en ligne.
+
+      Les obligations de l'article cinquante facilitent la mise en œuvre effective du DSA pour les acteurs de l'écosystème informationnel.
+
+      Les fournisseurs de très grandes plateformes en ligne (TGPL) et de très grands moteurs de recherche en ligne (TGMRL) doivent utiliser ces outils pour atténuer les risques systémiques.
+
+      Ces risques concernent notamment les effets négatifs sur les processus démocratiques, le débat public et les processus électoraux par le biais de la désinformation.
+
+      Les marquages lisibles par machine permettent à ces fournisseurs de détecter les contenus générés ou manipulés par une IA.
+
+      Cela aide les TGPL et les TGMRL à fournir un étiquetage et des informations appropriés pour réduire les risques de désinformation.
+
+      Les fournisseurs de plateformes et de moteurs de recherche sont encouragés à préserver et à permettre l'identification des marquages pour informer les personnes physiques.
+
+   C. Indépendance de l'évaluation de l'illégalité du contenu par rapport au marquage.
+
+      Le marquage ou l'étiquetage appliqué aux contenus ne doit pas influencer l'évaluation de l'illégalité du contenu spécifique.
+
+      Cette évaluation doit être effectuée uniquement au regard des règles régissant la légalité du contenu selon les cadres réglementaires applicables.
+
+      Par exemple, un contenu signalé pour des abus sexuels sur enfants ou pour violation du droit des marques doit être jugé selon ces lois respectives.
+
+      L'utilisation d'une étiquette n'a aucune incidence sur l'illégalité potentielle du contenu au regard du droit pénal ou du droit d'auteur.
+
+      Les obligations de l'article seize, paragraphe six, du DSA concernant le traitement des notifications de contenus illicites restent applicables.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre l'obligation de marquage lisible par machine et l'obligation de détection car le respect d'un seul critère ne suffit pas pour garantir la conformité.
+
+      Une confusion possible existe entre la production de contenus et la manipulation de contenus car la seconde s'applique aussi aux contenus non synthétiques déjà existants.
+
+      L'obligation de transparence ne porte pas sur l'identité de l'auteur du contenu mais sur son origine artificielle pour protéger l'intégrité de l'écosystème informationnel.
+
+      Il est important de noter que le code de bonnes pratiques est un outil volontaire alors que les exigences de l'article cinquante du règlement sur l'IA sont des obligations légales.
+
+      Les solutions techniques doivent être efficaces, interopérables, solides et fiables tout en respectant l'état de la technique et les limites technologiques actuelles.
+
+      L'obligation de transparence ne s'applique pas aux contenus qui ne sont pas destinés à être perçus ou interprétés par des personnes physiques comme le code source.
+
+EXEMPLES CITÉS.
+
+      Les systèmes d'IA effectuant une simple correction grammaticale ou une vérification orthographique bénéficient d'une exception car ils ne sont pas considérés comme une modification substantielle.
+
+      Le marquage est requis pour des modifications sémantiques comme la création d'images composites ou la synthèse de paroles réalistes imitant la voix d'une personne spécifique.
+
+      Les autorités peuvent utiliser des systèmes de reconnaissance des émotions ou de catégorisation biométrique sans informer les personnes si la loi l'autorise pour la prévention des infractions pénales.
+
+      À la fin du mois de juillet deux mille vingt-six, environ cent quatre-vingt-dix entreprises et organisations ont déjà signé le code de bonnes pratiques.
+
+      Les obligations de l'article cinquante deviennent applicables à partir du deux août deux mille vingt-six avec une période de transition pour les systèmes mis sur le marché avant cette date jusqu'au deux décembre deux mille vingt-six.

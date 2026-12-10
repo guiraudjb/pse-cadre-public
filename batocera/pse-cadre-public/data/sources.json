@@ -324,5 +324,92 @@
    "pages": 121,
    "taille": 2913777
   }
+ ],
+ "04-320 CNIL, Inria, PEReN et ANSSI - PANAME, audit de la confidentialité des modèles d'IA (2026)": [
+  {
+   "fichier": "source/web-cnil-paname.pdf",
+   "titre": "CNIL - PANAME",
+   "pages": 2,
+   "taille": 36903,
+   "url": "https://www.cnil.fr/fr/paname"
+  },
+  {
+   "fichier": "source/web-paname-readme.pdf",
+   "titre": "PANAME - README du dépôt (licence MIT)",
+   "pages": 6,
+   "taille": 57070,
+   "url": "https://github.com/paname-lib/paname"
+  }
+ ],
+ "04-330 DINUM - Notre IA, bilan à six mois de la stratégie d'IA de l'État (2026)": [
+  {
+   "fichier": "source/dinum-dp-notre-ia-bilan-6-mois.pdf",
+   "titre": "DINUM - Dossier de presse Notre IA, bilan à six mois (décembre 2026)",
+   "pages": 24,
+   "taille": 717363,
+   "url": "https://www.numerique.gouv.fr/documents/299/DP_-_Notre_IA_-_Bilan_6_mois.pdf"
+  },
+  {
+   "fichier": "source/web-dinum-adopt-ai.pdf",
+   "titre": "DINUM - Salon Adopt AI : ARIANE, DITSP et Inria",
+   "pages": 2,
+   "taille": 41380,
+   "url": "https://www.numerique.gouv.fr/sinformer/espace-presse/salon-adopt-ai-ariane-ditsp-inria-accelerer-deploiement-ia-sure-souveraine-services-publics/"
+  }
+ ],
+ "01-90 Commission européenne - Transparence de l'IA, article 50 de l'AI Act, vue d'ensemble et systèmes interagissant avec les personnes (2026)": [
+  {
+   "fichier": "source/ec-lignes-directrices-art50-fr.pdf",
+   "titre": "Commission européenne - Lignes directrices sur l'article 50 du règlement sur l'IA, C(2026) 7702 final (5 novembre 2026)",
+   "pages": 62,
+   "taille": 637625,
+   "url": "https://ec.europa.eu/newsroom/dae/redirection/document/134801"
+  }
+ ],
+ "01-100 Commission européenne - Transparence de l'IA, marquage des contenus générés et code de bonnes pratiques (2026)": [
+  {
+   "fichier": "source/ec-lignes-directrices-art50-fr.pdf",
+   "titre": "Commission européenne - Lignes directrices sur l'article 50 du règlement sur l'IA, C(2026) 7702 final (5 novembre 2026)",
+   "pages": 62,
+   "taille": 637625,
+   "url": "https://ec.europa.eu/newsroom/dae/redirection/document/134801"
+  },
+  {
+   "fichier": "source/ec-code-practice-transparency-final.pdf",
+   "titre": "Commission européenne - Code of practice on transparency of AI-generated content (version finale, 10 juin 2026, en anglais)",
+   "pages": 38,
+   "taille": 1213943,
+   "url": "https://ec.europa.eu/newsroom/dae/redirection/document/129555"
+  },
+  {
+   "fichier": "source/web-ec-code-practice-ai-content.pdf",
+   "titre": "Commission européenne - Code of practice on AI-generated content",
+   "pages": 3,
+   "taille": 41315,
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
+  },
+  {
+   "fichier": "source/web-ec-faq-code-practice.pdf",
+   "titre": "Commission européenne - FAQ du code de bonnes pratiques",
+   "pages": 2,
+   "taille": 39489,
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
+  }
+ ],
+ "01-110 Commission européenne - Transparence de l'IA, hypertrucages, textes d'intérêt public et application de l'article 50 (2026)": [
+  {
+   "fichier": "source/ec-lignes-directrices-art50-fr.pdf",
+   "titre": "Commission européenne - Lignes directrices sur l'article 50 du règlement sur l'IA, C(2026) 7702 final (5 novembre 2026)",
+   "pages": 62,
+   "taille": 637625,
+   "url": "https://ec.europa.eu/newsroom/dae/redirection/document/134801"
+  },
+  {
+   "fichier": "source/web-ec-guidelines-transparency.pdf",
+   "titre": "Commission européenne - Guidelines on transparency of AI-generated content",
+   "pages": 2,
+   "taille": 36461,
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-transparency-ai-generated-content"
+  }
  ]
 }

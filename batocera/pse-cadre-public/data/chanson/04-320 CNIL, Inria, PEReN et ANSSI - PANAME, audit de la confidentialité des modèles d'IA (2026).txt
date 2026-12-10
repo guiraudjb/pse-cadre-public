@@ -1,0 +1,53 @@
+TITRE : Audit Paname Riddim
+
+[Intro]
+Écoute le son de la régulation et de la science
+Pour protéger tes données avec vigilance
+
+[Couplet 1]
+En deux mille vingt-cinq le projet est lancé
+Par la CNIL et l'Inria bien orchestré
+L'ANSSI et le PEReN sont dans le consortium
+Pour éviter que les données ne partent en perdition
+Les modèles mémorisent des exemples précis
+Risquant de restituer ce qui est confidentiel ici
+Le RGPD impose un cadre très rigoureux
+Pour que la protection des données soit toujours mieux
+
+[Refrain]
+PANAME c'est l'audit pour l'intelligence artificielle
+Évaluer la mémorisation de façon très réelle
+Pas de certification mais un outil d'aide à la décision
+Pour la confidentialité, c'est la bonne direction
+
+[Couplet 2]
+L'inférence d'appartenance ou la reconstruction
+Sont les techniques pour tester chaque extraction
+Le CEPD l'a dit dans son avis de décembre deux mille vingt-quatre
+Un modèle n'est pas anonyme sans un examen de maître
+La librairie est open source sous licence MIT
+Avec des wrappers pour OpenAI ou TorchClassifier
+Installée par pip install paname c'est très simple
+Pour tester les modèles sans faire de trop grands exemples
+
+[Refrain]
+PANAME c'est l'audit pour l'intelligence artificielle
+Évaluer la mémorisation de façon très réelle
+Pas de certification mais un outil d'aide à la décision
+Pour la confidentialité, c'est la bonne direction
+
+[Pont]
+Le huit décembre deux mille vingt-six la version est sortie
+Après trente industriels qui l'ont déjà expérimentée
+L'ANR finance ce travail avec la référence ANR-vingt-cinq-APEV-zéro-zéro-zéro-un
+Pour que la science et la loi ne fassent plus qu'un
+
+[Refrain final]
+PANAME c'est l'audit pour l'intelligence artificielle
+Évaluer la mémorisation de façon très réelle
+Pas de certification mais un outil d'aide à la décision
+Pour la confidentialité, c'est la bonne direction
+
+[Outro]
+Reste vigilant car les risques évoluent sans cesse
+Avec PANAME, la protection est une promesse

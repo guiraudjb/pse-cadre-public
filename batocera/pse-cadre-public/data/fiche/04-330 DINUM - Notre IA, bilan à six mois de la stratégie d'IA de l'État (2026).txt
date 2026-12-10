@@ -1,0 +1,275 @@
+BILAN À SIX MOIS DE LA STRATÉGIE D'INTELLIGENCE ARTIFICIELLE DE L'ÉTAT EN deux mille vingt-six.
+
+LEXIQUE COMPLET.
+
+      La DINUM désigne la direction interministérielle du numérique, qui conduit la stratégie numérique de l'État et deviendra l'ARIANE le premier janvier deux mille vingt-sept.
+
+      L'ARIANE désigne l'autorité et l'architecte technique de l'État qui succédera à la DINUM pour piloter le socle commun et les infrastructures stratégiques.
+
+      La DITP désigne la direction interministérielle de la transformation publique qui pilote le programme de transformation publique défini par le Gouvernement.
+
+      La DITSP désigne la direction interministérielle de la transformation et des services publics qui sera créée le premier janvier deux mille vingt-sept à partir de la DITP et de cinquante-huit agents de la DINUM.
+
+      L'Inria désigne l'institut national de recherche en sciences et technologies du numérique qui collabore avec l'État via deux accords-cadres signés le huit décembre deux mille vingt-six.
+
+      L'Assistant désigne l'outil conversationnel souverain de l'État qui a déjà été utilisé par quatre-vingt mille agents.
+
+      Le serveur MCP désigne le serveur Model Context Protocol officiel pour data.gouv.fr qui permet d'interroger les données publiques en langage naturel.
+
+      Le partenariat avec Mistral AI désigne l'accord signé en septembre deux mille vingt-six pour mettre l'IA de frontière au service de la cybersécurité, de la justice et de la lutte contre la fraude.
+
+      La DGAFP désigne la direction générale de l'administration et de la fonction publique qui participe au pilotage du déploiement de l'IA avec la DITP et la DINUM.
+
+      Le socle interministériel d'IA désigne l'infrastructure de confiance qui traite soixante milliards de tokens par mois et propose douze modèles au catalogue.
+
+      Transcripts désigne l'outil de transcription et de résumé de réunions qui a permis d'économiser environ vingt-deux mille cinq cents heures de rédaction de comptes rendus.
+
+      Le Pacte numérique et IA désigne un cadre structurant la relation entre l'État et la filière française pour l'usage des technologies d'intelligence artificielle.
+
+COURS DÉTAILLÉ.
+
+I. ÉDITORIAL ET VISION STRATÉGIQUE.
+
+   A. Les trois piliers : utile, humaine et souveraine.
+
+      La stratégie de l'État repose sur un cap fixé le seize juin pour une intelligence artificielle utile, humaine et souveraine au service des services publics.
+
+      L'utilité se traduit par des outils concrets qui redonnent du temps aux agents, améliorent la qualité du service rendu aux usagers et renforcent les fonctions support.
+
+      La dimension humaine place le dialogue social et la formation au cœur du dispositif, avec une volonté de mieux appréhender les effets de l'IA sur le travail.
+
+      La souveraineté impose de ne pas bâtir les services de demain sur des technologies non maîtrisées en construisant des capacités de frontière avec des champions comme Mistral AI.
+
+      L'État cherche à réduire ses dépendances en réinternalisant ses compétences et en utilisant un socle interministériel hébergé sur un cloud de confiance.
+
+   B. Les objectifs de déploiement et les premiers résultats.
+
+      Le plan systémique de déploiement visait une trentaine d'engagements précis dont le bilan à six mois montre une accélération des usages.
+
+      L'Assistant conversationnel souverain a déjà été utilisé par quatre-vingt mille agents, avec trente-neuf mille utilisateurs actifs enregistrés en novembre deux mille vingt-six.
+
+      L'outil Transcripts a permis de transcrire quarante-cinq mille heures de réunions, ce qui représente environ vingt-deux mille cinq cents heures de rédaction de comptes rendus économisées.
+
+      Le partenariat avec Mistral AI est déjà opérationnel pour des missions de cybersécurité, de lutte contre la fraude et de traitement des contentieux de masse.
+
+      Le serveur MCP de data.gouv.fr a traité près de deux millions d'appels d'outils depuis février deux mille vingt-six pour rendre les données publiques accessibles aux IA.
+
+      Le socle interministériel d'IA traite désormais soixante milliards de tokens par mois grâce à un catalogue de douze modèles.
+
+   C. Les défis de convergence et de montée en compétences.
+
+      L'ouverture d'outils conçus pour un seul ministère à l'ensemble des administrations demande plus de temps et de compétences que prévu.
+
+      La convergence des assistants ministériels vers un socle commun est un chantier majeur qui nécessite de concilier les besoins avec les règles de sécurité.
+
+      Le déploiement massif de l'IA exige une montée en compétences rapide, notamment pour les managers qui restent une priorité pour deux mille vingt-sept.
+
+      Le projet de loi de finances pour deux mille vingt-sept prévoit la réinternalisation de plus de quatre cents emplois dans le numérique pour reprendre la maîtrise des compétences stratégiques.
+
+      Le dialogue social a été complexe puisque les négociations avec les organisations syndicales n'ont pas abouti à un accord majoritaire à l'automne deux mille vingt-six.
+
+      La transformation de l'organisation passe par la création au premier janvier deux mille vingt-sept de deux nouvelles directions, l'ARIANE et la DITSP.
+
+II. LES OUTILS D'IA AU SERVICE DE L'UTILITÉ PUBLIQUE.
+
+   A. L'Assistant et sa généralisation aux agents de l'État.
+
+      L'Assistant est l'outil conversationnel souverain de l'État qui a été ouvert à tous les agents depuis le seize juin deux mille vingt-six.
+
+      Au vingt-cinq novembre deux mille vingt-six, quatre-vingt mille agents ont déjà utilisé cet outil et trente-neuf mille sont des utilisateurs actifs en novembre.
+
+      L'outil a permis d'échanger deux virgule cinq millions de messages et s'enrichit de fonctionnalités comme la génération de diapositives ou l'analyse de tableaux.
+
+      Au premier semestre deux mille vingt-sept, l'Assistant sera connecté à Fichiers, l'espace de stockage et d'édition collaborative souverain de l'État.
+
+      Le ministère des Armées utilise GenIAl, un assistant capable de réaliser des tâches complexes en plusieurs étapes grâce à l'IA agentique.
+
+   B. Le partenariat avec Mistral AI pour l'IA de frontière.
+
+      Un partenariat a été signé en septembre deux mille vingt-six avec Mistral AI pour mettre l'IA de frontière au service de missions essentielles.
+
+      Les trois priorités de cet accord concernent la cybersécurité, la justice et la lutte contre la fraude.
+
+      En cybersécurité, la DINUM et la DGFiP construisent une plateforme de recherche et de correction des vulnérabilités avec les ingénieurs de Mistral AI.
+
+      Dans le domaine de la justice, l'outil Mon Assistant Pénal transforme des dossiers numérisés de plusieurs centaines de pages en informations exploitables.
+
+      Un club des utilisateurs de Mistral AI dans l'État est lancé sous la coordination de la future ARIANE pour partager les expériences.
+
+   C. Les solutions de transcription et de visioconférence souveraines.
+
+      L'outil Transcripts permet la prise de notes en un clic et a déjà été utilisé par dix mille trois cents agents.
+
+      Depuis juin deux mille vingt-six, quarante-cinq mille heures de réunions ont été transcrites, ce qui représente environ vingt-deux mille cinq cents heures de rédaction de comptes rendus économisées.
+
+      Transcripts sort de sa version bêta en intégrant les modèles premium de la start-up française pyannoteAI pour une meilleure reconnaissance des intervenants.
+
+      La solution de visioconférence de référence de l'État, nommée Visio, permet également la transcription automatique et le sous-titrage.
+
+      En novembre deux mille vingt-six, un record de onze mille quatre cents réunions transcrites par l'IA de Visio a été atteint.
+
+   D. L'accessibilité des données publiques via le serveur MCP.
+
+      La DINUM met à disposition depuis le début de l'année deux mille vingt-six un serveur MCP officiel pour data.gouv.fr.
+
+      Ce serveur permet d'interroger les données publiques en langage naturel sans nécessiter de développement spécifique ni de clé d'accès.
+
+      Depuis février deux mille vingt-six, le serveur a déjà traité près de deux millions d'appels d'outils au bénéfice des entreprises et des citoyens.
+
+      Le code du serveur est ouvert et a reçu mille étoiles pour son code ouvert.
+
+      Les entreprises peuvent utiliser ce socle pour l'immobilier, la prospection commerciale ou la réalisation d'études de marché.
+
+III. L'ACCOMPAGNEMENT ET LA FORMATION DES AGENTS PUBLICS.
+
+   A. Le dialogue social et le cadre d'usage.
+
+      La négociation avec les organisations syndicales et les employeurs publics des trois versants de la fonction publique a été conduite jusqu'à son terme sans aboutir à un accord majoritaire.
+
+      Malgré l'absence d'accord majoritaire, l'État a décidé de mettre en œuvre certaines mesures discutées pour renforcer la formation et mieux appréhender les effets de l'IA sur le travail.
+
+      Le dialogue social se traduit concrètement par le renforcement de la formation des agents et de leurs encadrants ainsi que par la mesure de l'impact de l'IA sur les conditions de travail.
+
+      Un guide d'usage de l'IA a été publié en juin pour donner un cadre clair à tous les agents de l'État.
+
+      Ce guide d'usage a déjà été consulté plus de vingt mille fois, ce qui en fait l'une des pages les plus consultées du site ia.numerique.gouv.fr.
+
+   B. L'intégration de l'IA dans les écoles du service public.
+
+      L'IA est désormais enseignée dans tous les instituts du service public, comme les anciens instituts régionaux d'administration, dès la rentrée deux mille vingt-six.
+
+      Cet enseignement est intégré aux cursus de formation tant en formation initiale qu'en formation continue.
+
+      L'objectif est de renforcer les compétences des futurs agents dès leur entrée dans le service public.
+
+   C. Les partenariats de recherche avec l'Inria.
+
+      La DITP et la DINUM ont signé chacune un accord-cadre de collaboration avec l'Inria pour une durée de trois ans afin de mettre la recherche au service de l'action publique.
+
+      Ces partenariats visent à mobiliser l'expertise des chercheurs pour la formation des agents, l'évaluation des usages et de leurs effets, ainsi que pour éclairer les choix technologiques de l'État.
+
+      Les accords s'organisent autour de projets technologiques conjoints sur des thèmes prioritaires comme l'IA frugale et le renforcement de la filière industrielle française du numérique.
+
+      Un programme de mobilité partielle entre l'Inria et les administrations engagées dans la transformation numérique est également prévu.
+
+      Ces collaborations s'inscrivent dans le cadre du Programme Apollo de l'Inria pour diffuser des solutions numériques de l'état de l'art dans les services publics.
+
+   D. Les programmes de formation pour les agents et les managers.
+
+      L'État s'est engagé à former d'ici deux mille vingt-sept les agents les plus directement concernés par l'IA à partir d'un socle commun de ressources.
+
+      Dans les ministères économiques et financiers, plus de cinquante-trois mille agents ont déjà suivi le module de formation Découvrir les IA génératives sur la plateforme Mentor.
+
+      Un module plus avancé intitulé Fonctionnement des intelligences artificielles est disponible sur la plateforme de l'IGPDE.
+
+      Le déploiement d'une offre de formation dédiée aux managers est une priorité qui s'appuie sur les nouveaux partenariats avec l'Inria, la DINUM et la DGAFP.
+
+      Le Campus du numérique public a conçu une formation spécifique nommée IA et travail pour traiter des effets de l'IA sur les métiers, les compétences et le sens du travail.
+
+IV. LA STRATÉGIE DE SOUVERAINETÉ ET DE PILOTAGE.
+
+   A. La réinternalisation des compétences numériques.
+
+      L'État a pris l'engagement de réinternaliser ses compétences numériques stratégiques d'ici deux mille vingt-sept.
+
+      Le projet de loi de finances pour deux mille vingt-sept prévoit la réinternalisation de plus de quatre cents emplois dans le numérique.
+
+      Cette stratégie vise un objectif de un virgule cinq euros de prestations externes supprimées pour un euro investi en recrutement.
+
+      Ce financement sera assuré par une baisse des dépenses de prestations et l'optimisation des gains de productivité permis par l'IA.
+
+   B. La création des directions ARIANE et DITSP.
+
+      Les décrets de création des nouvelles directions ont été publiés le vingt-sept novembre deux mille vingt-six.
+
+      L'ARIANE, issue de la DINUM, sera l'autorité et l'architecte technique de l'État dès le premier janvier deux mille vingt-sept.
+
+      Elle pilotera le socle commun, les infrastructures stratégiques et coordonnera les grands partenariats technologiques.
+
+      La DITSP, issue de la DITP, verra le jour le premier janvier deux mille vingt-sept pour accompagner la transformation des processus et des services publics.
+
+      Par décret du vingt-sept novembre deux mille vingt-six, cinquante-huit agents de la DINUM rejoindront la DITP pour former cette nouvelle direction.
+
+   C. Les doctrines de développement et de mutualisation.
+
+      L'État a publié le quatre décembre deux mille vingt-six une doctrine pour le développement logiciel visant à construire des capacités de frontière souveraines avec Mistral AI.
+
+      Cette doctrine permet d'expérimenter les modèles du marché sans créer de dépendances durables pour les applications et les processus métiers.
+
+      Les achats individuels d'outils du marché sont proscrits au profit d'un accès organisé via des supports contractuels communs.
+
+      Une seconde doctrine fixe les règles de mutualisation des infrastructures et des outils généralistes d'IA.
+
+      Chaque ministère doit s'appuyer sur le socle interministériel et contribuer à son financement dès deux mille vingt-sept.
+
+   D. Le socle interministériel et la maîtrise des coûts.
+
+      Le socle interministériel d'IA traite soixante milliards de tokens par mois sur un cloud de confiance.
+
+      Il propose un catalogue de douze modèles d'IA et des capacités de recherche et d'analyse documentaire.
+
+      L'infrastructure s'appuie sur cinquante-huit GPU en production depuis septembre sur des clouds de confiance comme Outscale ou Nubo.
+
+      Pour garantir la transparence, le coût effectif au token du socle sera rendu public chaque trimestre.
+
+      Tous les ministères ont accepté de cofinancer ce socle en deux mille vingt-sept.
+
+V. EXEMPLES D'APPLICATIONS MÉTIERS ET MUTUALISATIONS MINISTÉRIELLES.
+
+   A. Cas d'usage par secteurs : Justice, Intérieur, Éducation et Santé.
+
+      Dans le secteur de la Justice, l'outil Mon Assistant Pénal utilise les modèles de Mistral AI pour transformer des dossiers numérisés de plusieurs centaines de pages en informations exploitables. L'outil Transcripts est également en cours d'expérimentation auprès des services de probation et de l'insertion ainsi que de la protection judiciaire de la jeunesse.
+
+      Le ministère de l'Intérieur déploie plusieurs solutions comme PredNatInf qui préselectionne automatiquement le code de l'infraction pour les policiers et les gendarmes avec deux cent dix mille appels par mois. L'outil Parole permet de diviser par trois le temps de retranscription des auditions et des interceptions judiciaires.
+
+      L'outil AIGLE analyse les images captées par moyens aériens pour détecter une trace du vivant et doit équiper vingt et un pelotons de gendarmerie de haute montagne d'ici deux mille vingt-sept. L'agent conversationnel L'Agent fournit également des réponses sourcées à tous les policiers et gendarmes.
+
+      Dans l'Éducation nationale, le tuteur socratique AnSu guide les élèves par des questions plutôt que par des réponses et est actuellement en version bêta auprès de plus de quatre cents enseignants. L'enseignement de l'IA est désormais intégré dans tous les cursus de formation des instituts du service public.
+
+      Le secteur de la Santé s'appuie sur le projet SARTRE pour mieux cibler les inspections et les contrôles des ARS. Le projet GRAAL facilite de son côté l'analyse des amendements parlementaires pour le financement de la sécurité sociale.
+
+   B. L'exemple de la transformation numérique à Bercy.
+
+      Les ministères économiques et financiers créent la direction de l'intelligence artificielle et du numérique, qui succédera au service du numérique. Cette nouvelle direction DIAN sera officialisée par un texte réglementaire dont la publication est imminente.
+
+      Les cent vingt-cinq mille agents des ministères financiers ont accès à L'Assistant interministériel ou à l'assistant basé sur l'outil GenIAl pour la DGFiP. Plus de cinquante-trois mille agents ont déjà suivi le module de formation sur la plateforme Mentor.
+
+      Un moteur de recherche augmenté par l'IA est en production sur impots.gouv.fr depuis le printemps deux mille vingt-six. L'outil Dépenses éclairées dans Chorus sera généralisé à tous les utilisateurs en février deux mille vingt-sept pour un gain de deux mille jours-hommes par an.
+
+      Le service du numérique construit une Usine IA souveraine qui intègre l'IA agentique de la conception à la maintenance. Le projet s'accompagne d'un groupe de travail sur le développement agentique dont les conclusions seront livrées à l'interministériel fin janvier deux mille vingt-sept.
+
+   C. La mutualisation des solutions entre administrations.
+
+      L'État privilégie la convergence des outils ministériels vers un socle commun comme l'Assistant qui intègre désormais des briques de l'écologie et de l'Intérieur. La feuille de route commune entre GenIAl et L'Assistant sera élaborée pour deux mille vingt-sept.
+
+      La brique DocumentIA, née de l'expérience DossierFacile pour le logement, est devenue un outil commun réutilisé par d'autres services comme les démarches numériques ou France Compétences.
+
+      Le programme ILaaS fédère les compétences et les infrastructures d'IA de vingt-cinq établissements d'enseignement supérieur. Son offre d'API dessert trois cents applications dans cent établissements relevant de plusieurs ministères.
+
+      Le ministère de la Culture utilise Compar:IA pour comparer les modèles d'IA et constituer des jeux de données francophones. Ce projet évolue vers une dimension européenne au sein du consortium ALT-EDIC.
+
+      La DGAFP déploie Mon Assistant RH auprès de mille deux cents gestionnaires des secrétariats généraux communs départementaux d'ici le premier trimestre deux mille vingt-sept. L'outil affiche un gain de temps moyen de onze minutes par réponse.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre la DINUM avec la future ARIANE qui sera l'autorité technique de l'État dès le premier janvier deux mille vingt-sept.
+
+      La DITP deviendra la DITSP pour piloter la transformation et les services publics à la même date.
+
+      L'accord avec les syndicats n'a pas abouti à un accord majoritaire malgré le soutien de quatre organisations représentant quarante pour cent des voix.
+
+      L'État peut expérimenter des modèles étrangers mais la doctrine interdit de les intégrer durablement pour éviter de nouvelles dépendances.
+
+      La stratégie ne consiste pas à multiplier les projets mais à concentrer les forces sur des outils communs et mutualisés.
+
+EXEMPLES CITÉS.
+
+      L'Assistant est un outil conversationnel souverain qui a déjà été utilisé par quatre-vingt mille agents.
+
+      Le partenariat avec Mistral AI se concentre sur trois priorités que sont la cybersécurité, la justice et la lutte contre la fraude.
+
+      Le serveur MCP de data.gouv.fr a déjà traité près de deux millions d'appels d'outils depuis février deux mille vingt-six.
+
+      L'outil Transcripts a permis d'économiser environ vingt-deux mille cinq cents heures de rédaction de comptes rendus grâce à la transcription de quarante-cinq mille heures de réunions.
+
+      Le projet de loi de finances pour deux mille vingt-sept prévoit la réinternalisation de plus de quatre cents emplois dans le numérique.
