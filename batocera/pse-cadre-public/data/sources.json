@@ -327,6 +327,13 @@
  ],
  "04-320 CNIL, Inria, PEReN et ANSSI - PANAME, audit de la confidentialité des modèles d'IA (2026)": [
   {
+   "fichier": "source/inesia-paname.pdf",
+   "titre": "INESIA - PANAME, rapport d'évaluation de la confidentialité des modèles d'IA (7 décembre 2026, en anglais)",
+   "pages": 12,
+   "taille": 325031,
+   "url": "https://www.sgdsn.gouv.fr/files/files/Publications/PANAME.pdf"
+  },
+  {
    "fichier": "source/web-cnil-paname.pdf",
    "titre": "CNIL - PANAME",
    "pages": 2,
@@ -410,6 +417,128 @@
    "pages": 2,
    "taille": 36461,
    "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-transparency-ai-generated-content"
+  }
+ ],
+ "01-120 Union européenne - Omnibus numérique sur l'IA, règlement (UE) 2026-1744 modifiant l'AI Act": [
+  {
+   "fichier": "source/web-omnibus-2026-1744.pdf",
+   "titre": "EUR-Lex - Règlement (UE) 2026/1744 du 8 juillet 2026 modifiant le règlement (UE) 2024/1689 (omnibus numérique sur l'IA, JO L du 24/07/2026)",
+   "pages": 38,
+   "taille": 175396,
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=OJ:L_202601744"
+  },
+  {
+   "fichier": "source/web-ec-accord-omnibus.pdf",
+   "titre": "Commission européenne - EU agrees to simplify AI rules and ban nudification apps",
+   "pages": 1,
+   "taille": 33009,
+   "url": "https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens"
+  },
+  {
+   "fichier": "source/web-ec-nudification.pdf",
+   "titre": "Commission européenne - EU ban on AI nudification apps starts to apply (02/12/2026)",
+   "pages": 1,
+   "taille": 36004,
+   "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+  },
+  {
+   "fichier": "source/web-ec-consultation-interdictions.pdf",
+   "titre": "Commission européenne - Consultation on draft guidelines on prohibited practices (AI generating non-consensual intimate content)",
+   "pages": 1,
+   "taille": 33670,
+   "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+  }
+ ],
+ "01-130 Commission européenne - Classification des systèmes d'IA à haut risque, projet de lignes directrices (2026)": [
+  {
+   "fichier": "source/ec-hr-128559.pdf",
+   "titre": "Commission européenne - Projet de lignes directrices sur la classification des systèmes d'IA à haut risque, principes généraux (19 mai 2026, en anglais)",
+   "pages": 6,
+   "taille": 260362,
+   "url": "https://ec.europa.eu/newsroom/dae/redirection/document/128559"
+  },
+  {
+   "fichier": "source/ec-hr-128560.pdf",
+   "titre": "Commission européenne - Projet de lignes directrices haut risque, article 6(1) et annexe I (19 mai 2026, en anglais)",
+   "pages": 13,
+   "taille": 337928,
+   "url": "https://ec.europa.eu/newsroom/dae/redirection/document/128560"
+  },
+  {
+   "fichier": "source/ec-hr-128561.pdf",
+   "titre": "Commission européenne - Projet de lignes directrices haut risque, annexe III (19 mai 2026, en anglais)",
+   "pages": 148,
+   "taille": 1547742,
+   "url": "https://ec.europa.eu/newsroom/dae/redirection/document/128561"
+  },
+  {
+   "fichier": "source/web-ec-guidelines-high-risk.pdf",
+   "titre": "Commission européenne - Guidelines on AI high-risk systems",
+   "pages": 2,
+   "taille": 37407,
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-high-risk-systems"
+  }
+ ],
+ "04-340 CIANum - Après nous le déluge, gouverner dès maintenant les risques liés à l'IA (2026)": [
+  {
+   "fichier": "source/cianum-deluge.pdf",
+   "titre": "CIANum - Après nous, le déluge ? Gouverner (dès maintenant) les risques liés à l'intelligence artificielle (décembre 2026)",
+   "pages": 9,
+   "taille": 338321,
+   "url": "https://www.conseil-ia-numerique.fr/files/uploads/2026/Apr%C3%A8s%20nous%20le%20d%C3%A9luge%20-%20Gouverner%20d%C3%A8s%20maintenant%20les%20risques%20li%C3%A9s%20%C3%A0%20l'intelligence%20artificielle.pdf"
+  },
+  {
+   "fichier": "source/web-cianum-deluge-page.pdf",
+   "titre": "CIANum - Après nous, le déluge ? Gouverner (dès maintenant) les risques liés à l'IA",
+   "pages": 2,
+   "taille": 60983,
+   "url": "https://www.conseil-ia-numerique.fr/nos-travaux/apres-nous-le-deluge-gouverner-des-maintenant-les-risques-lies-lia"
+  }
+ ],
+ "04-350 CNIL et Groupe VYV - IA conversationnelle et jeunes, la Voix des jeunesses et résolution mondiale sur l'IA dans l'éducation (2026)": [
+  {
+   "fichier": "source/web-cnil-vyv.pdf",
+   "titre": "CNIL - Le Groupe VYV et la CNIL publient « La Voix des jeunesses » (18/11/2026)",
+   "pages": 3,
+   "taille": 42966,
+   "url": "https://cnil.fr/fr/ia-conversationnelle-la-voix-des-jeunesses"
+  },
+  {
+   "fichier": "source/web-cnil-enquete-jeunes.pdf",
+   "titre": "CNIL - IA conversationnelle et santé mentale des jeunes : résultats de l'enquête européenne",
+   "pages": 2,
+   "taille": 41697,
+   "url": "https://www.cnil.fr/fr/ia-conversationnelle-et-sante-mentale-des-jeunes-resultats-de-lenquete-europeenne"
+  },
+  {
+   "fichier": "source/web-cnil-gpa-ia-education.pdf",
+   "titre": "CNIL - IA et éducation : une résolution mondiale pour la protection des données (20/11/2026)",
+   "pages": 2,
+   "taille": 38900,
+   "url": "https://www.cnil.fr/fr/gpa-ia-education"
+  },
+  {
+   "fichier": "source/gpa-resolution-ia-education.pdf",
+   "titre": "Assemblée mondiale pour la protection de la vie privée - Résolution sur l'IA dans le secteur de l'éducation (novembre 2026)",
+   "pages": 26,
+   "taille": 610486,
+   "url": "https://globalprivacyassembly.com/wp-content/uploads/2026/12/DEWG-GPA-R%C3%A9solution-sur-lAI-dans-le-secteur-de-l%C3%A9ducation-FRA.pdf"
+  }
+ ],
+ "04-360 Cour des comptes - France Travail et l'intelligence artificielle (2026)": [
+  {
+   "fichier": "source/cc-france-travail-ia.pdf",
+   "titre": "Cour des comptes - Observations définitives S2025-1558, France Travail et l'intelligence artificielle (8 janvier 2026)",
+   "pages": 124,
+   "taille": 1317183,
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-01/20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf"
+  },
+  {
+   "fichier": "source/cc-france-travail-ia-reponse.pdf",
+   "titre": "Cour des comptes - France Travail et l'IA, réponse du directeur général de France Travail (23 décembre 2025)",
+   "pages": 5,
+   "taille": 175041,
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-01/20260108-S2025-1558-France-Travail-et-intelligence-artificielle-rep-DG-France-Travail.pdf"
   }
  ]
 }

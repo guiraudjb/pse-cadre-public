@@ -1,0 +1,317 @@
+ANALYSE DU RÈGLEMENT (UE) 2026/1744 MODIFIANT L'AI ACT ET LE TRAIN DE MESURES OMNIBUS NUMÉRIQUE SUR L'IA.
+
+LEXIQUE COMPLET.
+
+      L'AI Act désigne le règlement (UE) 2024/1689 qui établit des règles harmonisées concernant l'intelligence artificielle.
+
+      Le Digital Omnibus sur l'IA désigne le règlement (UE) 2026/1744 modifiant l'AI Act pour simplifier la mise en œuvre des règles.
+
+      Les systèmes d'IA à haut risque désignent les systèmes classés selon l'article six du règlement (UE) 2024/1689, dont l'application est reportée au deux décembre deux mille vingt-sept pour l'annexe III et au deux août deux mille vingt-huit pour l'annexe I.
+
+      Les applications de nudification désignent les systèmes d'IA qui génèrent ou manipulent du matériel intime non consenti et qui sont interdits à partir du deux décembre deux mille vingt-six.
+
+      Le Bureau de l'IA désigne l'organisme chargé de la surveillance et du contrôle de certains systèmes d'IA, notamment les modèles à usage général.
+
+      Les PME désignent les micro, petites et moyennes entreprises telles que définies par la recommandation 2003/361/CE.
+
+      Les petites entreprises à moyenne capitalisation désignent les entreprises qui sortent du cadre de la définition des PME selon la recommandation (UE) 2025/1099.
+
+      Le Comité IA désigne l'organisme qui soutient la Commission et les États membres en émettant des recommandations pour promouvoir la maîtrise de l'IA.
+
+      Les bacs à sable réglementaires désignent des environnements contrôlés permettant de tester des systèmes d'IA innovants pendant une durée limitée.
+
+      Les organismes notifiés désignent les entités chargées d'effectuer des évaluations de la conformité pour certains systèmes d'IA à haut risque.
+
+COURS DÉTAILLÉ.
+
+I. CONTEXTE ET OBJECTIFS DE LA RÉFORME OMNIBUS.
+
+   A. Simplification et compétitivité pour les entreprises.
+
+      Le Digital Omnibus sur l'IA a été proposé par la Commission européenne dans le cadre de l'agenda de simplification de l'UE afin de renforcer la compétitivité de l'Europe.
+
+      Cette réforme vise à faciliter la mise en œuvre du règlement (UE) 2024/1689 pour les entreprises de l'UE tout en préservant les bénéfices pour la sécurité et les droits fondamentaux.
+
+      L'accord politique établit un calendrier de mise en œuvre clair pour les règles régissant les systèmes d'IA à haut risque.
+
+      Les règles pour les systèmes utilisés dans des domaines comme la biométrie, les infrastructures critiques ou l'éducation s'appliqueront à partir du deux décembre deux mille vingt-sept.
+
+      Pour les systèmes intégrés dans des produits tels que les jouets ou les ascenseurs, les règles entreront en application le deux août deux mille vingt-huit.
+
+   B. Soutien aux PME et aux petites entreprises à moyenne capitalisation.
+
+      La réforme introduit de nouvelles définitions pour les PME et les petites entreprises à moyenne capitalisation afin de mieux cibler le soutien réglementaire.
+
+      Les petites entreprises à moyenne capitalisation bénéficient d'une transition harmonieuse pour éviter la charge administrative liée aux règles applicables aux grandes entreprises.
+
+      Les PME, les jeunes pousses et les petites entreprises à moyenne capitalisation peuvent bénéficier de procédures simplifiées pour l'établissement de leur système de gestion de la qualité.
+
+      La Commission doit également élaborer un formulaire de documentation technique simplifié pour répondre aux besoins spécifiques de ces structures.
+
+      L'accès aux bacs à sable réglementaires de l'IA mis en place par le Bureau de l'IA sera prioritaire pour les PME, les jeunes pousses et les petites entreprises à moyenne capitalisation.
+
+      Les sanctions en cas de violation doivent tenir compte de la viabilité économique des PME, des jeunes pousses et des petites entreprises à moyenne capitalisation.
+
+   C. Harmonisation avec les législations sectorielles.
+
+      Le règlement (UE) 2026/1744 modifie les règlements (UE) 2024/1689, (UE) 2018/1139 et (UE) 2023/1230 pour éviter les chevauchements et les interprétations incohérentes.
+
+      Il est possible de limiter l'application de certaines obligations du règlement (UE) 2024/1689 si une législation d'harmonisation de l'Union prévoit un niveau de protection équivalent ou supérieur.
+
+      La notion de composant de sécurité est clarifiée pour ne cibler que les systèmes d'IA ayant une incidence sur la santé et la sécurité des personnes ou des biens.
+
+      Le règlement (UE) 2023/1230 sur les machines est déplacé vers la section B de l'annexe I du règlement (UE) 2024/1689 pour adopter une approche sectorielle.
+
+      La Commission est chargée d'adopter des actes délégués pour modifier l'annexe III du règlement (UE) 2023/1230 afin d'intégrer les exigences de l'IA au plus tard le deux août deux mille vingt-huit.
+
+      L'interaction entre le règlement (UE) 2024/1689 et le règlement (UE) 2024/2847 est renforcée pour garantir la cybersécurité des produits comportant des éléments numériques.
+
+II. NOUVELLES INTERDICTIONS ET PROTECTION DES DROITS FONDAMENTAUX.
+
+   A. Interdiction des contenus intimes non consentis et de la nudification.
+
+      Le règlement (UE) 2026/1744 introduit de nouvelles interdictions qui entrent en application dès le deux décembre deux mille vingt-six.
+
+      Ces règles visent les systèmes d'IA qui génèrent ou manipulent des contenus intimes ou sexuellement explicites non consentis représentant des personnes physiques identifiables, conformément à l'article cinq, paragraphe un, point b bis, de l'AI Act.
+
+      L'interdiction concerne également les applications de nudification qui permettent de créer de tels contenus sans le consentement libre, spécifique, éclairé, univoque et explicite de la personne représentée.
+
+      Il est interdit de mettre sur le marché de l'Union européenne, de mettre en service ou d'utiliser ces systèmes d'IA.
+
+      Les violations de ces interdictions peuvent être sanctionnées par des amendes allant jusqu'à trente-cinq millions d'euros ou, pour une entreprise, jusqu'à sept pour cent de son chiffre d'affaires annuel mondial total.
+
+      La Commission européenne a déjà sollicité des informations auprès de Google Play, de l'Apple App Store, de Google Search et de Meta pour évaluer la disponibilité de ces applications de nudification.
+
+   B. Lutte contre les contenus d'abus sexuels sur enfants.
+
+      L'AI Omnibus interdit l'utilisation de systèmes d'IA qui génèrent et manipulent du matériel ou des spectacles au sens de la directive 2011/93/UE, selon l'article cinq, paragraphe un, point b ter, de l'AI Act.
+
+      Ces mesures visent à protéger les enfants contre les risques graves pour leur dignité et leurs droits fondamentaux découlant de la production de matériel relatif à des abus sexuels sur enfants.
+
+      L'interdiction s'applique aux contenus totalement ou partiellement artificiels qui présentent une menace pour la sécurité des mineurs.
+
+      Une exception est prévue pour les activités menées dans le cadre de compétences légales nationales, comme la prévention ou l'enquête pénale, conformément à l'article cinq, paragraphe un, de la directive 2011/93/UE.
+
+      Le Bureau de l'IA et les autorités nationales des États membres sont chargés de faire respecter ces interdictions pour protéger la société contre ces pratiques.
+
+   C. Définition du réalisme et des limites de l'interdiction.
+
+      Le terme réalisme désigne la représentation crédible et réelle du visage, de la voix ou du corps d'une personne, indépendamment du réalisme du contexte de la représentation.
+
+      L'interdiction se limite aux représentations réalistes de parties intimes telles que les organes génitaux, la zone pubienne, l'anus, les fesses dénudées ou les seins, mamelons et aréoles de femme dénudés.
+
+      Les représentations caricaturales ou physiquement impossibles du corps humain sont explicitement exclues du champ d'application de cette interdiction.
+
+      La manipulation de matériel existant n'est pas interdite si elle n'augmente pas l'exposition des parties intimes ni ne modifie la nature des activités sexuellement explicites représentées.
+
+      Sont exclus les contenus de nudité ne représentant pas de personnes physiques identifiables, les nus artistiques non réalistes et les applications médicales ou d'essayage virtuel.
+
+      Pour les fournisseurs, l'interdiction s'applique si la production de ce matériel est la destination du système ou si elle constitue un résultat raisonnablement prévisible sans mesures de sécurité adéquates.
+
+III. ÉVOLUTION DES OBLIGATIONS POUR LES FOURNISSEURS ET DÉPLOYEURS.
+
+   A. Renforcement de la maîtrise de l'IA par le personnel.
+
+      Les fournisseurs et les déployeurs de systèmes d'IA doivent désormais prendre des mesures pour favoriser le développement de la maîtrise de l'IA par leur personnel et les autres personnes chargées de l'exploitation des systèmes.
+
+      Cette obligation prend en compte les connaissances techniques, l'expérience, l'éducation et la formation des individus ainsi que le contexte d'utilisation des systèmes d'IA.
+
+      L'article quatre précise que cette obligation ne contraint pas les fournisseurs ou les déployeurs à garantir un niveau spécifique de maîtrise de l'IA pour un individu.
+
+      La Commission et les États membres doivent soutenir les efforts des opérateurs, en particulier les PME, en publiant des exemples pratiques sur la plateforme d'information unique prévue à l'article soixante-deux, paragraphe trois, point b).
+
+      Le Comité IA est chargé d'adopter des recommandations pour aider à promouvoir cette maîtrise en tenant compte des cadres européens de compétences.
+
+   B. Traitement exceptionnel des données pour la correction des biais.
+
+      L'article quatre bis autorise exceptionnellement le traitement de catégories particulières de données à caractère personnel pour la détection et la correction des biais dans les systèmes d'IA à haut risque.
+
+      Ce traitement est possible uniquement si la détection et la correction des biais ne peuvent pas être réalisées de manière efficace avec d'autres données, comme des données synthétiques ou anonymisées.
+
+      Les données traitées doivent être soumises à des limitations techniques strictes, notamment la pseudonymisation et l'utilisation des mesures les plus avancées en matière de sécurité et de protection de la vie privée.
+
+      Les fournisseurs et les déployeurs d'autres systèmes et modèles d'IA peuvent également traiter ces données si cela est strictement nécessaire pour prévenir des biais susceptibles de porter atteinte à la santé, à la sécurité ou aux droits fondamentaux.
+
+      Toutes les données à caractère personnel doivent être supprimées une fois que le biais a été corrigé ou que la période de conservation des données est expirée.
+
+   C. Simplification de la documentation technique pour les PME.
+
+      L'article onze prévoit que la documentation technique doit démontrer que le système d'IA à haut risque satisfait aux exigences de l'annexe IV de manière claire et intelligible.
+
+      Les PME, y compris les jeunes pousses, ainsi que les petites entreprises à moyenne capitalisation, ont la possibilité de fournir les éléments de cette documentation de manière simplifiée.
+
+      La Commission est chargée d'établir un formulaire de documentation technique simplifié spécifiquement ciblé sur les besoins de ces entreprises.
+
+      Lorsqu'une PME ou une petite entreprise à moyenne capitalisation choisit d'utiliser ce formulaire, les organismes notifiés sont tenus d'accepter la documentation aux fins de l'évaluation de la conformité.
+
+IV. CLASSIFICATION ET GESTION DES SYSTÈMES À HAUT RISQUE.
+
+   A. Redéfinition de la notion de composant de sécurité.
+
+      La notion de composant de sécurité est désormais ciblée pour n'inclure que les systèmes d'IA susceptibles d'avoir une incidence négative sur la santé et la sécurité des personnes ou des biens.
+
+      Un système d'IA remplit une fonction de sécurité lorsque sa destination, telle que déterminée par le fournisseur, consiste à prévenir ou à atténuer les risques pour la santé et la sécurité des personnes ou des biens.
+
+      Cette définition exclut explicitement les systèmes d'IA destinés uniquement à des fonctions liées à l'assistance aux utilisateurs, l'optimisation des performances, l'efficacité des services ou l'automatisation.
+
+      Le simple fait qu'un système d'IA soit intégré à un produit soumis à la législation d'harmonisation de l'Union ne signifie pas en soi qu'il remplit une fonction de sécurité.
+
+      Les systèmes d'IA dont la défaillance ou le dysfonctionnement mettrait en danger la santé et la sécurité sont systématiquement considérés comme des composants de sécurité.
+
+   B. Évaluation de la conformité et procédures pour les organismes notifiés.
+
+      Les organismes notifiés désignés en vertu de la législation d'harmonisation de l'Union de l'annexe I, section A, peuvent bénéficier d'une procédure de demande unique et d'une évaluation unifiée pour leur désignation.
+
+      Les organismes notifiés habilités à évaluer les systèmes d'IA à haut risque couverts par la législation d'harmonisation de l'Union doivent introduire une demande de désignation au plus tard le vingt-huit janvier deux mille vingt-huit.
+
+      Pour les systèmes d'IA à haut risque classés en vertu de l'article six, paragraphe un, et de l'annexe I, les règles s'appliqueront à partir du deux août deux mille vingt-huit.
+
+      Pour les systèmes d'IA classés en vertu de l'article six, paragraphe deux, et de l'annexe III, l'entrée en application des règles est fixée au deux décembre deux mille vingt-sept.
+
+      La Commission est chargée d'évaluer la conformité des systèmes d'IA à haut risque relevant de la compétence exclusive du Bureau de l'IA avant leur mise sur le marché.
+
+   C. Interaction avec la législation sur les machines et l'aviation.
+
+      L'utilisation de l'IA dans les machines est traitée par une approche sectorielle en déplaçant le règlement (UE) 2023/1230 de la section A à la section B de l'annexe I du règlement (UE) 2024/1689.
+
+      La Commission doit adopter des actes délégués modifiant l'annexe III du règlement (UE) 2023/1230 pour intégrer les exigences de santé et de sécurité au plus tard le deux août deux mille vingt-huit.
+
+      Le règlement (UE) 2018/1139 concernant l'aviation civile est modifié pour que la Commission tienne compte des exigences obligatoires du règlement (UE) 2024/1689 lors de l'adoption d'actes délégués ou d'exécution.
+
+      Cette modification vise à garantir que les exigences obligatoires pour les systèmes d'IA à haut risque sont pleinement couvertes dans le cadre de la législation sur l'aviation civile.
+
+V. GOUVERNANCE ET SURVEILLANCE DU MARCHÉ.
+
+   A. Rôle et pouvoirs étendus du Bureau européen de l'intelligence artificielle.
+
+      Le Bureau de l'IA dispose d'une compétence exclusive pour la surveillance et le contrôle des systèmes d'IA fondés sur des modèles d'IA à usage général lorsque le modèle et le système sont développés par le même fournisseur ou par des fournisseurs appartenant à la même entreprise. Cette compétence s'étend également aux systèmes d'IA qui constituent une très grande plateforme en ligne ou un très grand moteur de recherche en ligne au sens du règlement (UE) 2022/2065.
+
+      Le Bureau de l'IA exerce les fonctions d'une autorité de surveillance du marché et dispose de pouvoirs généraux pour garantir l'application effective du règlement (UE) 2024/1689. Il peut notamment demander des informations, procéder à des inspections et prendre des décisions concernant la non-conformité.
+
+      Le Bureau de l'IA est chargé des évaluations de la conformité et des essais pour les systèmes d'IA classés comme étant à haut risque relevant de sa compétence exclusive. La Commission peut confier la réalisation de ces essais ou évaluations à des organismes notifiés qui agissent au nom de la Commission.
+
+      Le Bureau de l'IA peut adopter des décisions rendant contraignants les engagements pris par un opérateur pour remédier à une non-conformité. Si les engagements ne sont pas respectés ou si les faits changent de manière importante, le Bureau peut rouvrir la procédure.
+
+      En cas de non-conformité, le Bureau de l'IA peut imposer des amendes administratives, dans les limites prévues à l'article quatre-vingt-dix-neuf, ou des astreintes. Pour les interdictions de l'article cinq, les amendes peuvent atteindre trente-cinq millions d'euros ou sept pour cent du chiffre d'affaires annuel mondial total pour une entreprise.
+
+   B. Coopération entre le Bureau de l'IA et les autorités nationales.
+
+      Le Bureau de l'IA et les autorités nationales compétentes coordonnent leurs activités et coopèrent au sein du Comité IA. Ils peuvent mettre en place conjointement des bacs à sable réglementaires de l'IA pour favoriser l'innovation.
+
+      Les autorités nationales de surveillance du marché peuvent demander au Bureau de l'IA d'évaluer une situation suspectée de non-conformité par l'intermédiaire du point de contact unique. Le Bureau de l'IA doit informer le point de contact de son intention d'agir au plus tard quatre mois après la réception de la demande.
+
+      Lorsqu'une autorité nationale de surveillance du marché suspecte une infraction, elle doit transmettre une demande motivée comprenant le nom de l'opérateur et la description des faits au Bureau de l'IA. Le Bureau de l'IA doit alors informer périodiquement le point de contact des évolutions de l'enquête.
+
+      Le Bureau de l'IA doit notifier sans retard injustifié à l'autorité de surveillance du marché nationale son intention de prendre une décision visant à interdire ou à retirer un système d'IA du marché. Cette coopération vise à garantir le respect des principes de coopération loyale et de non bis in idem.
+
+      Les autorités nationales compétentes apportent l'assistance nécessaire au Bureau de l'IA pour l'exercice de ses pouvoirs, notamment lors des inspections sur le territoire d'un État membre. Le Bureau de l'IA doit également informer l'autorité nationale de surveillance du marché avant de procéder à une inspection sur place.
+
+   C. Mécanismes de contrôle et pouvoirs d'enquête et d'inspection.
+
+      Le Bureau de l'IA peut décider d'engager une enquête sur une non-conformité suspectée et doit en informer l'opérateur concerné. Il peut agir de sa propre initiative ou suite à une réclamation reçue conformément à l'article quatre-vingt-cinq du règlement.
+
+      Le Bureau de l'IA dispose du pouvoir de procéder à des inspections à distance ou sur place pour mener ses enquêtes. Lors d'une inspection, les agents peuvent pénétrer dans les locaux commerciaux, examiner les livres et les données, ou encore apposer des scellés sur les registres.
+
+      Si une inspection nécessite une autorisation judiciaire selon le droit national, le Bureau de l'IA doit en faire la demande. L'autorité judiciaire nationale vérifie alors que les mesures coercitives ne sont ni arbitraires ni excessives.
+
+      Le Bureau de l'IA peut ordonner aux opérateurs de donner accès à leurs systèmes d'IA et de fournir des explications sur leur fonctionnement. Il peut également obliger un opérateur à conserver l'ensemble des données et documents nécessaires à l'évaluation de la conformité.
+
+      Les pouvoirs de surveillance du Bureau de l'IA sont soumis à un délai de prescription de cinq ans à compter du jour où l'infraction a été commise. Pour les décisions, ce délai de cinq ans court à compter du jour où la décision est devenue définitive.
+
+VI. DISPOSITIFS D'INNOVATION ET DE MISE EN ŒUVRE.
+
+   A. Développement des bacs à sable réglementaires au niveau de l'Union.
+
+      Les États membres doivent mettre en place au moins un bac à sable réglementaire de l'IA au niveau national qui sera opérationnel au plus tard le deux août deux mille vingt-sept.
+
+      Le Bureau de l'IA peut instaurer un bac à sable réglementaire au niveau de l'Union pour les systèmes d'IA relevant de l'article soixante-quinze, paragraphe un.
+
+      Ce bac à sable de l'Union est mis en œuvre en étroite coopération avec les autorités compétentes et offre un accès prioritaire aux PME, aux jeunes pousses ainsi qu'aux petites entreprises à moyenne capitalisation.
+
+      Les bacs à sable réglementaires offrent un environnement contrôlé pour le développement et la validation de systèmes d'IA innovants pendant une durée limitée selon un plan spécifique.
+
+      Ces environnements peuvent inclure des essais en conditions réelles qui sont supervisés et peuvent intégrer le plan d'essais prévu aux articles soixante et soixante bis.
+
+   B. Encadrement des essais en conditions réelles hors bac à sable.
+
+      Les fournisseurs de systèmes d'IA à haut risque listés à l'annexe III ou couverts par la législation d'harmonisation de l'annexe I, section A, peuvent effectuer des essais en conditions réelles en dehors des bacs à sable.
+
+      Ces essais peuvent être réalisés seuls ou en partenariat avec un ou plusieurs déployeurs à tout moment avant la mise sur le marché ou la mise en service du système.
+
+      Les États membres peuvent également autoriser des essais en conditions réelles pour les systèmes d'IA à haut risque couverts par la législation de l'annexe I, section B, selon des cadres qu'ils adoptent.
+
+      Ces cadres d'essais pour la section B doivent garantir un niveau élevé de protection de la santé, de la sécurité et des droits fondamentaux des personnes.
+
+      Les essais en conditions réelles ne doivent pas porter atteinte aux interdictions prévues par l'article cinq du règlement.
+
+   C. Élaboration de codes de bonnes pratiques et de lignes directrices.
+
+      La Commission encourage et facilite l'élaboration de codes de bonne pratique au niveau de l'Union pour aider à la mise en œuvre des obligations de détection, de marquage et d'étiquetage des contenus.
+
+      La Commission vérifie régulièrement l'adéquation de ces codes et peut adopter des actes d'exécution pour préciser des règles communes si elle estime qu'un code n'est pas approprié.
+
+      Des lignes directrices doivent être publiées par la Commission au plus tard le un août deux mille vingt-sept pour aider les opérateurs à se conformer aux exigences des sections deux et trois du chapitre III.
+
+      Ces lignes directrices doivent être élaborées en associant le Comité IA et en portant une attention particulière aux besoins des PME, des jeunes pousses et des petites entreprises à moyenne capitalisation.
+
+      La Commission publie également des exemples pratiques sur la plateforme d'information unique pour aider les fournisseurs et les déployeurs à respecter l'obligation de maîtrise de l'IA.
+
+VII. CALENDRIER D'APPLICATION ET SANCTIONS.
+
+   A. Échelonnement des dates d'entrée en application par catégorie de risque.
+
+      L'application des interdictions concernant les systèmes d'IA générant du matériel intime non consenti ou des abus sexuels sur enfants débute le deux décembre deux mille vingt-six.
+
+      Les règles régissant les systèmes d'IA à haut risque classés en vertu de l'article six, paragraphe deux, et de l'annexe III, entreront en application le deux décembre deux mille vingt-sept.
+
+      Pour les systèmes d'IA à haut risque classés en vertu de l'article six, paragraphe un, et de l'annexe I, la date d'application est fixée au deux août deux mille vingt-huit.
+
+      Les systèmes intégrés dans des produits tels que des jouets ou des ascenseurs verront leurs règles s'appliquer à partir du deux août deux mille vingt-huit.
+
+      L'entrée en vigueur générale du règlement est prévue le troisième jour suivant sa publication au Journal officiel de l'Union européenne.
+
+   B. Régime des sanctions financières et astreintes.
+
+      Les violations des interdictions peuvent être sanctionnées par des amendes allant jusqu'à trente-cinq millions d'euros.
+
+      Pour une entreprise, le montant de l'amende peut atteindre jusqu'à sept pour cent de son chiffre d'affaires annuel mondial total.
+
+      Le Bureau de l'IA peut imposer des astreintes pour forcer les opérateurs à se soumettre à une enquête ou à une inspection.
+
+      Ces astreintes ne doivent pas excéder cinq pour cent du revenu journalier moyen ou du chiffre d'affaires annuel mondial de l'opérateur par jour.
+
+      Dans le cas des petites entreprises à moyenne capitalisation, chaque amende est limitée au montant ou au pourcentage le plus faible entre les deux options prévues.
+
+   C. Périodes transitoires et délais de grâce.
+
+      Les fournisseurs de systèmes d'IA générative ayant mis leurs systèmes sur le marché avant le deux août deux mille vingt-six bénéficient d'une période transitoire de quatre mois pour s'adapter.
+
+      Pour les systèmes d'IA à haut risque, le délai de grâce de l'article cent onze, paragraphe deux, s'applique aux unités déjà mises sur le marché avant la date d'application.
+
+      Ce délai de grâce est maintenu tant que la conception du système d'IA à haut risque reste inchangée.
+
+      Toute modification importante de la conception après la date spécifiée entraîne l'obligation de se conformer pleinement à toutes les dispositions du règlement.
+
+      Les fournisseurs d'IA à usage général générant des contenus de synthèse doivent se conformer à l'article cinquante, paragraphe deux, d'ici le deux décembre deux mille vingt-six.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre la date d'application générale du règlement (UE) 2024/1689 avec les nouvelles échéances du règlement (UE) 2026/1744. Les règles pour les systèmes à haut risque s'appliqueront le deux décembre deux mille vingt-sept pour certains domaines et le deux août deux mille vingt-huit pour les systèmes intégrés dans des produits comme les jouets.
+
+      Une nuance importante concerne la définition du composant de sécurité qui ne doit inclure que les systèmes ayant une incidence sur la santé et la sécurité. Les systèmes destinés uniquement à l'assistance aux utilisateurs ou à l'optimisation des performances ne sont pas considérés comme des composants de sécurité.
+
+      L'interdiction des applications de nudification ne s'applique pas à toutes les formes de nudité ou de manipulation. Elle exclut les représentations caricaturales, les nus artistiques non réalistes et les cas où le consentement libre et explicite de la personne est obtenu.
+
+      Il existe une distinction entre la responsabilité du fournisseur et celle du déployeur concernant les contenus intimes non consentis. L'interdiction pour le fournisseur porte sur la mise sur le marché de systèmes dont la production de tels contenus est une destination ou un résultat prévisible.
+
+      La notion de réalisme est cruciale pour l'application des interdictions relatives au matériel intime non consenti. Le réalisme désigne la représentation crédible du visage, de la voix ou du corps, indépendamment du réalisme du contexte de la représentation.
+
+EXEMPLES CITÉS.
+
+      Les sanctions en cas de violation peuvent atteindre trente-cinq millions d'euros ou sept pour cent du chiffre d'affaires annuel mondial total pour une entreprise.
+
+      La Commission a adressé des demandes d'informations à Google Play, à l'Apple App Store, à Google Search et à Meta concernant la disponibilité des applications de nudification.
+
+      Le règlement (UE) 2026/1744 modifie les règlements (UE) 2024/1689, (UE) 2018/1139 et (UE) 2023/1230 pour simplifier la mise en œuvre des règles sur l'IA.
+
+      La consultation publique sur les lignes directrices concernant les pratiques interdites est ouverte du deux décembre deux mille vingt-six au huit janvier deux mille vingt-sept à 22:00 CET.

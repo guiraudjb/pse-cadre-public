@@ -1,0 +1,259 @@
+GUIDE DE RÉVISION SUR LA CLASSIFICATION DES SYSTÈMES D'IA À HAUT RISQUE SELON L'AI ACT.
+
+LEXIQUE COMPLET.
+
+      L'AI Act désigne le règlement de l'Union européenne 2024/1689 qui établit des règles harmonisées pour la mise sur le marché et l'utilisation de l'intelligence artificielle.
+
+      Le sigle IA désigne l'intelligence artificielle ; un système d'IA est défini comme un système basé sur une machine conçu pour fonctionner avec des niveaux d'autonomie variables.
+
+      Le terme système à haut risque désigne un système d'IA classé selon l'article six de l'AI Act car il présente un risque significatif pour la santé, la sécurité ou les droits fondamentaux.
+
+      L'article six(un) désigne la catégorie de systèmes à haut risque qui sont des produits ou des composants de sécurité couverts par la législation d'harmonisation de l'Union listée à l'annexe I.
+
+      L'article six(deux) désigne la catégorie de systèmes à haut risque qui relèvent des domaines d'utilisation spécifiques énumérés à l'annexe III de l'AI Act.
+
+      Le mécanisme de filtre désigne l'exception prévue à l'article six(trois) permettant d'exempter certains systèmes de l'annexe III de la classification à haut risque s'ils remplissent des conditions précises.
+
+      Le terme composant de sécurité désigne un composant d'un produit ou d'un système d'IA qui remplit une fonction de sécurité ou dont la défaillance met en danger la santé et la sécurité des personnes ou des biens.
+
+      Le sigle CJEU désigne la Cour de justice de l'Union européenne qui peut donner l'interprétation faisant autorité de l'AI Act.
+
+      Le terme profilage désigne tout traitement automatisé de données à caractère personnel ayant pour objectif d'évaluer certains aspects personnels relatifs à une personne physique.
+
+      Le sigle AI Board désigne le Comité européen de l'intelligence artificielle, ou Comité IA, qui réunit les États membres et fournit des contributions pour l'élaboration des lignes directrices.
+
+COURS DÉTAILLÉ.
+
+I. INTRODUCTION ET CADRE GÉNÉRAL DE LA CLASSIFICATION.
+
+   A. Objectifs et portée des lignes directrices de la Commission.
+
+      Les lignes directrices de la Commission visent à clarifier la classification des systèmes d'IA comme étant à haut risque en vertu de l'article six de l'AI Act.
+
+      Elles fournissent des principes généraux et une liste d'exemples pratiques pour aider les fournisseurs et les déployeurs dans leurs évaluations.
+
+      Il s'agit d'un projet, publié le dix-neuf mai deux mille vingt-six et soumis à une consultation ciblée jusqu'au vingt-trois juillet deux mille vingt-six, que la Commission doit encore adopter. Bien qu'elles ne soient pas juridiquement contraignantes, ces lignes directrices reflètent l'interprétation de la Commission et guideront l'application de la loi.
+
+      Leur portée est limitée uniquement à la classification pour déterminer si un système d'IA est à haut risque ou non.
+
+      Ces lignes directrices seront complétées ultérieurement par d'autres documents destinés à faciliter la conformité avec les obligations liées aux systèmes à haut risque.
+
+   B. Définition d'un système d'intelligence artificielle.
+
+      Avant toute classification comme haut risque, un système doit d'abord répondre à la définition d'un système d'IA selon l'article trois(un) de l'AI Act.
+
+      Un système d'IA est défini comme un système basé sur une machine, conçu pour fonctionner avec différents niveaux d'autonomie.
+
+      Ce type de système peut faire preuve d'adaptabilité après son déploiement et peut inférer, à partir des données d'entrée, comment générer des sorties.
+
+      Ces sorties peuvent prendre la forme de prédictions, de contenus, de recommandations ou de décisions capables d'influencer des environnements physiques ou virtuels.
+
+      Par conséquent, toutes les applications logicielles ou tous les systèmes de prise de décision automatisés ne tombent pas nécessairement dans le champ d'application de l'AI Act.
+
+   C. Importance de l'usage prévu et distinction avec le mauvais usage prévisible.
+
+      L'usage prévu d'un système d'IA joue un rôle crucial dans sa classification comme haut risque et dans l'évaluation de sa conformité.
+
+      Selon l'article trois(douze) de l'AI Act, l'usage prévu inclut l'utilisation pour laquelle le système est destiné par le fournisseur, incluant le contexte et les conditions d'utilisation.
+
+      Cette description doit figurer dans les instructions d'utilisation, la documentation technique ainsi que dans les documents promotionnels ou de vente.
+
+      Il est impératif de distinguer l'usage prévu du mauvais usage raisonnablement prévisible, lequel est défini à l'article trois(treize) comme une utilisation hors de l'usage prévu.
+
+      Si un fournisseur présente son système comme étant largement applicable sans limiter ses usages, son usage prévu sera considéré comme englobant les cas à haut risque.
+
+      Le simple fait d'exclure les usages à haut risque dans les conditions générales de vente est insuffisant si la présentation globale du produit les promeut.
+
+II. PRINCIPES DE CLASSIFICATION SELON L'ARTICLE six PARAGRAPHE un.
+
+   A. Critères pour les produits et composants de sécurité régulés.
+
+      L'article six(un) de l'AI Act établit les règles de classification pour les systèmes d'IA destinés à être utilisés comme composants de sécurité d'un produit ou pour les systèmes d'IA qui sont eux-mêmes des produits. Ces systèmes doivent être couverts par la législation d'harmonisation de l'Union listée à l'annexe I de l'AI Act.
+
+      La classification repose sur deux conditions cumulatives qui doivent être satisfaites pour qu'un système soit considéré comme à haut risque. La première condition exige que le système soit un produit régulé ou un composant de sécurité d'un produit couvert par l'annexe I.
+
+      La seconde condition impose que le produit dont le système est le composant de sécurité, ou le système d'IA lui-même, soit soumis à une évaluation de la conformité par un tiers. Cette approche vise à couvrir uniquement les systèmes affectant la sécurité des produits déjà réglementés.
+
+      Cette classification s'applique que le système d'IA soit intégré dans le produit ou qu'il soit mis sur le marché de manière indépendante. Un système fourni par exemple sous forme de mise à jour logicielle ou de service à distance peut ainsi être classé comme à haut risque.
+
+   B. Définition et scénarios du concept de composant de sécurité.
+
+      Selon l'article trois(quatorze) de l'AI Act, un composant de sécurité est un composant d'un produit ou d'un système d'IA qui remplit une fonction de sécurité ou dont la défaillance met en danger la santé et la sécurité des personnes ou des biens. Cette définition est autonome et indépendante des définitions présentes dans les autres législations de l'Union.
+
+      Le premier scénario concerne les systèmes qui remplissent une fonction de sécurité, ce qui signifie que leur finalité prévue est de prévenir ou d'atténuer les risques. Cela inclut des fonctions de surveillance, de détection de situations dangereuses ou de supervision d'un autre système de sécurité.
+
+      Le second scénario repose sur les conséquences d'une défaillance ou d'un dysfonctionnement qui mettrait en danger la santé et la sécurité. Ce scénario capture les systèmes qui contrôlent des processus dangereux et qui pourraient amplifier les risques en cas d'erreur de sortie ou de perte de disponibilité.
+
+      Il est important de noter que les fonctions liées à l'optimisation de la performance, au confort ou à la commodité ne sont pas considérées comme des fonctions de sécurité. Par exemple, un système d'IA optimisant la consommation d'énergie d'un thermostat n'est pas un composant de sécurité, sauf si sa défaillance peut provoquer un risque direct.
+
+   C. Exigence de l'évaluation de la conformité par un tiers.
+
+      Pour être classé comme à haut risque, le produit ou le système d'IA doit être soumis à une procédure d'évaluation de la conformité par un tiers. Cela signifie que le produit doit être considéré comme présentant des risques élevés de non-conformité nécessitant une protection de l'intérêt public.
+
+      L'AI Act ne détermine pas lui-même les procédures d'évaluation applicables mais s'appuie sur les procédures établies par la législation d'harmonisation de l'annexe I. Le choix du module d'évaluation doit être proportionné à la complexité du design et aux risques du produit.
+
+      La plupart des modules d'évaluation, à l'exception du module A, nécessitent l'intervention d'un organisme notifié. Le module A est réservé aux produits de faible complexité qui présentent un faible risque pour l'intérêt public.
+
+      Le fait qu'une législation puisse permettre à un fabricant de s'appuyer sur un contrôle interne basé sur des normes harmonisées n'affecte pas la classification à haut risque. La classification dépend de l'obligation de subir une surveillance réglementaire renforcée avant la mise sur le marché.
+
+III. PRINCIPES DE CLASSIFICATION SELON L'ARTICLE six PARAGRAPHE deux.
+
+   A. Les huit domaines d'application de l'annexe III.
+
+      L'article six paragraphe deux de l'AI Act classe comme haut risque certains systèmes d'IA autonomes qui, selon leur finalité prévue, présentent un risque significatif pour la santé, la sécurité ou les droits fondamentaux.
+
+      L'annexe III de l'AI Act énumère huit domaines larges qui sont particulièrement susceptibles de présenter ces risques.
+
+      Ces domaines incluent la biométrie, les infrastructures critiques, l'éducation et la formation professionnelle, ainsi que l'emploi et la gestion des travailleurs.
+
+      Les quatre autres domaines concernés sont l'accès aux services et prestations essentiels, l'application de la loi, la gestion des migrations, de l'asile et du contrôle des frontières, et l'administration de la justice et les processus démocratiques.
+
+      Seul un ensemble limité d'usages d'IA au sein de ces domaines est classé comme haut risque selon la liste exhaustive de l'annexe III.
+
+   B. Le mécanisme de filtrage pour l'exemption du haut risque.
+
+      L'article six paragraphe trois de l'AI Act permet aux fournisseurs d'exempter certains systèmes de la classification haut risque s'ils ne présentent pas de risques de dommages significatifs.
+
+      Ce mécanisme de filtrage s'applique si le système est destiné à effectuer une tâche procédurale étroite ou à améliorer le résultat d'une activité humaine préalablement terminée.
+
+      L'exemption est également possible si le système détecte des modèles de décision ou des écarts par rapport à des modèles antérieurs sans remplacer l'évaluation humaine, ou s'il effectue une tâche préparatoire à une évaluation.
+
+      Le fournisseur doit réaliser une auto-évaluation documentée et enregistrer le système dans la base de données de l'UE prévue à l'article soixante et onze de l'AI Act.
+
+      Cette auto-évaluation doit préciser la finalité du système, les raisons de la classification initiale selon l'article six paragraphe deux et les conditions de l'article six paragraphe trois qui s'appliquent.
+
+      Les autorités de surveillance du marché peuvent évaluer ces systèmes et imposer des sanctions selon l'article quatre-vingt-dix-neuf de l'AI Act en cas de mauvaise classification visant à contourner les obligations.
+
+   C. L'exception relative au profilage des personnes physiques.
+
+      Le mécanisme de filtrage de l'article six paragraphe trois ne peut pas être appliqué si le système d'IA effectue du profilage de personnes physiques.
+
+      Le profilage est défini comme toute forme de traitement automatisé de données à caractère personnel ayant pour objectif d'évaluer certains aspects personnels relatifs à une personne physique.
+
+      Pour que le profilage soit constitué, il faut un traitement automatisé, l'utilisation de données à caractère personnel et l'évaluation d'aspects personnels comme la performance au travail ou la santé.
+
+      Une simple classification basée sur des caractéristiques comme l'âge ou le sexe ne constitue pas nécessairement un profilage si elle ne vise pas à établir des prédictions ou des jugements.
+
+      Par exemple, un système évaluant les caractéristiques personnelles des recruteurs pour détecter des écarts de décision constitue un profilage qui interdit l'usage du filtre d'exemption.
+
+IV. ANALYSE DES DOMAINES SENSIBLES DE L'ANNEXE III.
+
+   A. Biométrie et infrastructures critiques.
+
+      L'annexe III classe les systèmes d'IA utilisés pour l'identification biométrique à distance comme étant à haut risque. Cela inclut la catégorisation biométrique et la reconnaissance des émotions.
+
+      Les infrastructures critiques sont également concernées, notamment pour la gestion des réseaux de transport routier. Les systèmes d'IA gérant l'approvisionnement en eau, en gaz, en chauffage ou en électricité sont également visés.
+
+      Le cadre réglementaire précise que ces systèmes sont considérés comme à haut risque en raison de leur impact potentiel sur la santé, la sécurité ou les droits fondamentaux.
+
+      Certains usages peuvent être exemptés par le mécanisme de filtre de l'article six(trois) s'ils ne présentent pas de risque significatif. Cependant, cette exemption ne s'applique pas si le système effectue du profilage de personnes physiques.
+
+   B. Éducation, emploi et services essentiels.
+
+      Dans le domaine de l'éducation et de la formation professionnelle, l'IA est à haut risque lorsqu'elle détermine l'accès aux institutions ou évalue les résultats d'apprentissage. Elle peut aussi servir à détecter les comportements interdits des étudiants.
+
+      Le secteur de l'emploi inclut les systèmes destinés au recrutement, à la sélection ou à la gestion des relations de travail. Ces outils sont surveillés car ils influencent directement la carrière des individus.
+
+      L'accès aux services essentiels est un autre domaine sensible, couvrant l'évaluation de l'éligibilité aux aides publiques ou la détermination de la solvabilité pour le crédit. Le secteur des assurances vie et santé est également inclus.
+
+      Les services d'urgence, comme l'évaluation des appels de secours ou la priorisation des interventions, sont classés comme à haut risque. Cela garantit une protection accrue pour les services vitaux.
+
+   C. Application de la loi, migration et processus démocratiques.
+
+      L'application de la loi regroupe des usages tels que l'évaluation du risque de victimisation, l'utilisation de polygraphes ou l'évaluation de la fiabilité des preuves. Le profilage des personnes dans le cadre de la détection d'infractions est aussi visé.
+
+      La gestion de la migration, de l'asile et du contrôle des frontières est un domaine critique. Cela comprend l'évaluation des risques pour les personnes cherchant à entrer ou à rester sur le territoire.
+
+      L'administration de la justice et les processus démocratiques sont protégés par des règles strictes. L'IA est considérée comme à haut risque lorsqu'elle assiste les autorités judiciaires ou influence l'issue des élections et des référendums.
+
+      L'application des règles pour les domaines de la migration, de l'asile et du contrôle des frontières, ainsi que pour l'application de la loi, est prévue pour le deux décembre deux mille vingt-sept. Les systèmes intégrés dans des produits comme la robotique suivront un calendrier différent.
+
+V. MODALITÉS D'APPLICATION ET CALENDRIER DE MISE EN ŒUVRE.
+
+   A. Calendrier d'application selon le type de système.
+
+      Le calendrier d'application a été modifié suite à l'accord politique sur l'AI Omnibus.
+
+      Les règles concernant les systèmes utilisés dans certains domaines à haut risque s'appliqueront à partir du deux décembre deux mille vingt-sept.
+
+      Ces domaines incluent notamment la biométrie, les infrastructures critiques, l'éducation, l'emploi, la migration, l'asile et le contrôle des frontières.
+
+      Pour les systèmes intégrés dans des produits tels que la robotique et les machines industrielles, les règles s'appliqueront à partir du deux août deux mille vingt-huit.
+
+   B. Règles pour les systèmes déjà sur le marché.
+
+      L'AI Act s'applique aux opérateurs de systèmes d'IA à haut risque déjà mis sur le marché ou mis en service avant le deux août deux mille vingt-six uniquement si ces systèmes subissent des changements significatifs dans leur conception.
+
+      Les fournisseurs et les déployeurs de systèmes d'IA à haut risque destinés à être utilisés par des autorités publiques doivent prendre les mesures nécessaires pour se conformer aux obligations d'ici le deux août deux mille trente.
+
+      Un régime spécial est prévu pour les systèmes d'IA qui sont des composants des systèmes informatiques à grande échelle établis par les actes juridiques listés à l'annexe X de l'AI Act et mis sur le marché ou mis en service avant le deux août deux mille vingt-sept.
+
+      Ces systèmes spécifiques devront être mis en conformité avec les exigences de l'AI Act pour les systèmes à haut risque d'ici le trente et un décembre deux mille trente.
+
+   C. Mécanismes de révision et de mise à jour des cas d'usage.
+
+      L'AI Act prévoit un mécanisme pour maintenir la liste des cas d'usage à haut risque à jour afin de répondre aux nouveaux risques et aux évolutions du marché.
+
+      Un instrument de surveillance spécifique est prévu par l'article cent douze(un) de l'AI Act pour évaluer et réviser chaque année les cas d'usage à haut risque listés à l'annexe III.
+
+      La Commission est habilitée à adopter un acte délégué pour modifier la liste de l'annexe III en ajoutant de nouveaux cas d'usage sous réserve des conditions de l'article sept(un) de l'AI Act.
+
+      Elle peut également modifier ou supprimer des cas d'usage à haut risque lorsque les deux conditions de l'article sept(trois) de l'AI Act sont remplies.
+
+      La Commission peut aussi adopter un acte délégué pour modifier l'article six(trois) de l'AI Act en ajoutant de nouvelles conditions ou en modifiant les conditions existantes pour les exceptions.
+
+VI. OBLIGATIONS ET RESPONSABILITÉS DES ACTEURS.
+
+   A. Responsabilités des fournisseurs et des déployeurs.
+
+      Les fournisseurs de systèmes d'IA à haut risque doivent se conformer à un ensemble d'obligations et d'exigences pour garantir que leurs systèmes sont dignes de confiance et sûrs. Cette responsabilité s'applique notamment pour les systèmes classés selon l'article six(un) ou l'article six(deux) de l'AI Act.
+
+      Les déployeurs de ces systèmes à haut risque ont également l'obligation de respecter les exigences et les obligations prévues par la réglementation. Ils doivent veiller à ce que l'utilisation du système soit conforme aux règles établies pour protéger la santé, la sécurité et les droits fondamentaux.
+
+      Certains acteurs peuvent devenir sujets aux obligations des fournisseurs s'ils mettent leur nom ou leur marque sur un système déjà sur le marché. Cela concerne aussi ceux qui effectuent une modification substantielle d'un système à haut risque ou qui en modifient l'usage prévu.
+
+      L'évaluation de si un système est destiné à un usage à haut risque relève de la responsabilité du fournisseur. Ce dernier est supervisé par les autorités compétentes de surveillance du marché pour garantir la justesse de cette auto-évaluation.
+
+   B. Rôle des autorités de surveillance du marché.
+
+      Les autorités de surveillance du marché sont chargées de superviser les fournisseurs et les déployeurs pour assurer l'application effective de l'AI Act. Elles peuvent demander aux fournisseurs de mettre leurs systèmes en conformité avec les exigences de la réglementation.
+
+      En vertu de l'article quatre-vingts de l'AI Act, ces autorités peuvent mener des évaluations sur la classification des systèmes d'IA. Si elles constatent qu'un système a été mal classifié pour contourner les obligations, elles peuvent exiger des actions correctives.
+
+      Les autorités de surveillance du marché sont également habilitées à imposer des sanctions aux fournisseurs en cas de non-respect. Elles disposent de pouvoirs pour lutter contre le contournement des règles de classification des systèmes à haut risque.
+
+   C. Documentation et enregistrement des systèmes exemptés.
+
+      Les fournisseurs de systèmes qui bénéficient du mécanisme de filtre de l'article six(trois) doivent documenter leur évaluation avant la mise sur le marché. Cette documentation doit expliquer pourquoi le système ne présente pas de risque significatif et pourquoi il ne pratique pas le profilage.
+
+      L'évaluation pour l'exemption doit inclure une description de l'usage prévu, les raisons de la classification initiale et les conditions de l'article six(trois) appliquées. Ces informations doivent être conservées pour être présentées à toute demande d'une autorité de surveillance du marché.
+
+      Les fournisseurs de systèmes exemptés ont l'obligation de les enregistrer dans la base de données de l'UE établie selon l'article soixante et onze de l'AI Act. Cet enregistrement vise à assurer la traçabilité des systèmes qui ne sont pas classés comme étant à haut risque.
+
+      Les déployeurs qui achètent des systèmes d'IA sont encouragés à vérifier l'utilisation de cette exception dans la base de données de l'UE. Cette démarche permet de réaliser les vérifications nécessaires dans le cadre de leur devoir de diligence.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre l'usage prévu d'un système avec un usage détourné raisonnablement prévisible.
+
+      Le mécanisme de filtre de l'article six(trois) ne s'applique jamais aux systèmes qui effectuent du profilage de personnes physiques.
+
+      L'ajout d'une surveillance humaine ne suffit pas à transformer un système à haut risque en système à faible risque.
+
+      Un système peut être classé à haut risque s'il est un composant de sécurité même s'il n'est pas destiné à une fonction de sécurité.
+
+      La définition du composant de sécurité propre à l'AI Act est autonome : elle ne dépend pas des définitions figurant dans les autres législations d'harmonisation de l'Union.
+
+EXEMPLES CITÉS.
+
+      Les règles pour les systèmes utilisés dans des domaines comme la biométrie ou l'éducation s'appliqueront à partir du deux décembre deux mille vingt-sept.
+
+      Pour les systèmes intégrés dans des produits comme la robotique, les règles s'appliqueront à partir du deux août deux mille vingt-huit.
+
+      Un système d'IA gérant la temporisation de fermeture des portes d'un ascenseur et la détection d'obstacles peut être un composant de sécurité, car son dysfonctionnement pourrait causer des blessures.
+
+      La plupart des systèmes d'IA des appareils domestiques intelligents, comme les thermostats, les lave-linge, les purificateurs d'air, les réfrigérateurs et les téléviseurs, ne sont pas des composants de sécurité, car leur finalité est le confort ou la commodité.
+
+      Un thermostat intelligent qui optimise la consommation d'énergie n'est pas un composant de sécurité car sa défaillance ne met pas en danger la santé.
+
+      L'interdiction des applications de nudification par l'IA s'applique à partir du deux décembre deux mille vingt-six.

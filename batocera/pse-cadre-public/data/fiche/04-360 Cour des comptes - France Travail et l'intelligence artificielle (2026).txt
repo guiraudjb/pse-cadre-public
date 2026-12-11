@@ -1,0 +1,271 @@
+ANALYSE DU RAPPORT DE LA COUR DES COMPTES SUR L'USAGE DE L'INTELLIGENCE ARTIFICIELLE PAR FRANCE TRAVAIL.
+
+LEXIQUE COMPLET.
+
+      L'IA désigne l'ensemble des théories et techniques permettant de réaliser des logiciels capables de simuler des fonctions cognitives par des procédés mathématiques et informatiques.
+
+      Le RGPD désigne le règlement européen 2016/679 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel.
+
+      Le RIA désigne le règlement européen 2024/1689 qui établit des règles harmonisées concernant l'intelligence artificielle.
+
+      Le CCE désigne l'instance indépendante regroupant des personnalités qualifiées pour apporter un éclairage éthique et formuler des recommandations à France Travail.
+
+      L'AIPD désigne l'analyse d'impact relative à la protection des données qui inclut un contrôle de compatibilité entre les finalités de collecte et le cas d'usage projeté.
+
+      Le SDR désigne le système de rapprochement profil-offre utilisé par l'opérateur depuis une décennie pour l'appariement.
+
+      Le CSE désigne le comité social et économique central qui est consulté sur les cas d'usage intéressant l'organisation et la gestion de l'entreprise.
+
+      Le programme Data IA désigne le second programme engagé depuis deux mille vingt-quatre pour renforcer le pilotage de la donnée et accompagner la transformation de l'opérateur.
+
+      Le programme Intelligence emploi désigne le premier programme mis en œuvre entre deux mille dix-neuf et deux mille vingt-deux pour constituer une capacité de développement de solutions d'IA.
+
+      Le réseau pour l'emploi désigne l'ensemble regroupant France Travail et ses partenaires comme les missions locales ou le réseau Cap emploi.
+
+COURS DÉTAILLÉ.
+
+I. CONTEXTE ET STRATÉGIE DE DÉPLOIEMENT DE L'IA.
+
+   A. Évolution historique et programmes Intelligence emploi et Data IA.
+
+      L'opérateur France Travail utilise des technologies d'intelligence artificielle depuis deux mille quinze, après des premiers tests isolés réalisés au milieu des années deux mille dix.
+
+      Le déploiement a réellement pris son essor en deux mille dix-neuf avec la mise en œuvre du premier programme nommé Intelligence emploi qui s'est poursuivi jusqu'en deux mille vingt-deux.
+
+      Ce programme a permis de créer une plateforme technologique, une Fabrique IA pour la conception des outils et l'établissement d'une gouvernance éthique.
+
+      Le second programme intitulé Data IA est engagé depuis deux mille vingt-quatre pour répondre à l'émergence de l'IA générative et des grands modèles de langage.
+
+      Ce nouveau programme vise également à renforcer le pilotage de la donnée et à accompagner la transformation de l'opérateur avec une augmentation des cas d'usage.
+
+   B. Objectifs d'accompagnement et de gains d'efficience.
+
+      L'objectif principal consiste à améliorer le service rendu aux demandeurs d'emploi et aux entreprises tout en générant des gains d'efficience.
+
+      L'IA permet aux conseillers de se libérer des tâches répétitives pour se consacrer à des missions à plus forte valeur ajoutée.
+
+      Les gains cumulés sont estimés à cent vingt M euros pour la période deux mille dix-sept à deux mille vingt-cinq, ce qui est supérieur aux coûts de développement de quatre-vingt-treize M euros entre deux mille dix-sept et deux mille vingt-quatre.
+
+      Ces gains ne se traduisent pas par une réduction des effectifs mais par des redéploiements intra-postes au sein de l'organisation.
+
+      L'IA occupe une place centrale dans le plan d'efficience deux mille vingt-cinq à deux mille vingt-sept de l'opérateur pour accompagner ses nouvelles missions.
+
+   C. Transformation numérique et nouveaux enjeux du réseau pour l'emploi.
+
+      Le recours à l'IA prolonge une transformation numérique marquée par une chute de quarante-deux pour cent des visites en agence entre deux mille dix-sept et deux mille vingt-quatre.
+
+      En parallèle, le volume des courriels a augmenté de soixante-douze pour cent sur la même période, passant de dix-neuf virgule cinq millions à trente-quatre virgule trois millions.
+
+      La loi du dix-huit décembre deux mille vingt-trois pour le plein emploi confie à France Travail la constitution d'un socle commun de services et d'outils pour le réseau pour l'emploi.
+
+      L'opérateur doit désormais gérer des enjeux complexes de protection des données personnelles et de conformité au règlement européen sur l'IA.
+
+      L'IA doit aussi aider à moduler l'intensité de l'accompagnement en fonction des besoins des bénéficiaires et optimiser l'appariement entre l'offre et la demande.
+
+II. ÉVALUATION DES RÉSULTATS OPÉRATIONNELS ET FINANCIERS.
+
+   A. Analyse des cas d'usage et résultats contrastés.
+
+      Les résultats des cas d'usage déployés depuis deux mille dix-sept sont qualifiés de contrastés par la Cour des comptes. Si certains outils comme l'analyse automatique de CV ou le système LEGO pour la légalité des offres sont efficaces, dix-sept autres cas d'usage ont été abandonnés ou présentent une faible utilité.
+
+      Le système LEGO a permis d'améliorer la détection des offres illégales avec un taux de réussite de quatre-vingt-treize pour cent contre soixante-cinq pour cent pour l'ancien logiciel TextKernel. Cette solution a également réduit le temps de traitement des signalements, générant un gain de travail équivalent à quatre-vingt-dix-huit ETP.
+
+      L'outil prédictif sur la probabilité de pourvoi d'une offre à trente jours affiche une bonne qualité de prévision avec quatre-vingt-trois pour cent de résultats exacts. Cependant, il n'a pas permis de réduire significativement les délais de recrutement entre deux mille dix-huit et deux mille vingt-quatre.
+
+      L'analyse automatique de CV permet à soixante-quinze pour cent des demandeurs d'emploi de compléter leur profil, avec un objectif fixé à quatre-vingts pour cent. Le cas d'usage Contact via mail a permis de réduire la charge de travail de cent sept ETP grâce à l'identification de l'émetteur et la catégorisation des messages.
+
+      Le projet Vadore a révélé des biais de genre dans la distribution des offres d'emploi lors d'une expérimentation en région Auvergne-Rhône-Alpes. Parallèlement, le système MatchFT est encore en phase de déploiement avec seulement quatre-vingt-sept agences opérationnelles sur les huit cents que compte l'opérateur.
+
+   B. Impact sur l'efficience et redéploiement des effectifs.
+
+      L'objectif principal de l'opérateur est de réduire les tâches répétitives pour permettre aux conseillers de se concentrer sur des missions à plus forte valeur ajoutée. Les gains réalisés ne se traduisent pas par une réduction nette des effectifs mais par des redéploiements intra-postes.
+
+      Le directeur général estime que le temps libéré et réinvesti sur l'expertise humaine grâce à l'IA représente l'équivalent de huit cents ETP. Trois grands cas d'usage représentent à eux seuls soixante-dix-huit pour cent de ces gains d'efficience.
+
+      L'aide rédactionnelle via ChatFT génère un gain de deux cent vingt-six ETP, tandis que l'outil Néo permet de préparer un entretien avec un gain de deux cent quarante et un ETP. Le système Panoptes, dédié à la gestion des documents, apporte quant à lui un gain de cent cinquante-sept ETP.
+
+      L'IA occupe une place centrale dans le plan d'efficience deux mille vingt-cinq à deux mille vingt-sept de France Travail. Ce plan vise à redéployer les effectifs pour couvrir les nouvelles missions attribuées dans le cadre du réseau pour l'emploi.
+
+   C. Bilan économique et suivi des coûts de développement.
+
+      Le cumul des gains d'efficience est estimé à cent vingt M euros pour la période deux mille dix-sept à deux mille vingt-cinq selon des hypothèses favorables. Ce montant est légèrement supérieur au cumul des coûts de développement de l'intelligence artificielle.
+
+      Les coûts de développement s'élèvent à quatre-vingt-treize M euros entre deux mille dix-sept et deux mille vingt-quatre, avec une prévision de quinze M euros pour l'année deux mille vingt-cinq. La Cour des comptes souligne la nécessité pour l'opérateur de se doter d'un suivi précis des dépenses consacrées à ces technologies.
+
+      Les gains devraient logiquement augmenter dans les années à venir grâce à l'expérience acquise et au déploiement à plus vaste échelle. L'opérateur doit toutefois actualiser régulièrement la liste des cas d'usage avec le chiffrage de leur contribution aux gains.
+
+      Le programme Data IA, engagé depuis deux mille vingt-quatre, accompagne la transformation de l'opérateur et l'augmentation du nombre de cas d'usage. Ce programme répond au besoin de renforcer le pilotage de la donnée et l'usage de l'IA générative.
+
+III. GOUVERNANCE ET PILOTAGE INSTITUTIONNEL.
+
+   A. Rôle et implication du conseil d'administration.
+
+      Jusqu'en mai deux mille vingt-cinq, le conseil d'administration de France Travail n'était que ponctuellement informé et peu sollicité par la direction générale concernant l'usage de l'IA.
+
+      Les administrateurs apparaissaient peu demandeurs sur le sujet et la convention relative au programme Intelligence emploi n'a été présentée pour validation qu'un an et demi après sa signature.
+
+      Les objectifs stratégiques liés au déploiement de l'IA, présentés en deux mille vingt, manquaient de précision et n'ont pas fait l'objet de compte-rendus réguliers.
+
+      Le programme Data IA n'a été soumis au conseil d'administration qu'en mai deux mille vingt-cinq, ce qui a conduit la Cour à recommander une information régulière sur son déroulement.
+
+      La direction générale affirme toutefois que la stratégie IA pour la période deux mille vingt-cinq à deux mille vingt-sept a été présentée en détail au conseil d'administration le vingt-deux mai deux mille vingt-cinq.
+
+      Des présentations ont également eu lieu au comité stratégique le quatorze mai deux mille vingt-cinq et un séminaire des administrateurs s'est tenu le dix octobre deux mille vingt-cinq.
+
+   B. Dialogue social et consultation du comité social et économique.
+
+      Le dialogue social en matière d'IA s'est renforcé depuis deux mille vingt-trois avec l'arrivée de l'IA générative.
+
+      La grande majorité des cas d'usage déployés au seul bénéfice des agents, soit treize sur seize, ont été présentés au comité social et économique central.
+
+      Le directeur général précise que le CSE central est régulièrement consulté sur les cas d'usage impactant l'organisation et la gestion de l'entreprise.
+
+      Des réflexions sont engagées avec les élus du CSE central pour améliorer le suivi des impacts RH sur les métiers et les conditions de travail.
+
+      Un projet d'accord visant à clarifier le fonctionnement et le positionnement du comité sera soumis à discussion au second trimestre deux mille vingt-six.
+
+   C. Pilotage stratégique et gestion de la donnée.
+
+      Le pilotage de l'IA est assuré par la direction générale qui privilégie une approche centrée sur les outils, sans définir clairement l'évolution des métiers.
+
+      Le pilotage de la donnée a été identifié comme une faiblesse récurrente car les données alimentant les cas d'usage étaient dispersées et insuffisamment actualisées.
+
+      Le programme Data IA, engagé depuis deux mille vingt-quatre, vise à renforcer le pilotage de la donnée et à accompagner la transformation de l'opérateur face aux grands modèles de langage.
+
+      La Cour recommande à France Travail de mettre en place un suivi précis des dépenses consacrées à l'IA et d'actualiser la liste des cas d'usage pour le plan d'efficience.
+
+      Le directeur général indique que l'utilisation de l'IA permet d'estimer un temps libéré et réinvesti sur l'expertise humaine à hauteur de huit cents ETP.
+
+      Les analyses d'impact sur la protection des données incluent désormais un contrôle de compatibilité entre les finalités de collecte et les cas d'usage projetés.
+
+IV. ENJEUX ÉTHIQUES ET CONFORMITÉ RÉGLEMENTAIRE.
+
+   A. Respect du cadre juridique RGPD et règlement européen sur l'IA.
+
+      Le déploiement de l'IA chez France Travail présente des lacunes concernant l'analyse de la conformité des outils au règlement général sur la protection des données, entré en vigueur il y a sept ans.
+
+      La quasi-absence d'analyse d'impact sur la protection des données pour les cas d'usage d'IA traduit un manque d'évaluation des risques sur les données personnelles.
+
+      L'opérateur ne s'est pas suffisamment préparé à l'entrée en vigueur du règlement européen sur l'IA, ce qui nécessite une validation de la direction générale pour les projets développés, y compris localement.
+
+      Un plan d'actions engagé depuis le printemps deux mille vingt-cinq vise à examiner la conformité des cas d'usage au RGPD et au règlement européen sur l'intelligence artificielle.
+
+      Le directeur général précise que les analyses d'impact relatives à la protection des données incluent systématiquement un contrôle de compatibilité entre les finalités de collecte et le cas d'usage projeté.
+
+      Des travaux de mise en conformité avec le règlement européen sur l'IA ont été lancés en juin deux mille vingt-cinq, incluant une cartographie des systèmes d'IA à risques et un plan de formation qui s'achèvera au premier trimestre deux mille vingt-six.
+
+   B. Encadrement éthique et rôle du comité consultatif éthique.
+
+      Le respect des engagements de la charte éthique publiée en avril deux mille vingt-deux n'est pas garanti, car seuls dix-huit cas d'usage ont fait l'objet d'un début d'analyse éthique formalisée.
+
+      Le comité consultatif éthique n'a été informé que d'un cas d'usage sur six, ce qui nécessite de renforcer la transparence de ses travaux et l'information du comité.
+
+      Il est indispensable de définir des critères de saisine obligatoire pour le comité consultatif éthique en fonction de la sensibilité des systèmes d'intelligence artificielle.
+
+      Le directeur général souligne que les critères de saisine ont été définis en octobre deux mille vingt-cinq et que les échanges avec le comité sont devenus plus opérationnels.
+
+      Une réflexion est engagée pour simplifier l'outil d'évaluation éthique afin de l'appliquer de manière contextualisée aux différents cas d'usage de l'opérateur.
+
+   C. Gestion des risques de biais et de discrimination.
+
+      L'usage de l'IA comporte des risques de biais et de discriminations, notamment en raison de la protection des données personnelles et de la transparence des traitements.
+
+      Le projet Vadore, qui utilise l'apprentissage automatique et les réseaux neuronaux, présente des risques de biais de genre susceptibles de reproduire des stéréotypes.
+
+      Une expérimentation menée en région Auvergne-Rhône-Alpes entre deux mille dix-neuf et deux mille vingt-deux a permis de mesurer des biais de genre dans la distribution des offres d'emploi.
+
+      Une nouvelle phase d'expérimentation à grande échelle a débuté en région Auvergne-Rhône-Alpes en février deux mille vingt-cinq pour tester l'algorithme auprès de trois cent mille demandeurs d'emploi de catégorie A.
+
+      Le directeur général affirme que les analyses d'impact incluent un contrôle de compatibilité pour garantir que les traitements répondent aux finalités définies par le code du travail.
+
+V. PANORAMA TECHNIQUE DES PRINCIPAUX CAS D'USAGE.
+
+   A. Outils d'aide aux conseillers et gestion documentaire.
+
+      L'outil LEGO analyse les offres d'emploi pour identifier les motifs potentiels d'illégalité en utilisant l'analyse sémantique. Ce système affiche un taux de détection correct de quatre-vingt-treize pour cent contre soixante-cinq pour cent pour l'ancien logiciel basé sur des mots-clés.
+
+      Le cas d'usage LEGO a permis de réduire le temps de traitement des offres signalées de moitié. Ce gain d'efficience représente un volume de travail réduit équivalent à quatre-vingt-dix-huit ETP.
+
+      L'analyse automatique de CV, ou CV discovery, permet le pré-remplissage du profil de compétences des demandeurs d'emploi. En deux mille vingt-quatre, soixante-quinze pour cent des demandeurs d'emploi ont complété leur profil grâce à cet outil.
+
+      Le système CVM facilite la gestion des courriels en identifiant l'émetteur et le thème des messages. Ce dispositif a permis de réduire la charge de travail de cent sept ETP pour les conseillers et les managers.
+
+      L'outil Panoptes utilise la vision par ordinateur pour classer les documents déposés sur le site. La plateforme Upload simplifié, généralisée en janvier deux mille vingt-cinq, permet de reconnaître les types de documents et de détecter leur lisibilité.
+
+   B. Systèmes d'appariement et de prospection (MatchFT, QualifFT, Vadore).
+
+      Le projet Vadore utilise l'apprentissage automatique et les réseaux neuronaux pour améliorer l'appariement entre l'offre et la demande d'emploi. Une expérimentation menée en région ARA entre deux mille dix-neuf et deux mille vingt-deux a permis de mesurer des biais de genre dans les recommandations.
+
+      MatchFT est un agent conversationnel utilisant l'IA générative pour confirmer la correspondance entre une offre et les attentes d'un demandeur d'emploi par SMS. Cet outil permet de réaliser une pré-qualification des candidats pour le conseiller.
+
+      Le système de rapprochement profil-offre, ou SDR, est utilisé par MatchFT pour classer les profils de demandeurs d'emploi. L'opérateur a constaté que l'IA statistique initiale était moins efficace que le SDR utilisé depuis dix ans.
+
+      QualifFT est un système d'IA génératif fondé sur la reconnaissance vocale pour mener des entretiens avec les utilisateurs. Ce projet vise à améliorer le sourcing en remplaçant les formulaires habituels par une expérience innovante.
+
+      Un premier test de QualifFT est déployé au premier trimestre deux mille vingt-cinq pour améliorer la pertinence des événements destinés à trouver un emploi.
+
+   C. IA générative et assistance quotidienne (ChatFT).
+
+      ChatFT est un agent conversationnel basé sur un grand modèle de langage, conçu comme un équivalent sécurisé de ChatGPT pour les agents. Il est utilisé pour la rédaction, la synthèse et la recherche d'informations.
+
+      Le système est ouvert à l'ensemble des agents de France Travail depuis novembre deux mille vingt-quatre. Au trente janvier deux mille vingt-cinq, ChatFT comptait vingt-deux mille sept cent trente-neuf utilisateurs, soit cinquante-six pour cent des agents.
+
+      L'opérateur a déployé plus de dix variantes de cet outil, nommées FT's de ChatFT, pour répondre à des usages spécifiques. Ces variantes incluent ChatDoc pour le traitement de documents et LegiRH pour l'appui aux gestionnaires RH.
+
+      D'autres variantes comme Neo permettent de dialoguer avec les données du système d'information pour préparer un entretien. Le gain d'efficience estimé pour l'outil Neo est de deux cent quarante et un ETP.
+
+      L'outil GARO, déployé depuis décembre deux mille vingt-quatre, aide les conseillers à vérifier la conformité des offres d'emploi. L'assistance rédactionnelle via ChatFT représente à elle seule un gain de deux cent vingt-six ETP.
+
+VI. SYNTHÈSE DES RECOMMANDATIONS ET RÉPONSES DE LA DIRECTION.
+
+   A. Recommandations de la Cour pour l'optimisation et la conformité.
+
+      La Cour des comptes préconise à France Travail de mettre en place un contrôle rigoureux de la compatibilité entre la réutilisation des données à caractère personnel et les finalités initiales de leur collecte.
+
+      L'opérateur est invité à étudier le développement d'un outil utilisant l'intelligence artificielle pour améliorer l'information des demandeurs d'emploi concernant leurs droits à l'indemnisation.
+
+      Il est recommandé d'informer régulièrement le conseil d'administration sur l'état d'avancement du programme pluriannuel Data IA afin d'assurer un meilleur suivi stratégique.
+
+      La Cour demande un suivi précis des dépenses liées à l'intelligence artificielle et une actualisation régulière de la liste des cas d'usage intégrés au plan d'efficience avec leur chiffrage.
+
+      L'examen de la conformité au RGPD et au règlement européen sur l'intelligence artificielle doit être systématiquement intégré au cycle de vie de l'ensemble des cas d'usage, y compris ceux développés localement.
+
+      Enfin, la Cour recommande de simplifier l'outil d'évaluation éthique et de renforcer le rôle du comité consultatif éthique en définissant des critères de saisine obligatoire.
+
+   B. Réponses et engagements de la direction générale de France Travail.
+
+      Le directeur général affirme que la stratégie IA pour la période deux mille vingt-cinq à deux mille vingt-sept a été présentée au conseil d'administration et que des délibérations sont attendues pour le début de l'année deux mille vingt-six.
+
+      Concernant l'efficience, la direction estime que le temps libéré pour les conseillers atteint huit cents ETP, grâce notamment à ChatFT qui génère un gain de deux cent vingt-six ETP et à Néo qui apporte deux cent quarante et un ETP.
+
+      Pour répondre aux enjeux de conformité, un plan d'action a été lancé en mai deux mille vingt-cinq afin de sécuriser l'ensemble des systèmes d'intelligence artificielle utilisés par l'opérateur.
+
+      La direction précise que des analyses d'impact relatives à la protection des données incluent désormais systématiquement un contrôle de compatibilité entre les finalités de collecte et les cas d'usage projetés.
+
+      Le directeur général souligne que les critères de saisine du comité consultatif éthique ont été définis en octobre deux mille vingt-cinq pour rendre les échanges plus opérationnels et impactants.
+
+      L'établissement s'engage à poursuivre la modernisation de ses outils, comme le projet de simplification de l'outillage éthique, pour s'adapter aux exigences du règlement européen sur l'intelligence artificielle.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre les gains d'efficience avec une réduction des effectifs car ils se traduisent par des redéploiements intra-postes.
+
+      L'IA est principalement utilisée pour l'accompagnement des demandeurs d'emploi et des entreprises alors que les autres missions sont peu couvertes.
+
+      Il existe une distinction importante entre les obligations normatives liées au RGPD et les engagements éthiques de la charte de l'opérateur.
+
+      L'usage de l'IA par les conseillers ne vise pas à les remplacer mais à libérer du temps pour des tâches à plus forte valeur ajoutée.
+
+      Le programme Data IA se distingue du programme Intelligence emploi par son focus sur l'IA générative et le pilotage de la donnée.
+
+EXEMPLES CITÉS.
+
+      Le cas d'usage LEGO permet de détecter les offres d'emploi illégales avec une précision de quatre-vingt-treize pour cent contre soixante-cinq pour cent pour l'ancien logiciel.
+
+      Les gains cumulés d'efficience sont estimés à cent vingt M euros pour la période deux mille dix-sept à deux mille vingt-cinq contre des coûts de développement de quatre-vingt-treize M euros entre deux mille dix-sept et deux mille vingt-quatre.
+
+      Au trente janvier deux mille vingt-cinq, l'outil ChatFT comptait vingt-deux mille sept cent trente-neuf utilisateurs, soit cinquante-six pour cent des agents de France Travail.
+
+      Le projet Vadore a permis d'observer des biais de genre dans la distribution des offres d'emploi lors d'une expérimentation en région ARA.
+
+      Le cas d'usage Contact via mail a permis de réduire la charge de travail de l'équivalent de cent sept ETP.

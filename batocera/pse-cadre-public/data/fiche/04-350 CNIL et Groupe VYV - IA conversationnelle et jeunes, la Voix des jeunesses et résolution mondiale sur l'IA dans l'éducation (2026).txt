@@ -1,0 +1,315 @@
+ENJEUX DE L'INTELLIGENCE ARTIFICIELLE CONVERSATIONNELLE CHEZ LES JEUNES ET CADRE DE PROTECTION DANS L'ÉDUCATION.
+
+LEXIQUE COMPLET.
+
+      La CNIL désigne la Commission nationale de l'informatique et des libertés, l'autorité française qui participe à l'initiative AI*me et à la présidence du groupe de travail sur l'éducation numérique.
+
+      Le Groupe VYV désigne le premier acteur mutualiste de santé et de protection sociale en France qui collabore avec la CNIL pour éclairer les usages de l'IA conversationnelle.
+
+      L'IA désigne l'intelligence artificielle, un système automatisé qui génère des résultats comme des prévisions ou des contenus à partir d'entrées reçues.
+
+      L'initiative AI*me désigne une démarche portée par le Groupe VYV et la CNIL visant à comprendre les relations entre les jeunes et les IA conversationnelles ainsi que leurs effets sur la santé mentale.
+
+      La GPA désigne l'Assemblée mondiale pour la protection de la vie privée qui a adopté une résolution sur l'IA dans le secteur de l'éducation en novembre deux mille vingt-six.
+
+      L'intérêt supérieur de l'enfant désigne le principe cardinal qui doit guider chaque étape du traitement des données personnelles des mineurs selon la Convention internationale des droits de l'enfant.
+
+      La littératie en matière d'IA désigne l'ensemble des connaissances et compétences permettant aux élèves de comprendre, de remettre en question et d'utiliser les systèmes d'IA de façon responsable.
+
+      L'IA conversationnelle désigne les outils d'intelligence artificielle utilisés par les jeunes comme interlocuteurs pour discuter de sujets personnels ou intimes.
+
+      Le Digital Education Working Group désigne le groupe de travail sur l'éducation numérique au sein de la GPA qui a élaboré la résolution sur l'IA dans l'éducation.
+
+      L'enquête AI*me désigne une étude menée par le Groupe VYV et la CNIL auprès de trois mille huit cents jeunes âgés de onze à vingt-cinq ans dans quatre pays européens.
+
+COURS DÉTAILLÉ.
+
+I. L'ESSOR DE L'IA CONVERSATIONNELLE ET SES IMPACTS SUR LA JEUNESSE.
+
+   A. Usages intimes et rôle de conseiller de vie.
+
+      L'intelligence artificielle conversationnelle s'impose désormais comme un interlocuteur privilégié pour de nombreux jeunes qui l'utilisent pour aborder des sujets personnels.
+
+      En France, quarante-huit pour cent des jeunes âgés de onze à vingt-cinq ans interrogés déclarent utiliser des outils d'IA pour parler de sujets intimes.
+
+      Parmi les répondants qui sollicitent l'IA pour obtenir des conseils personnels, soixante-quatre pour cent la considèrent même comme un conseiller de vie.
+
+      Cette tendance montre que l'IA dépasse le cadre utilitaire ou scolaire pour investir une sphère plus privée et quotidienne.
+
+      L'enquête européenne AI*me révèle que trente-trois pour cent des jeunes considèrent l'IA comme un psy dans certains cas.
+
+   B. Enjeux de santé mentale et de vulnérabilité.
+
+      L'usage de l'IA comme espace de confidence soulève des questions cruciales concernant les effets potentiels sur la santé mentale des jeunes.
+
+      En France, plus d'un jeune sur quatre présente une suspicion de trouble anxieux généralisé, ce qui place l'IA dans un rôle de relais de soutien.
+
+      Chez les jeunes répondants souffrant d'anxiété, la proportion de ceux qui considèrent l'IA comme un psy dans certains cas atteint quarante-six pour cent.
+
+      Un décalage inquiétant existe entre la confiance accordée et la compréhension des risques, car seuls trente-deux pour cent des jeunes savent ce que deviennent leurs données.
+
+      Par ailleurs, trente-quatre pour cent des jeunes ayant utilisé une IA pour des sujets personnels déclarent s'être déjà sentis mal à l'aise à cause d'un conseil reçu.
+
+   C. L'initiative AI*me et la voix des expertises.
+
+      Le Groupe VYV et la CNIL ont lancé l'initiative AI*me pour mieux comprendre les relations entre les jeunes et les IA.
+
+      Cette démarche s'appuie sur La Voix des expertises, un collectif pluridisciplinaire réunissant des spécialistes de la psychiatrie, des neurosciences et de l'éthique.
+
+      Ce collectif analyse des dimensions telles que la précocité des usages, les mécanismes d'attachement et les enjeux de confidentialité.
+
+      L'objectif est de nourrir un dialogue durable en croisant les connaissances scientifiques avec les expériences vécues par les jeunes.
+
+      L'initiative vise à développer des actions de prévention et de protection adaptées face à ce qui est considéré comme un enjeu de santé publique.
+
+II. RÉSULTATS DE L'ENQUÊTE EUROPÉENNE SUR LES PRATIQUES DES JEUNES.
+
+   A. Massification des usages et dimension personnelle.
+
+      L'enquête menée par le Groupe VYV et la CNIL auprès de trois mille huit cents jeunes âgés de onze à vingt-cinq ans dans quatre pays européens révèle un usage massif de l'IA conversationnelle. Près de neuf jeunes sur dix utilisent ces outils en France.
+
+      Les usages dépassent désormais le cadre scolaire ou professionnel pour investir une sphère plus intime. quarante-huit pour cent des jeunes interrogés déclarent utiliser l'IA pour parler de sujets personnels ou intimes.
+
+      Cette dimension personnelle est particulièrement marquée chez les profils fragiles. Parmi les jeunes répondants souffrant d'anxiété, la part de ceux qui considèrent l'IA comme un psy dans certains cas atteint quarante-six pour cent, contre trente-trois pour cent pour l'ensemble des jeunes.
+
+      L'IA s'impose comme un interlocuteur de soutien dans le quotidien. trente-trois pour cent des jeunes considèrent l'IA comme un psy dans certains cas, tandis que soixante-quatre pour cent des utilisateurs de conseils personnels la voient comme un conseiller de vie.
+
+   B. Niveau de confiance et décalage de compréhension des risques.
+
+      Les jeunes manifestent un niveau de confiance élevé envers les capacités de l'IA. soixante-neuf pour cent estiment qu'une IA peut donner des conseils fiables et cinquante-six pour cent pensent qu'elle peut garder les échanges secrets.
+
+      La protection des données est également perçue positivement par cinquante et un pour cent des répondants. Pourtant, un décalage important existe entre cette confiance et la maîtrise réelle des enjeux de confidentialité.
+
+      Seuls trente-deux pour cent des jeunes déclarent savoir ce que deviennent les données qu'ils partagent avec ces outils. Ce manque de compréhension peut entraîner des situations d'inconfort puisque trente-quatre pour cent des utilisateurs de sujets personnels se sont déjà sentis mal à l'aise à cause d'un conseil reçu.
+
+   C. Attentes des jeunes en matière d'information et de formation.
+
+      Les résultats de l'enquête montrent une volonté claire de mieux maîtriser ces technologies. quatre-vingt-cinq pour cent des jeunes expriment le souhait de disposer de davantage d'informations sur les risques et les bonnes pratiques.
+
+      Lors de la journée La Voix des jeunesses organisée le douze février deux mille vingt-six au Parlement européen, les cent trente-trois participants ont formulé des propositions concrètes. Ils souhaitent bénéficier des apports de l'IA sans perdre la maîtrise de leurs usages ni fragiliser les liens humains.
+
+      Parmi les mesures votées figure la mise en place de formations consacrées à l'IA conversationnelle et à la santé mentale pour les jeunes de seize ans ou moins. Les jeunes demandent également une information plus claire sur la collecte des données et des actions de sensibilisation en milieu scolaire.
+
+III. LA RÉSOLUTION MONDIALE POUR L'IA DANS LE SECTEUR DE L'ÉDUCATION.
+
+   A. Objectifs de l'Assemblée mondiale pour la protection de la vie privée.
+
+      L'Assemblée mondiale pour la protection de la vie privée a adopté en novembre deux mille vingt-six une résolution concernant l'intelligence artificielle dans le secteur de l'éducation.
+
+      Cette initiative vise à encourager l'écosystème éducatif à se saisir des enjeux liés à l'IA tout en tenant compte de la sensibilité de la collecte des données personnelles dans les établissements scolaires.
+
+      L'objectif est de mobiliser les industriels, les pouvoirs publics, les parents et les élèves pour interroger les conditions de traitement des données.
+
+      La résolution place l'intérêt supérieur de l'enfant, reconnu par la Convention internationale des droits de l'enfant, au centre de chaque étape du traitement des données.
+
+      Elle cherche également à protéger les enfants qui sont particulièrement exposés aux risques numériques et dont les données sont par nature sensibles.
+
+   B. Les onze principes directeurs de protection des données.
+
+      Le premier principe impose que l'intérêt supérieur de l'enfant soit considéré comme une préoccupation primordiale pour tous les acteurs.
+
+      Les principes suivants exigent l'identification préalable des rôles et responsabilités ainsi que la détermination d'un fondement juridique respectant strictement la finalité poursuivie.
+
+      Il est nécessaire de réaliser une évaluation de l'impact sur la protection des données et la vie privée tout en garantissant la protection de la vie privée dès la conception et par défaut.
+
+      Les acteurs doivent assurer l'exactitude des données, la limitation de la durée de conservation et l'encadrement de la prise de décision automatisée.
+
+      La résolution impose la mise en place de mesures de sécurité pour les données, la transparence avec l'obligation de rendre compte, ainsi que le respect des accords sur le traitement des données et la passation de marchés.
+
+      Enfin, des garanties spécifiques doivent être assurées pour les droits des personnes, incluant les enfants, les tuteurs légaux et les professionnels de l'éducation.
+
+   C. Les engagements internationaux pour une gouvernance commune.
+
+      Les autorités mondiales appellent à une coopération internationale stratégique pour établir des normes communes en matière de gouvernance de l'IA dans le contexte éducatif.
+
+      L'un des six engagements consiste à informer et sensibiliser sur les risques et les responsabilités liés à la protection de la vie privée dans le cadre scolaire.
+
+      Les autorités doivent encourager l'utilisation de cette résolution pour développer des lignes directrices complémentaires et promouvoir ces recommandations auprès des responsables politiques.
+
+      La résolution prévoit également d'assurer la liaison avec les organisations internationales et les organisations à but non lucratif pour promouvoir ces principes.
+
+      Il est indispensable d'élaborer un cadre légal permettant d'encadrer le recours aux systèmes d'IA dans les milieux éducatifs pour favoriser une utilisation sûre.
+
+      Enfin, les membres s'engagent à coopérer pour partager les ressources, les connaissances et les bonnes pratiques à l'échelle mondiale.
+
+IV. RESPONSABILITÉS DES ACTEURS DE L'ÉCOSYSTÈME ÉDUCATIF.
+
+   A. Rôle des fournisseurs et développeurs de technologies.
+
+      Les fournisseurs et les développeurs d'IA doivent concevoir et déployer leurs outils dans le respect des droits de l'enfant et des lois sur la protection des données.
+
+      Ils ont l'obligation d'assurer la transparence concernant les catégories de données traitées et les finalités de leur traitement, notamment pour l'entraînement des modèles.
+
+      Ces acteurs doivent mettre en place des mesures de sécurité appropriées pour garantir l'exactitude, la minimisation et la limitation des finalités des données.
+
+      La conception doit intégrer la protection de la vie privée par défaut en désactivant les fonctionnalités non éducatives ou celles visant à maximiser l'engagement.
+
+      Les développeurs doivent réaliser des évaluations des biais tout au long du cycle de vie de l'outil et exclure toute fonctionnalité de manipulation ou de surveillance biométrique.
+
+      Ils sont tenus de fournir des informations claires sur les limites de rendement, les risques d'hallucinations et les flux de données vers des sous-traitants.
+
+   B. Obligations des pouvoirs publics et des établissements.
+
+      Les gouvernements et ministères de l'Éducation doivent veiller à ce que l'adoption de l'IA soit conforme aux pratiques exemplaires internationales et aux exigences de protection de la vie privée.
+
+      Les établissements d'enseignement agissent en tant que responsables de traitement et doivent respecter les principes de nécessité et de proportionnalité lors du traitement des données.
+
+      Ils ont la responsabilité d'évaluer si un outil d'IA est adapté à l'usage pédagogique prévu et de s'abstenir de l'utiliser si les risques ne peuvent être atténués.
+
+      Les responsables scolaires doivent garantir que les outils acquis respectent l'intérêt supérieur de l'enfant et ne servent pas à des fins commerciales ou publicitaires.
+
+      Les établissements doivent mettre en œuvre des mécanismes permettant aux élèves et aux tuteurs d'exercer leurs droits et de contester les décisions automatisées.
+
+      Ils sont encouragés à adopter une charte pour témoigner de leur engagement public envers la protection de la vie privée numérique des élèves.
+
+   C. Missions des enseignants et des autorités de protection.
+
+      Les enseignants et professionnels de l'éducation doivent utiliser les outils d'IA conformément aux lois et bénéficier de formations pour comprendre les risques techniques.
+
+      Ils ont pour mission de soutenir l'apprentissage tout en conservant l'autorité nécessaire pour remettre en question ou modifier les résultats générés par l'IA.
+
+      Les enseignants doivent accompagner les élèves dans le développement de leur esprit critique et de leur littératie en matière d'IA.
+
+      Les autorités de protection des données doivent fournir des lignes directrices et mener des audits réguliers pour assurer le respect des normes.
+
+      Elles ont le rôle de sensibiliser le public et de sanctionner les manquements aux règles de protection de la vie privée lorsque cela est nécessaire.
+
+      Ces autorités collaborent à l'échelle internationale pour établir des normes communes de gouvernance de l'IA dans le secteur éducatif.
+
+V. PRINCIPES FONDAMENTAUX DE PROTECTION ET DE CONCEPTION.
+
+   A. L'intérêt supérieur de l'enfant comme principe cardinal.
+
+      L'intérêt supérieur de l'enfant constitue le principe cardinal qui doit guider chaque étape du traitement des données personnelles dans le secteur de l'éducation.
+
+      Aucun intérêt commercial, impératif opérationnel ou gain d'efficacité ne peut l'emporter sur ce principe fondamental lors de l'utilisation d'un outil d'IA.
+
+      Les gouvernements doivent veiller à ce que cet intérêt soit pris en considération lors de l'évaluation et de l'autorisation de l'IA dans les milieux éducatifs.
+
+      Une approche fondée sur les droits de l'enfant est nécessaire pour protéger les mineurs contre les préjudices potentiels associés à l'intelligence artificielle.
+
+      Les acteurs responsables doivent concilier le droit de l'enfant à la protection de la vie privée avec ses autres droits, comme le droit à la non-discrimination ou à l'éducation.
+
+   B. Protection de la vie privée dès la conception et par défaut.
+
+      Les développeurs et fournisseurs doivent intégrer les droits de l'enfant comme une exigence fondamentale de conception et de gouvernance dès les premières étapes du processus.
+
+      Les paramètres par défaut doivent limiter la collecte au strict minimum de données nécessaires et désactiver automatiquement toutes les fonctionnalités non éducatives.
+
+      Il est impératif d'exclure dès la conception toute fonctionnalité incompatible avec les droits de l'enfant, telle que l'anthropomorphisation, la notation sociale ou la reconnaissance des émotions.
+
+      Les systèmes d'IA ne devraient pas traiter de catégories particulières de données sensibles, comme les données biométriques ou les données de santé, sauf exception juridique précise.
+
+      Les fournisseurs doivent réaliser des évaluations des biais tout au long du cycle de développement pour mettre en œuvre des mesures d'atténuation des risques.
+
+   C. Encadrement de la prise de décision automatisée et sécurité.
+
+      Les décisions ayant une incidence sur les enfants ne doivent pas reposer exclusivement sur des résultats générés par des systèmes automatisés.
+
+      Une architecture de surveillance humaine doit garantir que les fonctions importantes présentent les résultats de l'IA comme des recommandations soumises à un examen par un humain.
+
+      Les professionnels doivent conserver l'autorité et la capacité concrète de remettre en question, de modifier ou de rejeter les résultats produits par l'intelligence artificielle.
+
+      Les systèmes d'IA en éducation doivent offrir des garanties solides en matière de cybersécurité et de sûreté pour protéger les élèves et le personnel.
+
+      Il faut intégrer les principes de sécurité dès la conception afin d'anticiper et d'éliminer de façon proactive les préjudices en ligne.
+
+VI. STRATÉGIES DE LITTÉRATIE ET D'AUTONOMISATION DES ÉLÈVES.
+
+   A. Développement de l'esprit critique et du recoupement des sources.
+
+      L'élève doit considérer tout contenu généré par une IA comme un simple point de départ à l'exploration d'un sujet et non comme une conclusion définitive.
+
+      Il est essentiel de vérifier chaque affirmation factuelle en utilisant au moins deux sources indépendantes et faisant autorité comme un manuel scolaire ou un site Web officiel.
+
+      Les élèves doivent comprendre que les systèmes d'IA peuvent reproduire des biais présents dans leurs données d'entraînement et que certaines perspectives culturelles peuvent être surreprésentées.
+
+      La formation doit inclure la compréhension des limites des grands modèles de langage, notamment les risques d'hallucinations, d'obséquiosité et de mécanismes d'influence.
+
+      Il est crucial d'apprendre à formuler des requêtes claires et ciblées tout en sachant que la qualité de la requête influence directement la qualité du contenu généré.
+
+   B. Compréhension de l'identité numérique et des données personnelles.
+
+      Les élèves doivent apprendre à définir les données personnelles comme toute information permettant d'identifier un individu, directement ou indirectement.
+
+      Il est nécessaire de distinguer les données personnelles des catégories sensibles bénéficiant d'une protection accrue comme les données de santé ou l'origine ethnique.
+
+      La littératie numérique doit permettre de comprendre l'empreinte numérique, sa formation, son importance et l'influence des actions sur la réputation en ligne.
+
+      Les jeunes doivent savoir que les données communiquées aujourd'hui peuvent être conservées, réutilisées ou transférées à des tiers pendant de nombreuses années.
+
+      L'enseignement doit porter sur la gestion de la présence en ligne et la distinction entre ce qui relève du contrôle de l'individu et ce qui provient de déductions d'entreprises.
+
+   C. Maîtrise des droits et des mécanismes de recours.
+
+      Les élèves doivent connaître leurs droits fondamentaux tels que le droit d'accès, le droit de rectification et le droit à l'effacement ou droit à l'oubli.
+
+      Ils doivent être informés de la possibilité d'exercer le droit à la limitation du traitement, le droit à la portabilité des données et le droit d'opposition.
+
+      La formation doit inclure le droit de ne pas faire l'objet d'une prise de décision automatisée et la capacité de contester les résultats d'un système d'IA.
+
+      Les établissements doivent mettre en place des mécanismes accessibles pour permettre aux élèves de signaler des utilisations problématiques et d'obtenir une intervention humaine.
+
+      Les élèves et leurs tuteurs légaux doivent savoir comment contacter l'autorité de protection des données compétente pour déposer une plainte si nécessaire.
+
+VII. OUTILS DE MISE EN ŒUVRE ET DE SENSIBILISATION.
+
+   A. Modèle de charte pour les établissements scolaires.
+
+      Le modèle de charte proposé par l'AMVP est un engagement destiné aux établissements d'enseignement pour témoigner de leur volonté de protéger la vie privée numérique des élèves.
+
+      Cette charte repose sur la reconnaissance que les informations personnelles des jeunes sont particulièrement sensibles et nécessitent une protection adéquate dans le cadre juridique du traitement des données.
+
+      Les établissements s'engagent à agir dans l'intérêt supérieur des élèves en veillant à ce que les outils d'IA limitent la collecte de données au strict nécessaire pour leurs missions éducatives.
+
+      Le document prévoit également un volet autonomisation pour fournir des avis clairs aux parents et recueillir les commentaires des élèves sur l'usage des services d'IA.
+
+      Enfin, la charte incite les responsables à informer rapidement les familles en cas d'atteinte importante à la vie privée et à agir sans délai pour en atténuer les conséquences.
+
+   B. Orientations pour le renforcement des capacités des enseignants.
+
+      Les orientations visent à doter les enseignants et éducateurs de connaissances fondamentales pour accompagner les élèves du primaire au postsecondaire dans l'usage de l'IA.
+
+      Le renforcement des capacités doit permettre aux professionnels de comprendre les différences entre les secteurs public et privé ainsi que les enjeux liés à l'identité numérique.
+
+      Les enseignants doivent être formés pour aider les élèves à définir les données personnelles et les catégories de données sensibles comme les données de santé ou les données biométriques.
+
+      Une partie importante de la formation concerne la capacité à enseigner aux élèves comment protéger leurs données par l'usage de mots de passe robustes et la gestion de leur empreinte numérique.
+
+      Les éducateurs doivent aussi apprendre aux élèves à développer un esprit critique en apprenant à recouper les sources et à identifier les biais ou les hallucinations des modèles de langage.
+
+      Le document souligne que la littératie en matière d'IA doit être intégrée comme un prolongement de la littératie numérique pour garantir une utilisation responsable et autonome.
+
+   C. Importance de la transparence et de la communication adaptée.
+
+      La transparence est présentée comme une condition essentielle pour que les enfants et leurs tuteurs légaux puissent comprendre le fonctionnement des systèmes d'IA.
+
+      Les fournisseurs de services doivent proposer des informations sur l'utilisation des données et la surveillance humaine dans un langage clair, concis et adapté à l'âge de l'enfant.
+
+      Les établissements ont la responsabilité d'expliquer de manière simple quels types de données sont collectés et pour quelles finalités précises ils sont utilisés ou communiqués.
+
+      La communication doit permettre aux jeunes de savoir s'ils interagissent avec une machine et non avec un être humain, notamment lors de l'usage d'un agent conversationnel.
+
+      Il est impératif de rendre les informations sur les droits, comme le droit d'accès ou de rectification, accessibles et faciles à comprendre pour favoriser l'exercice de l'autodétermination informationnelle.
+
+POINTS D'ATTENTION.
+
+      Il ne faut pas confondre l'usage des IA conversationnelles avec une substitution totale des liens humains. L'enquête montre que l'IA agit comme un relais complémentaire et non comme un remplacement des amis ou de la famille.
+
+      Une nuance importante réside dans la distinction entre la confiance accordée et la compréhension réelle des risques. Si soixante-neuf pour cent des jeunes croient en la fiabilité des conseils de l'IA, seuls trente-deux pour cent savent ce que deviennent leurs données.
+
+      Il est crucial de ne pas opposer les jeunes à l'IA mais de viser des usages éclairés. L'objectif des acteurs comme la CNIL et le Groupe VYV est de préserver l'autonomie et la vie privée sans freiner l'innovation.
+
+      La résolution de l'Assemblée mondiale pour la protection de la vie privée souligne que l'intérêt supérieur de l'enfant doit primer sur tout intérêt commercial. Aucun gain d'efficacité ne peut justifier une atteinte aux droits fondamentaux des mineurs.
+
+      L'IA en éducation ne doit pas être perçue comme un outil de décision autonome. Les principes directeurs imposent une surveillance humaine pour éviter que des résultats automatisés n'impactent négativement le parcours scolaire.
+
+EXEMPLES CITÉS.
+
+      En France, quarante-huit pour cent des jeunes de onze à vingt-cinq ans déclarent utiliser des outils d'IA pour parler de sujets intimes. Parmi eux, soixante-quatre pour cent considèrent l'outil comme un conseiller de vie.
+
+      L'enquête européenne AI*me révèle que trente-trois pour cent des jeunes considèrent l'IA comme un psy dans certains cas. Ce chiffre monte à quarante-six pour cent chez les répondants souffrant d'anxiété.
+
+      Lors de la journée La Voix des jeunesses le douze février deux mille vingt-six au Parlement européen, cent trente-trois jeunes ont voté des propositions. Ils demandent notamment des formations sur l'IA et la santé mentale pour les moins de seize ans.
+
+      La résolution de novembre deux mille vingt-six s'appuie sur onze principes clés pour protéger les données. Elle inclut des mesures comme la protection de la vie privée dès la conception et l'encadrement de la prise de décision automatisée.
